@@ -1,0 +1,2812 @@
+.option scale=0.09u
+
+M1000 adder_top_00/phi adder_top_00/phi_3 vdd vdd pfet w=30 l=2
++  ad=390 pd=146 as=15388 ps=7488
+M1001 adder_top_00/phi adder_top_00/phi_3 gnd Gnd nfet w=12 l=2
++  ad=156 pd=74 as=8310 ps=5100
+M1002 gnd adder_top_00/phi_3 adder_top_00/phi Gnd nfet w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1003 adder_top_00/phi adder_top_00/phi_3 gnd Gnd nfet w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1004 vdd adder_top_00/phi_3 adder_top_00/phi vdd pfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1005 adder_top_00/phi adder_top_00/phi_3 vdd vdd pfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1006 adder_top_00/carry_c2_71/n1_2_00/a_16_n42# adder_top_00/phi gnd Gnd nfet w=6 l=2
++  ad=48 pd=28 as=0 ps=0
+M1007 adder_top_00/carry_c2_71/n1_2_00/out adder_top_00/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1008 adder_top_00/carry_c2_71/n1_2_00/out adder_top_00/p1 adder_top_00/carry_c2_71/n1_2_00/a_16_n42# Gnd nfet w=6 l=2
++  ad=42 pd=26 as=0 ps=0
+M1009 adder_top_00/carry_c2_71/n1_2_02/a_16_n42# adder_top_00/phi gnd Gnd nfet w=6 l=2
++  ad=48 pd=28 as=0 ps=0
+M1010 adder_top_00/carry_c2_71/n1_2_02/out adder_top_00/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1011 adder_top_00/carry_c2_71/n1_2_02/out adder_top_00/c0_dff adder_top_00/carry_c2_71/n1_2_02/a_16_n42# Gnd nfet w=6 l=2
++  ad=42 pd=26 as=0 ps=0
+M1012 adder_top_00/carry_c2_71/n1_3_01/out adder_top_00/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1013 adder_top_00/carry_c2_71/n1_3_01/a_25_n53# adder_top_00/p0 adder_top_00/carry_c2_71/n1_3_01/a_16_n53# Gnd nfet w=8 l=2
++  ad=48 pd=28 as=56 ps=30
+M1014 adder_top_00/carry_c2_71/n1_3_01/a_16_n53# adder_top_00/phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1015 adder_top_00/carry_c2_71/n1_3_01/out adder_top_00/p1 adder_top_00/carry_c2_71/n1_3_01/a_25_n53# Gnd nfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1016 adder_top_00/carry_c2_71/p2_2_10/a_16_0# adder_top_00/phibar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1017 adder_top_00/carry_c2_71/p2_2_10/a_24_0# adder_top_00/carry_c2_71/n1_2_00/out adder_top_00/carry_c2_71/p2_2_10/a_16_0# vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1018 adder_top_00/carry_c2_71/p2_2_10/out adder_top_00/g0bar adder_top_00/carry_c2_71/p2_2_10/a_24_0# vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1019 adder_top_00/carry_c2_71/p2_2_10/out adder_top_00/phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1020 adder_top_00/carry_c2_71/p2_2_11/a_16_0# adder_top_00/phibar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1021 adder_top_00/carry_c2_71/p2_2_11/a_24_0# adder_top_00/carry_c2_71/n1_3_01/out adder_top_00/carry_c2_71/p2_2_11/a_16_0# vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1022 adder_top_00/carry_c2_71/p2_2_11/out adder_top_00/carry_c2_71/n1_2_02/out adder_top_00/carry_c2_71/p2_2_11/a_24_0# vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1023 adder_top_00/carry_c2_71/p2_2_11/out adder_top_00/phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1024 adder_top_00/c2bar adder_top_00/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1025 adder_top_00/c2bar adder_top_00/g1 adder_top_00/carry_c2_71/n3_3_20/a_16_n71# Gnd nfet w=8 l=2
++  ad=128 pd=64 as=136 ps=66
+M1026 adder_top_00/carry_c2_71/n3_3_20/a_16_n71# adder_top_00/phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1027 adder_top_00/carry_c2_71/n3_3_20/a_16_n71# adder_top_00/carry_c2_71/p2_2_10/out adder_top_00/c2bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1028 adder_top_00/c2bar adder_top_00/carry_c2_71/p2_2_11/out adder_top_00/carry_c2_71/n3_3_20/a_16_n71# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1029 adder_top_00/phi_2 adder_top_00/phi_1 vdd vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1030 adder_top_00/phi_2 adder_top_00/phi_1 gnd Gnd nfet w=8 l=2
++  ad=48 pd=28 as=0 ps=0
+M1031 adder_top_00/dff_100/a_16_0# adder_top_00/s0_in vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1032 S0 adder_top_00/dff_100/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1033 adder_top_00/dff_100/a_16_n67# adder_top_00/phibar adder_top_00/dff_100/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1034 gnd adder_top_00/phibar adder_top_00/dff_100/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1035 adder_top_00/dff_100/a_66_0# adder_top_00/phibar adder_top_00/dff_100/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1036 S0 adder_top_00/dff_100/a_66_0# vdd vdd pfet w=15 l=2
++  ad=90 pd=42 as=0 ps=0
+M1037 adder_top_00/dff_100/a_45_n69# adder_top_00/dff_100/a_16_n67# adder_top_00/dff_100/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1038 adder_top_00/dff_100/a_66_n69# adder_top_00/dff_100/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1039 vdd adder_top_00/phibar adder_top_00/dff_100/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1040 adder_top_00/dff_100/a_16_n67# adder_top_00/s0_in gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1041 adder_top_00/dff_100/a_66_0# adder_top_00/dff_100/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1042 adder_top_00/dff_101/a_16_0# adder_top_00/s1_in vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1043 S1 adder_top_00/dff_101/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1044 adder_top_00/dff_101/a_16_n67# adder_top_00/phibar adder_top_00/dff_101/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1045 gnd adder_top_00/phibar adder_top_00/dff_101/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1046 adder_top_00/dff_101/a_66_0# adder_top_00/phibar adder_top_00/dff_101/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1047 S1 adder_top_00/dff_101/a_66_0# vdd vdd pfet w=15 l=2
++  ad=90 pd=42 as=0 ps=0
+M1048 adder_top_00/dff_101/a_45_n69# adder_top_00/dff_101/a_16_n67# adder_top_00/dff_101/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1049 adder_top_00/dff_101/a_66_n69# adder_top_00/dff_101/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1050 vdd adder_top_00/phibar adder_top_00/dff_101/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1051 adder_top_00/dff_101/a_16_n67# adder_top_00/s1_in gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1052 adder_top_00/dff_101/a_66_0# adder_top_00/dff_101/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1053 adder_top_00/dff_102/a_16_0# adder_top_00/s2_in vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1054 S2 adder_top_00/dff_102/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1055 adder_top_00/dff_102/a_16_n67# adder_top_00/phibar adder_top_00/dff_102/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1056 gnd adder_top_00/phibar adder_top_00/dff_102/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1057 adder_top_00/dff_102/a_66_0# adder_top_00/phibar adder_top_00/dff_102/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1058 S2 adder_top_00/dff_102/a_66_0# vdd vdd pfet w=15 l=2
++  ad=90 pd=42 as=0 ps=0
+M1059 adder_top_00/dff_102/a_45_n69# adder_top_00/dff_102/a_16_n67# adder_top_00/dff_102/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1060 adder_top_00/dff_102/a_66_n69# adder_top_00/dff_102/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1061 vdd adder_top_00/phibar adder_top_00/dff_102/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1062 adder_top_00/dff_102/a_16_n67# adder_top_00/s2_in gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1063 adder_top_00/dff_102/a_66_0# adder_top_00/dff_102/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1064 adder_top_00/phibar_2 adder_top_00/phibar_1 vdd vdd pfet w=16 l=2
++  ad=112 pd=46 as=0 ps=0
+M1065 vdd adder_top_00/phibar_1 adder_top_00/phibar_2 vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1066 adder_top_00/phibar_2 adder_top_00/phibar_1 gnd Gnd nfet w=7 l=2
++  ad=48 pd=28 as=0 ps=0
+M1067 gnd adder_top_00/phibar_1 adder_top_00/phibar_2 Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1068 adder_top_00/dff_104/a_16_0# adder_top_00/c4_in vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1069 C4_0 adder_top_00/dff_104/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1070 adder_top_00/dff_104/a_16_n67# adder_top_00/phibar adder_top_00/dff_104/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1071 gnd adder_top_00/phibar adder_top_00/dff_104/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1072 adder_top_00/dff_104/a_66_0# adder_top_00/phibar adder_top_00/dff_104/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1073 C4_0 adder_top_00/dff_104/a_66_0# vdd vdd pfet w=15 l=2
++  ad=90 pd=42 as=0 ps=0
+M1074 adder_top_00/dff_104/a_45_n69# adder_top_00/dff_104/a_16_n67# adder_top_00/dff_104/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1075 adder_top_00/dff_104/a_66_n69# adder_top_00/dff_104/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1076 vdd adder_top_00/phibar adder_top_00/dff_104/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1077 adder_top_00/dff_104/a_16_n67# adder_top_00/c4_in gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1078 adder_top_00/dff_104/a_66_0# adder_top_00/dff_104/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1079 adder_top_00/dff_103/a_16_0# adder_top_00/s3_in vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1080 S3 adder_top_00/dff_103/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1081 adder_top_00/dff_103/a_16_n67# adder_top_00/phibar adder_top_00/dff_103/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1082 gnd adder_top_00/phibar adder_top_00/dff_103/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1083 adder_top_00/dff_103/a_66_0# adder_top_00/phibar adder_top_00/dff_103/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1084 S3 adder_top_00/dff_103/a_66_0# vdd vdd pfet w=15 l=2
++  ad=90 pd=42 as=0 ps=0
+M1085 adder_top_00/dff_103/a_45_n69# adder_top_00/dff_103/a_16_n67# adder_top_00/dff_103/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1086 adder_top_00/dff_103/a_66_n69# adder_top_00/dff_103/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1087 vdd adder_top_00/phibar adder_top_00/dff_103/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1088 adder_top_00/dff_103/a_16_n67# adder_top_00/s3_in gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1089 adder_top_00/dff_103/a_66_0# adder_top_00/dff_103/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1090 gnd adder_top_00/phibar_2 adder_top_00/phibar Gnd nfet w=12 l=2
++  ad=0 pd=0 as=160 ps=74
+M1091 adder_top_00/phibar adder_top_00/phibar_2 vdd vdd pfet w=28 l=2
++  ad=392 pd=140 as=0 ps=0
+M1092 vdd adder_top_00/phibar_2 adder_top_00/phibar vdd pfet w=28 l=2
++  ad=0 pd=0 as=0 ps=0
+M1093 adder_top_00/phibar adder_top_00/phibar_2 gnd Gnd nfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1094 gnd adder_top_00/phibar_2 adder_top_00/phibar Gnd nfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1095 adder_top_00/phibar adder_top_00/phibar_2 gnd Gnd nfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1096 adder_top_00/phibar adder_top_00/phibar_2 vdd vdd pfet w=28 l=2
++  ad=0 pd=0 as=0 ps=0
+M1097 vdd adder_top_00/phibar_2 adder_top_00/phibar vdd pfet w=28 l=2
++  ad=0 pd=0 as=0 ps=0
+M1098 adder_top_00/c1 adder_top_00/c1bar vdd vdd pfet w=20 l=2
++  ad=175 pd=84 as=0 ps=0
+M1099 adder_top_00/c1 adder_top_00/c1bar gnd Gnd nfet w=8 l=2
++  ad=68 pd=46 as=0 ps=0
+M1100 adder_top_00/c2 adder_top_00/c2bar vdd vdd pfet w=20 l=2
++  ad=175 pd=84 as=0 ps=0
+M1101 adder_top_00/c2 adder_top_00/c2bar gnd Gnd nfet w=8 l=2
++  ad=68 pd=46 as=0 ps=0
+M1102 adder_top_00/c3 adder_top_00/c3bar vdd vdd pfet w=20 l=2
++  ad=175 pd=84 as=0 ps=0
+M1103 adder_top_00/c3 adder_top_00/c3bar gnd Gnd nfet w=8 l=2
++  ad=68 pd=46 as=0 ps=0
+M1104 adder_top_00/c4_in adder_top_00/c4bar vdd vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1105 adder_top_00/c4_in adder_top_00/c4bar gnd Gnd nfet w=8 l=2
++  ad=48 pd=28 as=0 ps=0
+M1106 adder_top_00/carry_c3_72/n1_2_00/a_16_n42# adder_top_00/phi gnd Gnd nfet w=6 l=2
++  ad=48 pd=28 as=0 ps=0
+M1107 adder_top_00/carry_c3_72/n1_2_00/out adder_top_00/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1108 adder_top_00/carry_c3_72/n1_2_00/out adder_top_00/p2 adder_top_00/carry_c3_72/n1_2_00/a_16_n42# Gnd nfet w=6 l=2
++  ad=42 pd=26 as=0 ps=0
+M1109 adder_top_00/c3bar adder_top_00/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1110 adder_top_00/c3bar adder_top_00/carry_c3_72/p2_2_11/out adder_top_00/carry_c3_72/n3_4_20/a_16_n80# Gnd nfet w=8 l=2
++  ad=144 pd=68 as=192 ps=96
+M1111 adder_top_00/c3bar adder_top_00/g2 adder_top_00/carry_c3_72/n3_4_20/a_16_n80# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1112 adder_top_00/carry_c3_72/n3_4_20/a_16_n80# adder_top_00/phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1113 adder_top_00/carry_c3_72/n3_4_20/a_16_n80# adder_top_00/carry_c3_72/p2_2_12/out adder_top_00/c3bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1114 adder_top_00/carry_c3_72/n3_4_20/a_16_n80# adder_top_00/carry_c3_72/p2_2_10/out adder_top_00/c3bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1115 adder_top_00/carry_c3_72/n1_3_01/out adder_top_00/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1116 adder_top_00/carry_c3_72/n1_3_01/a_25_n53# adder_top_00/p2 adder_top_00/carry_c3_72/n1_3_01/a_16_n53# Gnd nfet w=8 l=2
++  ad=48 pd=28 as=56 ps=30
+M1117 adder_top_00/carry_c3_72/n1_3_01/a_16_n53# adder_top_00/phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1118 adder_top_00/carry_c3_72/n1_3_01/out adder_top_00/p1 adder_top_00/carry_c3_72/n1_3_01/a_25_n53# Gnd nfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1119 adder_top_00/carry_c3_72/n1_3_02/out adder_top_00/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1120 adder_top_00/carry_c3_72/n1_3_02/a_25_n53# adder_top_00/c0_dff adder_top_00/carry_c3_72/n1_3_02/a_16_n53# Gnd nfet w=8 l=2
++  ad=48 pd=28 as=56 ps=30
+M1121 adder_top_00/carry_c3_72/n1_3_02/a_16_n53# adder_top_00/phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1122 adder_top_00/carry_c3_72/n1_3_02/out adder_top_00/p0 adder_top_00/carry_c3_72/n1_3_02/a_25_n53# Gnd nfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1123 adder_top_00/carry_c3_72/p2_2_10/a_16_0# adder_top_00/phibar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1124 adder_top_00/carry_c3_72/p2_2_10/a_24_0# adder_top_00/carry_c3_72/n1_2_00/out adder_top_00/carry_c3_72/p2_2_10/a_16_0# vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1125 adder_top_00/carry_c3_72/p2_2_10/out adder_top_00/g1bar adder_top_00/carry_c3_72/p2_2_10/a_24_0# vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1126 adder_top_00/carry_c3_72/p2_2_10/out adder_top_00/phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1127 adder_top_00/carry_c3_72/p2_2_11/a_16_0# adder_top_00/phibar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1128 adder_top_00/carry_c3_72/p2_2_11/a_24_0# adder_top_00/carry_c3_72/n1_3_01/out adder_top_00/carry_c3_72/p2_2_11/a_16_0# vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1129 adder_top_00/carry_c3_72/p2_2_11/out adder_top_00/g0bar adder_top_00/carry_c3_72/p2_2_11/a_24_0# vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1130 adder_top_00/carry_c3_72/p2_2_11/out adder_top_00/phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1131 adder_top_00/carry_c3_72/p2_2_12/a_16_0# adder_top_00/phibar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1132 adder_top_00/carry_c3_72/p2_2_12/a_24_0# adder_top_00/carry_c3_72/n1_3_02/out adder_top_00/carry_c3_72/p2_2_12/a_16_0# vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1133 adder_top_00/carry_c3_72/p2_2_12/out adder_top_00/carry_c3_72/n1_3_01/out adder_top_00/carry_c3_72/p2_2_12/a_24_0# vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1134 adder_top_00/carry_c3_72/p2_2_12/out adder_top_00/phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1135 adder_top_00/g0 adder_top_00/g0bar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1136 adder_top_00/g0 adder_top_00/g0bar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1137 adder_top_00/g2 adder_top_00/g2bar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1138 adder_top_00/g2 adder_top_00/g2bar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1139 adder_top_00/g1 adder_top_00/g1bar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1140 adder_top_00/g1 adder_top_00/g1bar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1141 adder_top_00/g3 adder_top_00/g3bar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1142 adder_top_00/g3 adder_top_00/g3bar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1143 adder_top_00/dff_40/a_16_0# A0 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1144 adder_top_00/a0_dff adder_top_00/dff_40/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1145 adder_top_00/dff_40/a_16_n67# adder_top_00/phibar adder_top_00/dff_40/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1146 gnd adder_top_00/phibar adder_top_00/dff_40/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1147 adder_top_00/dff_40/a_66_0# adder_top_00/phibar adder_top_00/dff_40/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1148 adder_top_00/a0_dff adder_top_00/dff_40/a_66_0# vdd vdd pfet w=15 l=2
++  ad=140 pd=72 as=0 ps=0
+M1149 adder_top_00/dff_40/a_45_n69# adder_top_00/dff_40/a_16_n67# adder_top_00/dff_40/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1150 adder_top_00/dff_40/a_66_n69# adder_top_00/dff_40/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1151 vdd adder_top_00/phibar adder_top_00/dff_40/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1152 adder_top_00/dff_40/a_16_n67# A0 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1153 adder_top_00/dff_40/a_66_0# adder_top_00/dff_40/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1154 adder_top_00/s0_in adder_top_00/xor_90/a_21_n18# adder_top_00/c0_dff Gnd nfet w=4 l=2
++  ad=40 pd=36 as=74 ps=48
+M1155 adder_top_00/s0_in adder_top_00/c0_dff adder_top_00/p0 vdd pfet w=10 l=2
++  ad=105 pd=62 as=155 ps=92
+M1156 adder_top_00/xor_90/a_21_n18# adder_top_00/p0 gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1157 adder_top_00/c0_dff adder_top_00/p0 adder_top_00/s0_in vdd pfet w=11 l=2
++  ad=145 pd=74 as=0 ps=0
+M1158 adder_top_00/xor_90/a_21_n18# adder_top_00/p0 vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1159 adder_top_00/s0_in adder_top_00/c0_dff adder_top_00/xor_90/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1160 adder_top_00/dff_41/a_16_0# B0 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1161 adder_top_00/b0_dff adder_top_00/dff_41/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=74 pd=48 as=0 ps=0
+M1162 adder_top_00/dff_41/a_16_n67# adder_top_00/phibar adder_top_00/dff_41/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1163 gnd adder_top_00/phibar adder_top_00/dff_41/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1164 adder_top_00/dff_41/a_66_0# adder_top_00/phibar adder_top_00/dff_41/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1165 adder_top_00/b0_dff adder_top_00/dff_41/a_66_0# vdd vdd pfet w=15 l=2
++  ad=145 pd=74 as=0 ps=0
+M1166 adder_top_00/dff_41/a_45_n69# adder_top_00/dff_41/a_16_n67# adder_top_00/dff_41/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1167 adder_top_00/dff_41/a_66_n69# adder_top_00/dff_41/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1168 vdd adder_top_00/phibar adder_top_00/dff_41/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1169 adder_top_00/dff_41/a_16_n67# B0 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1170 adder_top_00/dff_41/a_66_0# adder_top_00/dff_41/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1171 adder_top_00/s1_in adder_top_00/xor_91/a_21_n18# adder_top_00/c1 Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1172 adder_top_00/s1_in adder_top_00/c1 adder_top_00/p1 vdd pfet w=10 l=2
++  ad=105 pd=62 as=155 ps=92
+M1173 adder_top_00/xor_91/a_21_n18# adder_top_00/p1 gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1174 adder_top_00/c1 adder_top_00/p1 adder_top_00/s1_in vdd pfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1175 adder_top_00/xor_91/a_21_n18# adder_top_00/p1 vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1176 adder_top_00/s1_in adder_top_00/c1 adder_top_00/xor_91/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1177 adder_top_00/g0bar adder_top_00/a0_dff vdd vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1178 vdd adder_top_00/b0_dff adder_top_00/g0bar vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1179 gnd adder_top_00/b0_dff adder_top_00/nand2_50/a_16_n44# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1180 adder_top_00/nand2_50/a_16_n44# adder_top_00/a0_dff adder_top_00/g0bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1181 adder_top_00/dff_42/a_16_0# A1 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1182 adder_top_00/a1_dff adder_top_00/dff_42/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1183 adder_top_00/dff_42/a_16_n67# adder_top_00/phibar adder_top_00/dff_42/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1184 gnd adder_top_00/phibar adder_top_00/dff_42/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1185 adder_top_00/dff_42/a_66_0# adder_top_00/phibar adder_top_00/dff_42/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1186 adder_top_00/a1_dff adder_top_00/dff_42/a_66_0# vdd vdd pfet w=15 l=2
++  ad=140 pd=72 as=0 ps=0
+M1187 adder_top_00/dff_42/a_45_n69# adder_top_00/dff_42/a_16_n67# adder_top_00/dff_42/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1188 adder_top_00/dff_42/a_66_n69# adder_top_00/dff_42/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1189 vdd adder_top_00/phibar adder_top_00/dff_42/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1190 adder_top_00/dff_42/a_16_n67# A1 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1191 adder_top_00/dff_42/a_66_0# adder_top_00/dff_42/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1192 adder_top_00/s2_in adder_top_00/xor_92/a_21_n18# adder_top_00/c2 Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1193 adder_top_00/s2_in adder_top_00/c2 adder_top_00/p2 vdd pfet w=10 l=2
++  ad=105 pd=62 as=155 ps=92
+M1194 adder_top_00/xor_92/a_21_n18# adder_top_00/p2 gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1195 adder_top_00/c2 adder_top_00/p2 adder_top_00/s2_in vdd pfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1196 adder_top_00/xor_92/a_21_n18# adder_top_00/p2 vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1197 adder_top_00/s2_in adder_top_00/c2 adder_top_00/xor_92/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1198 adder_top_00/g1bar adder_top_00/a1_dff vdd vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1199 vdd adder_top_00/b1_dff adder_top_00/g1bar vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1200 gnd adder_top_00/b1_dff adder_top_00/nand2_52/a_16_n44# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1201 adder_top_00/nand2_52/a_16_n44# adder_top_00/a1_dff adder_top_00/g1bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1202 adder_top_00/phi_1 clk vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1203 adder_top_00/phi_1 clk gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1204 adder_top_00/dff_43/a_16_0# B1 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1205 adder_top_00/b1_dff adder_top_00/dff_43/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=74 pd=48 as=0 ps=0
+M1206 adder_top_00/dff_43/a_16_n67# adder_top_00/phibar adder_top_00/dff_43/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1207 gnd adder_top_00/phibar adder_top_00/dff_43/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1208 adder_top_00/dff_43/a_66_0# adder_top_00/phibar adder_top_00/dff_43/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1209 adder_top_00/b1_dff adder_top_00/dff_43/a_66_0# vdd vdd pfet w=15 l=2
++  ad=145 pd=74 as=0 ps=0
+M1210 adder_top_00/dff_43/a_45_n69# adder_top_00/dff_43/a_16_n67# adder_top_00/dff_43/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1211 adder_top_00/dff_43/a_66_n69# adder_top_00/dff_43/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1212 vdd adder_top_00/phibar adder_top_00/dff_43/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1213 adder_top_00/dff_43/a_16_n67# B1 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1214 adder_top_00/dff_43/a_66_0# adder_top_00/dff_43/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1215 adder_top_00/s3_in adder_top_00/xor_93/a_21_n18# adder_top_00/c3 Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1216 adder_top_00/s3_in adder_top_00/c3 adder_top_00/p3 vdd pfet w=10 l=2
++  ad=105 pd=62 as=155 ps=92
+M1217 adder_top_00/xor_93/a_21_n18# adder_top_00/p3 gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1218 adder_top_00/c3 adder_top_00/p3 adder_top_00/s3_in vdd pfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1219 adder_top_00/xor_93/a_21_n18# adder_top_00/p3 vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1220 adder_top_00/s3_in adder_top_00/c3 adder_top_00/xor_93/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1221 adder_top_00/phibar_1 clk vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1222 adder_top_00/phibar_1 clk gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1223 adder_top_00/dff_44/a_16_0# A2 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1224 adder_top_00/a2_dff adder_top_00/dff_44/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1225 adder_top_00/dff_44/a_16_n67# adder_top_00/phibar adder_top_00/dff_44/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1226 gnd adder_top_00/phibar adder_top_00/dff_44/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1227 adder_top_00/dff_44/a_66_0# adder_top_00/phibar adder_top_00/dff_44/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1228 adder_top_00/a2_dff adder_top_00/dff_44/a_66_0# vdd vdd pfet w=15 l=2
++  ad=140 pd=72 as=0 ps=0
+M1229 adder_top_00/dff_44/a_45_n69# adder_top_00/dff_44/a_16_n67# adder_top_00/dff_44/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1230 adder_top_00/dff_44/a_66_n69# adder_top_00/dff_44/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1231 vdd adder_top_00/phibar adder_top_00/dff_44/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1232 adder_top_00/dff_44/a_16_n67# A2 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1233 adder_top_00/dff_44/a_66_0# adder_top_00/dff_44/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1234 adder_top_00/dff_45/a_16_0# B2 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1235 adder_top_00/b2_dff adder_top_00/dff_45/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=74 pd=48 as=0 ps=0
+M1236 adder_top_00/dff_45/a_16_n67# adder_top_00/phibar adder_top_00/dff_45/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1237 gnd adder_top_00/phibar adder_top_00/dff_45/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1238 adder_top_00/dff_45/a_66_0# adder_top_00/phibar adder_top_00/dff_45/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1239 adder_top_00/b2_dff adder_top_00/dff_45/a_66_0# vdd vdd pfet w=15 l=2
++  ad=145 pd=74 as=0 ps=0
+M1240 adder_top_00/dff_45/a_45_n69# adder_top_00/dff_45/a_16_n67# adder_top_00/dff_45/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1241 adder_top_00/dff_45/a_66_n69# adder_top_00/dff_45/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1242 vdd adder_top_00/phibar adder_top_00/dff_45/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1243 adder_top_00/dff_45/a_16_n67# B2 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1244 adder_top_00/dff_45/a_66_0# adder_top_00/dff_45/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1245 adder_top_00/g2bar adder_top_00/a2_dff vdd vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1246 vdd adder_top_00/b2_dff adder_top_00/g2bar vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1247 gnd adder_top_00/b2_dff adder_top_00/nand2_54/a_16_n44# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1248 adder_top_00/nand2_54/a_16_n44# adder_top_00/a2_dff adder_top_00/g2bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1249 adder_top_00/carry_c1_70/p2_1_10/a_16_0# adder_top_00/phibar vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1250 adder_top_00/carry_c1_70/p2_1_10/out adder_top_00/carry_c1_70/n1_3_00/out adder_top_00/carry_c1_70/p2_1_10/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1251 adder_top_00/carry_c1_70/p2_1_10/out adder_top_00/phibar gnd Gnd nfet w=4 l=2
++  ad=33 pd=24 as=0 ps=0
+M1252 adder_top_00/carry_c1_70/n1_3_00/out adder_top_00/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1253 adder_top_00/carry_c1_70/n1_3_00/a_25_n53# adder_top_00/c0_dff adder_top_00/carry_c1_70/n1_3_00/a_16_n53# Gnd nfet w=8 l=2
++  ad=48 pd=28 as=56 ps=30
+M1254 adder_top_00/carry_c1_70/n1_3_00/a_16_n53# adder_top_00/phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1255 adder_top_00/carry_c1_70/n1_3_00/out adder_top_00/p0 adder_top_00/carry_c1_70/n1_3_00/a_25_n53# Gnd nfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1256 adder_top_00/c1bar adder_top_00/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1257 adder_top_00/c1bar adder_top_00/carry_c1_70/p2_1_10/out adder_top_00/carry_c1_70/n3_2_20/a_16_n62# Gnd nfet w=8 l=2
++  ad=72 pd=34 as=120 ps=62
+M1258 adder_top_00/carry_c1_70/n3_2_20/a_16_n62# adder_top_00/phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1259 adder_top_00/carry_c1_70/n3_2_20/a_16_n62# adder_top_00/g0 adder_top_00/c1bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1260 adder_top_00/dff_46/a_16_0# A3 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1261 adder_top_00/a3_dff adder_top_00/dff_46/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1262 adder_top_00/dff_46/a_16_n67# adder_top_00/phibar adder_top_00/dff_46/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1263 gnd adder_top_00/phibar adder_top_00/dff_46/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1264 adder_top_00/dff_46/a_66_0# adder_top_00/phibar adder_top_00/dff_46/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1265 adder_top_00/a3_dff adder_top_00/dff_46/a_66_0# vdd vdd pfet w=15 l=2
++  ad=140 pd=72 as=0 ps=0
+M1266 adder_top_00/dff_46/a_45_n69# adder_top_00/dff_46/a_16_n67# adder_top_00/dff_46/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1267 adder_top_00/dff_46/a_66_n69# adder_top_00/dff_46/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1268 vdd adder_top_00/phibar adder_top_00/dff_46/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1269 adder_top_00/dff_46/a_16_n67# A3 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1270 adder_top_00/dff_46/a_66_0# adder_top_00/dff_46/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1271 adder_top_00/p0 adder_top_00/xor_51/a_21_n18# adder_top_00/b0_dff Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1272 adder_top_00/p0 adder_top_00/b0_dff adder_top_00/a0_dff vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1273 adder_top_00/xor_51/a_21_n18# adder_top_00/a0_dff gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1274 adder_top_00/b0_dff adder_top_00/a0_dff adder_top_00/p0 vdd pfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1275 adder_top_00/xor_51/a_21_n18# adder_top_00/a0_dff vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1276 adder_top_00/p0 adder_top_00/b0_dff adder_top_00/xor_51/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1277 adder_top_00/phi_3 adder_top_00/phi_2 vdd vdd pfet w=21 l=2
++  ad=147 pd=56 as=0 ps=0
+M1278 adder_top_00/phi_3 adder_top_00/phi_2 gnd Gnd nfet w=9 l=2
++  ad=62 pd=32 as=0 ps=0
+M1279 vdd adder_top_00/phi_2 adder_top_00/phi_3 vdd pfet w=21 l=2
++  ad=0 pd=0 as=0 ps=0
+M1280 gnd adder_top_00/phi_2 adder_top_00/phi_3 Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1281 adder_top_00/dff_47/a_16_0# B3 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1282 adder_top_00/b3_dff adder_top_00/dff_47/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=74 pd=48 as=0 ps=0
+M1283 adder_top_00/dff_47/a_16_n67# adder_top_00/phibar adder_top_00/dff_47/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1284 gnd adder_top_00/phibar adder_top_00/dff_47/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1285 adder_top_00/dff_47/a_66_0# adder_top_00/phibar adder_top_00/dff_47/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1286 adder_top_00/b3_dff adder_top_00/dff_47/a_66_0# vdd vdd pfet w=15 l=2
++  ad=145 pd=74 as=0 ps=0
+M1287 adder_top_00/dff_47/a_45_n69# adder_top_00/dff_47/a_16_n67# adder_top_00/dff_47/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1288 adder_top_00/dff_47/a_66_n69# adder_top_00/dff_47/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1289 vdd adder_top_00/phibar adder_top_00/dff_47/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1290 adder_top_00/dff_47/a_16_n67# B3 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1291 adder_top_00/dff_47/a_66_0# adder_top_00/dff_47/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1292 adder_top_00/p1 adder_top_00/xor_53/a_21_n18# adder_top_00/b1_dff Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1293 adder_top_00/p1 adder_top_00/b1_dff adder_top_00/a1_dff vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1294 adder_top_00/xor_53/a_21_n18# adder_top_00/a1_dff gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1295 adder_top_00/b1_dff adder_top_00/a1_dff adder_top_00/p1 vdd pfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1296 adder_top_00/xor_53/a_21_n18# adder_top_00/a1_dff vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1297 adder_top_00/p1 adder_top_00/b1_dff adder_top_00/xor_53/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1298 adder_top_00/g3bar adder_top_00/a3_dff vdd vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1299 vdd adder_top_00/b3_dff adder_top_00/g3bar vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1300 gnd adder_top_00/b3_dff adder_top_00/nand2_56/a_16_n44# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1301 adder_top_00/nand2_56/a_16_n44# adder_top_00/a3_dff adder_top_00/g3bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1302 adder_top_00/dff_48/a_16_0# C0 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1303 adder_top_00/c0_dff adder_top_00/dff_48/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=0 pd=0 as=0 ps=0
+M1304 adder_top_00/dff_48/a_16_n67# adder_top_00/phibar adder_top_00/dff_48/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1305 gnd adder_top_00/phibar adder_top_00/dff_48/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1306 adder_top_00/dff_48/a_66_0# adder_top_00/phibar adder_top_00/dff_48/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1307 adder_top_00/c0_dff adder_top_00/dff_48/a_66_0# vdd vdd pfet w=15 l=2
++  ad=0 pd=0 as=0 ps=0
+M1308 adder_top_00/dff_48/a_45_n69# adder_top_00/dff_48/a_16_n67# adder_top_00/dff_48/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1309 adder_top_00/dff_48/a_66_n69# adder_top_00/dff_48/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1310 vdd adder_top_00/phibar adder_top_00/dff_48/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1311 adder_top_00/dff_48/a_16_n67# C0 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1312 adder_top_00/dff_48/a_66_0# adder_top_00/dff_48/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1313 adder_top_00/p2 adder_top_00/xor_55/a_21_n18# adder_top_00/b2_dff Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1314 adder_top_00/p2 adder_top_00/b2_dff adder_top_00/a2_dff vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1315 adder_top_00/xor_55/a_21_n18# adder_top_00/a2_dff gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1316 adder_top_00/b2_dff adder_top_00/a2_dff adder_top_00/p2 vdd pfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1317 adder_top_00/xor_55/a_21_n18# adder_top_00/a2_dff vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1318 adder_top_00/p2 adder_top_00/b2_dff adder_top_00/xor_55/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1319 adder_top_00/carry_c4_73/n1_2_00/a_16_n42# adder_top_00/phi gnd Gnd nfet w=6 l=2
++  ad=48 pd=28 as=0 ps=0
+M1320 adder_top_00/carry_c4_73/n1_2_00/out adder_top_00/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1321 adder_top_00/carry_c4_73/n1_2_00/out adder_top_00/p3 adder_top_00/carry_c4_73/n1_2_00/a_16_n42# Gnd nfet w=6 l=2
++  ad=42 pd=26 as=0 ps=0
+M1322 adder_top_00/carry_c4_73/n1_3_02/out adder_top_00/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1323 adder_top_00/carry_c4_73/n1_3_02/a_25_n53# adder_top_00/p3 adder_top_00/carry_c4_73/n1_3_02/a_16_n53# Gnd nfet w=8 l=2
++  ad=48 pd=28 as=56 ps=30
+M1324 adder_top_00/carry_c4_73/n1_3_02/a_16_n53# adder_top_00/phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1325 adder_top_00/carry_c4_73/n1_3_02/out adder_top_00/p2 adder_top_00/carry_c4_73/n1_3_02/a_25_n53# Gnd nfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1326 adder_top_00/carry_c4_73/n1_3_03/out adder_top_00/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1327 adder_top_00/carry_c4_73/n1_3_03/a_25_n53# adder_top_00/c0_dff adder_top_00/carry_c4_73/n1_3_03/a_16_n53# Gnd nfet w=8 l=2
++  ad=48 pd=28 as=56 ps=30
+M1328 adder_top_00/carry_c4_73/n1_3_03/a_16_n53# adder_top_00/phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1329 adder_top_00/carry_c4_73/n1_3_03/out adder_top_00/p0 adder_top_00/carry_c4_73/n1_3_03/a_25_n53# Gnd nfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1330 adder_top_00/c4bar adder_top_00/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1331 adder_top_00/c4bar adder_top_00/carry_c4_73/n3_3_20/in_1 adder_top_00/carry_c4_73/n3_3_20/a_16_n71# Gnd nfet w=8 l=2
++  ad=128 pd=64 as=136 ps=66
+M1332 adder_top_00/carry_c4_73/n3_3_20/a_16_n71# adder_top_00/phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1333 adder_top_00/carry_c4_73/n3_3_20/a_16_n71# adder_top_00/carry_c4_73/n3_3_20/in_2 adder_top_00/c4bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1334 adder_top_00/c4bar adder_top_00/g3 adder_top_00/carry_c4_73/n3_3_20/a_16_n71# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1335 adder_top_00/carry_c4_73/n1_4_01/out adder_top_00/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1336 adder_top_00/carry_c4_73/n1_4_01/out adder_top_00/p1 adder_top_00/carry_c4_73/n1_4_01/a_32_n64# Gnd nfet w=10 l=2
++  ad=70 pd=34 as=60 ps=32
+M1337 adder_top_00/carry_c4_73/n1_4_01/a_32_n64# adder_top_00/p2 adder_top_00/carry_c4_73/n1_4_01/a_25_n64# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=50 ps=30
+M1338 adder_top_00/carry_c4_73/n1_4_01/a_25_n64# adder_top_00/p3 adder_top_00/carry_c4_73/n1_4_01/a_16_n64# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=70 ps=34
+M1339 adder_top_00/carry_c4_73/n1_4_01/a_16_n64# adder_top_00/phi gnd Gnd nfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1340 adder_top_00/carry_c4_73/p2_2x2_10/a_16_0# adder_top_00/phibar vdd vdd pfet w=10 l=2
++  ad=130 pd=66 as=0 ps=0
+M1341 adder_top_00/carry_c4_73/p2_2x2_10/a_16_0# adder_top_00/carry_c4_73/n1_2_00/out adder_top_00/carry_c4_73/p2_2x2_10/a_34_0# vdd pfet w=10 l=2
++  ad=0 pd=0 as=50 ps=30
+M1342 adder_top_00/carry_c4_73/p2_2x2_10/a_50_0# adder_top_00/carry_c4_73/n1_4_01/out adder_top_00/carry_c4_73/p2_2x2_10/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1343 adder_top_00/carry_c4_73/p2_2x2_10/a_34_0# adder_top_00/g2bar adder_top_00/carry_c4_73/n3_3_20/in_1 vdd pfet w=10 l=2
++  ad=0 pd=0 as=120 ps=64
+M1344 adder_top_00/carry_c4_73/n3_3_20/in_1 adder_top_00/g0bar adder_top_00/carry_c4_73/p2_2x2_10/a_50_0# vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1345 adder_top_00/carry_c4_73/n3_3_20/in_1 adder_top_00/phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1346 adder_top_00/carry_c4_73/p2_2x2_11/a_16_0# adder_top_00/phibar vdd vdd pfet w=10 l=2
++  ad=130 pd=66 as=0 ps=0
+M1347 adder_top_00/carry_c4_73/p2_2x2_11/a_16_0# adder_top_00/carry_c4_73/n1_3_02/out adder_top_00/carry_c4_73/p2_2x2_11/a_34_0# vdd pfet w=10 l=2
++  ad=0 pd=0 as=50 ps=30
+M1348 adder_top_00/carry_c4_73/p2_2x2_11/a_50_0# adder_top_00/carry_c4_73/n1_4_01/out adder_top_00/carry_c4_73/p2_2x2_11/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1349 adder_top_00/carry_c4_73/p2_2x2_11/a_34_0# adder_top_00/g1bar adder_top_00/carry_c4_73/n3_3_20/in_2 vdd pfet w=10 l=2
++  ad=0 pd=0 as=120 ps=64
+M1350 adder_top_00/carry_c4_73/n3_3_20/in_2 adder_top_00/carry_c4_73/n1_3_03/out adder_top_00/carry_c4_73/p2_2x2_11/a_50_0# vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1351 adder_top_00/carry_c4_73/n3_3_20/in_2 adder_top_00/phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1352 adder_top_00/p3 adder_top_00/xor_57/a_21_n18# adder_top_00/b3_dff Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1353 adder_top_00/p3 adder_top_00/b3_dff adder_top_00/a3_dff vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1354 adder_top_00/xor_57/a_21_n18# adder_top_00/a3_dff gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1355 adder_top_00/b3_dff adder_top_00/a3_dff adder_top_00/p3 vdd pfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1356 adder_top_00/xor_57/a_21_n18# adder_top_00/a3_dff vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1357 adder_top_00/p3 adder_top_00/b3_dff adder_top_00/xor_57/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1358 adder_top_01/phi adder_top_01/phi_3 vdd vdd pfet w=30 l=2
++  ad=390 pd=146 as=0 ps=0
+M1359 adder_top_01/phi adder_top_01/phi_3 gnd Gnd nfet w=12 l=2
++  ad=156 pd=74 as=0 ps=0
+M1360 gnd adder_top_01/phi_3 adder_top_01/phi Gnd nfet w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1361 adder_top_01/phi adder_top_01/phi_3 gnd Gnd nfet w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1362 vdd adder_top_01/phi_3 adder_top_01/phi vdd pfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1363 adder_top_01/phi adder_top_01/phi_3 vdd vdd pfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1364 adder_top_01/carry_c2_71/n1_2_00/a_16_n42# adder_top_01/phi gnd Gnd nfet w=6 l=2
++  ad=48 pd=28 as=0 ps=0
+M1365 adder_top_01/carry_c2_71/n1_2_00/out adder_top_01/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1366 adder_top_01/carry_c2_71/n1_2_00/out adder_top_01/p1 adder_top_01/carry_c2_71/n1_2_00/a_16_n42# Gnd nfet w=6 l=2
++  ad=42 pd=26 as=0 ps=0
+M1367 adder_top_01/carry_c2_71/n1_2_02/a_16_n42# adder_top_01/phi gnd Gnd nfet w=6 l=2
++  ad=48 pd=28 as=0 ps=0
+M1368 adder_top_01/carry_c2_71/n1_2_02/out adder_top_01/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1369 adder_top_01/carry_c2_71/n1_2_02/out adder_top_01/c0_dff adder_top_01/carry_c2_71/n1_2_02/a_16_n42# Gnd nfet w=6 l=2
++  ad=42 pd=26 as=0 ps=0
+M1370 adder_top_01/carry_c2_71/n1_3_01/out adder_top_01/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1371 adder_top_01/carry_c2_71/n1_3_01/a_25_n53# adder_top_01/p0 adder_top_01/carry_c2_71/n1_3_01/a_16_n53# Gnd nfet w=8 l=2
++  ad=48 pd=28 as=56 ps=30
+M1372 adder_top_01/carry_c2_71/n1_3_01/a_16_n53# adder_top_01/phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1373 adder_top_01/carry_c2_71/n1_3_01/out adder_top_01/p1 adder_top_01/carry_c2_71/n1_3_01/a_25_n53# Gnd nfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1374 adder_top_01/carry_c2_71/p2_2_10/a_16_0# adder_top_01/phibar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1375 adder_top_01/carry_c2_71/p2_2_10/a_24_0# adder_top_01/carry_c2_71/n1_2_00/out adder_top_01/carry_c2_71/p2_2_10/a_16_0# vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1376 adder_top_01/carry_c2_71/p2_2_10/out adder_top_01/g0bar adder_top_01/carry_c2_71/p2_2_10/a_24_0# vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1377 adder_top_01/carry_c2_71/p2_2_10/out adder_top_01/phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1378 adder_top_01/carry_c2_71/p2_2_11/a_16_0# adder_top_01/phibar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1379 adder_top_01/carry_c2_71/p2_2_11/a_24_0# adder_top_01/carry_c2_71/n1_3_01/out adder_top_01/carry_c2_71/p2_2_11/a_16_0# vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1380 adder_top_01/carry_c2_71/p2_2_11/out adder_top_01/carry_c2_71/n1_2_02/out adder_top_01/carry_c2_71/p2_2_11/a_24_0# vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1381 adder_top_01/carry_c2_71/p2_2_11/out adder_top_01/phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1382 adder_top_01/c2bar adder_top_01/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1383 adder_top_01/c2bar adder_top_01/g1 adder_top_01/carry_c2_71/n3_3_20/a_16_n71# Gnd nfet w=8 l=2
++  ad=128 pd=64 as=136 ps=66
+M1384 adder_top_01/carry_c2_71/n3_3_20/a_16_n71# adder_top_01/phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1385 adder_top_01/carry_c2_71/n3_3_20/a_16_n71# adder_top_01/carry_c2_71/p2_2_10/out adder_top_01/c2bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1386 adder_top_01/c2bar adder_top_01/carry_c2_71/p2_2_11/out adder_top_01/carry_c2_71/n3_3_20/a_16_n71# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1387 adder_top_01/phi_2 adder_top_01/phi_1 vdd vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1388 adder_top_01/phi_2 adder_top_01/phi_1 gnd Gnd nfet w=8 l=2
++  ad=48 pd=28 as=0 ps=0
+M1389 adder_top_01/dff_100/a_16_0# adder_top_01/s0_in vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1390 S4 adder_top_01/dff_100/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1391 adder_top_01/dff_100/a_16_n67# adder_top_01/phibar adder_top_01/dff_100/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1392 gnd adder_top_01/phibar adder_top_01/dff_100/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1393 adder_top_01/dff_100/a_66_0# adder_top_01/phibar adder_top_01/dff_100/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1394 S4 adder_top_01/dff_100/a_66_0# vdd vdd pfet w=15 l=2
++  ad=90 pd=42 as=0 ps=0
+M1395 adder_top_01/dff_100/a_45_n69# adder_top_01/dff_100/a_16_n67# adder_top_01/dff_100/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1396 adder_top_01/dff_100/a_66_n69# adder_top_01/dff_100/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1397 vdd adder_top_01/phibar adder_top_01/dff_100/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1398 adder_top_01/dff_100/a_16_n67# adder_top_01/s0_in gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1399 adder_top_01/dff_100/a_66_0# adder_top_01/dff_100/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1400 adder_top_01/dff_101/a_16_0# adder_top_01/s1_in vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1401 S5 adder_top_01/dff_101/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1402 adder_top_01/dff_101/a_16_n67# adder_top_01/phibar adder_top_01/dff_101/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1403 gnd adder_top_01/phibar adder_top_01/dff_101/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1404 adder_top_01/dff_101/a_66_0# adder_top_01/phibar adder_top_01/dff_101/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1405 S5 adder_top_01/dff_101/a_66_0# vdd vdd pfet w=15 l=2
++  ad=90 pd=42 as=0 ps=0
+M1406 adder_top_01/dff_101/a_45_n69# adder_top_01/dff_101/a_16_n67# adder_top_01/dff_101/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1407 adder_top_01/dff_101/a_66_n69# adder_top_01/dff_101/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1408 vdd adder_top_01/phibar adder_top_01/dff_101/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1409 adder_top_01/dff_101/a_16_n67# adder_top_01/s1_in gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1410 adder_top_01/dff_101/a_66_0# adder_top_01/dff_101/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1411 adder_top_01/dff_102/a_16_0# adder_top_01/s2_in vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1412 S6 adder_top_01/dff_102/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1413 adder_top_01/dff_102/a_16_n67# adder_top_01/phibar adder_top_01/dff_102/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1414 gnd adder_top_01/phibar adder_top_01/dff_102/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1415 adder_top_01/dff_102/a_66_0# adder_top_01/phibar adder_top_01/dff_102/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1416 S6 adder_top_01/dff_102/a_66_0# vdd vdd pfet w=15 l=2
++  ad=90 pd=42 as=0 ps=0
+M1417 adder_top_01/dff_102/a_45_n69# adder_top_01/dff_102/a_16_n67# adder_top_01/dff_102/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1418 adder_top_01/dff_102/a_66_n69# adder_top_01/dff_102/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1419 vdd adder_top_01/phibar adder_top_01/dff_102/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1420 adder_top_01/dff_102/a_16_n67# adder_top_01/s2_in gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1421 adder_top_01/dff_102/a_66_0# adder_top_01/dff_102/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1422 adder_top_01/phibar_2 adder_top_01/phibar_1 vdd vdd pfet w=16 l=2
++  ad=112 pd=46 as=0 ps=0
+M1423 vdd adder_top_01/phibar_1 adder_top_01/phibar_2 vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1424 adder_top_01/phibar_2 adder_top_01/phibar_1 gnd Gnd nfet w=7 l=2
++  ad=48 pd=28 as=0 ps=0
+M1425 gnd adder_top_01/phibar_1 adder_top_01/phibar_2 Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1426 adder_top_01/dff_104/a_16_0# adder_top_01/c4_in vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1427 C8 adder_top_01/dff_104/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1428 adder_top_01/dff_104/a_16_n67# adder_top_01/phibar adder_top_01/dff_104/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1429 gnd adder_top_01/phibar adder_top_01/dff_104/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1430 adder_top_01/dff_104/a_66_0# adder_top_01/phibar adder_top_01/dff_104/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1431 C8 adder_top_01/dff_104/a_66_0# vdd vdd pfet w=15 l=2
++  ad=90 pd=42 as=0 ps=0
+M1432 adder_top_01/dff_104/a_45_n69# adder_top_01/dff_104/a_16_n67# adder_top_01/dff_104/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1433 adder_top_01/dff_104/a_66_n69# adder_top_01/dff_104/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1434 vdd adder_top_01/phibar adder_top_01/dff_104/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1435 adder_top_01/dff_104/a_16_n67# adder_top_01/c4_in gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1436 adder_top_01/dff_104/a_66_0# adder_top_01/dff_104/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1437 adder_top_01/dff_103/a_16_0# adder_top_01/s3_in vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1438 S7 adder_top_01/dff_103/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1439 adder_top_01/dff_103/a_16_n67# adder_top_01/phibar adder_top_01/dff_103/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1440 gnd adder_top_01/phibar adder_top_01/dff_103/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1441 adder_top_01/dff_103/a_66_0# adder_top_01/phibar adder_top_01/dff_103/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1442 S7 adder_top_01/dff_103/a_66_0# vdd vdd pfet w=15 l=2
++  ad=90 pd=42 as=0 ps=0
+M1443 adder_top_01/dff_103/a_45_n69# adder_top_01/dff_103/a_16_n67# adder_top_01/dff_103/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1444 adder_top_01/dff_103/a_66_n69# adder_top_01/dff_103/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1445 vdd adder_top_01/phibar adder_top_01/dff_103/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1446 adder_top_01/dff_103/a_16_n67# adder_top_01/s3_in gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1447 adder_top_01/dff_103/a_66_0# adder_top_01/dff_103/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1448 gnd adder_top_01/phibar_2 adder_top_01/phibar Gnd nfet w=12 l=2
++  ad=0 pd=0 as=160 ps=74
+M1449 adder_top_01/phibar adder_top_01/phibar_2 vdd vdd pfet w=28 l=2
++  ad=392 pd=140 as=0 ps=0
+M1450 vdd adder_top_01/phibar_2 adder_top_01/phibar vdd pfet w=28 l=2
++  ad=0 pd=0 as=0 ps=0
+M1451 adder_top_01/phibar adder_top_01/phibar_2 gnd Gnd nfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1452 gnd adder_top_01/phibar_2 adder_top_01/phibar Gnd nfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1453 adder_top_01/phibar adder_top_01/phibar_2 gnd Gnd nfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1454 adder_top_01/phibar adder_top_01/phibar_2 vdd vdd pfet w=28 l=2
++  ad=0 pd=0 as=0 ps=0
+M1455 vdd adder_top_01/phibar_2 adder_top_01/phibar vdd pfet w=28 l=2
++  ad=0 pd=0 as=0 ps=0
+M1456 adder_top_01/c1 adder_top_01/c1bar vdd vdd pfet w=20 l=2
++  ad=175 pd=84 as=0 ps=0
+M1457 adder_top_01/c1 adder_top_01/c1bar gnd Gnd nfet w=8 l=2
++  ad=68 pd=46 as=0 ps=0
+M1458 adder_top_01/c2 adder_top_01/c2bar vdd vdd pfet w=20 l=2
++  ad=175 pd=84 as=0 ps=0
+M1459 adder_top_01/c2 adder_top_01/c2bar gnd Gnd nfet w=8 l=2
++  ad=68 pd=46 as=0 ps=0
+M1460 adder_top_01/c3 adder_top_01/c3bar vdd vdd pfet w=20 l=2
++  ad=175 pd=84 as=0 ps=0
+M1461 adder_top_01/c3 adder_top_01/c3bar gnd Gnd nfet w=8 l=2
++  ad=68 pd=46 as=0 ps=0
+M1462 adder_top_01/c4_in adder_top_01/c4bar vdd vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1463 adder_top_01/c4_in adder_top_01/c4bar gnd Gnd nfet w=8 l=2
++  ad=48 pd=28 as=0 ps=0
+M1464 adder_top_01/carry_c3_72/n1_2_00/a_16_n42# adder_top_01/phi gnd Gnd nfet w=6 l=2
++  ad=48 pd=28 as=0 ps=0
+M1465 adder_top_01/carry_c3_72/n1_2_00/out adder_top_01/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1466 adder_top_01/carry_c3_72/n1_2_00/out adder_top_01/p2 adder_top_01/carry_c3_72/n1_2_00/a_16_n42# Gnd nfet w=6 l=2
++  ad=42 pd=26 as=0 ps=0
+M1467 adder_top_01/c3bar adder_top_01/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1468 adder_top_01/c3bar adder_top_01/carry_c3_72/p2_2_11/out adder_top_01/carry_c3_72/n3_4_20/a_16_n80# Gnd nfet w=8 l=2
++  ad=144 pd=68 as=192 ps=96
+M1469 adder_top_01/c3bar adder_top_01/g2 adder_top_01/carry_c3_72/n3_4_20/a_16_n80# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1470 adder_top_01/carry_c3_72/n3_4_20/a_16_n80# adder_top_01/phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1471 adder_top_01/carry_c3_72/n3_4_20/a_16_n80# adder_top_01/carry_c3_72/p2_2_12/out adder_top_01/c3bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1472 adder_top_01/carry_c3_72/n3_4_20/a_16_n80# adder_top_01/carry_c3_72/p2_2_10/out adder_top_01/c3bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1473 adder_top_01/carry_c3_72/n1_3_01/out adder_top_01/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1474 adder_top_01/carry_c3_72/n1_3_01/a_25_n53# adder_top_01/p2 adder_top_01/carry_c3_72/n1_3_01/a_16_n53# Gnd nfet w=8 l=2
++  ad=48 pd=28 as=56 ps=30
+M1475 adder_top_01/carry_c3_72/n1_3_01/a_16_n53# adder_top_01/phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1476 adder_top_01/carry_c3_72/n1_3_01/out adder_top_01/p1 adder_top_01/carry_c3_72/n1_3_01/a_25_n53# Gnd nfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1477 adder_top_01/carry_c3_72/n1_3_02/out adder_top_01/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1478 adder_top_01/carry_c3_72/n1_3_02/a_25_n53# adder_top_01/c0_dff adder_top_01/carry_c3_72/n1_3_02/a_16_n53# Gnd nfet w=8 l=2
++  ad=48 pd=28 as=56 ps=30
+M1479 adder_top_01/carry_c3_72/n1_3_02/a_16_n53# adder_top_01/phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1480 adder_top_01/carry_c3_72/n1_3_02/out adder_top_01/p0 adder_top_01/carry_c3_72/n1_3_02/a_25_n53# Gnd nfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1481 adder_top_01/carry_c3_72/p2_2_10/a_16_0# adder_top_01/phibar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1482 adder_top_01/carry_c3_72/p2_2_10/a_24_0# adder_top_01/carry_c3_72/n1_2_00/out adder_top_01/carry_c3_72/p2_2_10/a_16_0# vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1483 adder_top_01/carry_c3_72/p2_2_10/out adder_top_01/g1bar adder_top_01/carry_c3_72/p2_2_10/a_24_0# vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1484 adder_top_01/carry_c3_72/p2_2_10/out adder_top_01/phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1485 adder_top_01/carry_c3_72/p2_2_11/a_16_0# adder_top_01/phibar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1486 adder_top_01/carry_c3_72/p2_2_11/a_24_0# adder_top_01/carry_c3_72/n1_3_01/out adder_top_01/carry_c3_72/p2_2_11/a_16_0# vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1487 adder_top_01/carry_c3_72/p2_2_11/out adder_top_01/g0bar adder_top_01/carry_c3_72/p2_2_11/a_24_0# vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1488 adder_top_01/carry_c3_72/p2_2_11/out adder_top_01/phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1489 adder_top_01/carry_c3_72/p2_2_12/a_16_0# adder_top_01/phibar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1490 adder_top_01/carry_c3_72/p2_2_12/a_24_0# adder_top_01/carry_c3_72/n1_3_02/out adder_top_01/carry_c3_72/p2_2_12/a_16_0# vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1491 adder_top_01/carry_c3_72/p2_2_12/out adder_top_01/carry_c3_72/n1_3_01/out adder_top_01/carry_c3_72/p2_2_12/a_24_0# vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1492 adder_top_01/carry_c3_72/p2_2_12/out adder_top_01/phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1493 adder_top_01/g0 adder_top_01/g0bar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1494 adder_top_01/g0 adder_top_01/g0bar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1495 adder_top_01/g2 adder_top_01/g2bar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1496 adder_top_01/g2 adder_top_01/g2bar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1497 adder_top_01/g1 adder_top_01/g1bar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1498 adder_top_01/g1 adder_top_01/g1bar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1499 adder_top_01/g3 adder_top_01/g3bar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1500 adder_top_01/g3 adder_top_01/g3bar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1501 adder_top_01/dff_40/a_16_0# A4 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1502 adder_top_01/a0_dff adder_top_01/dff_40/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1503 adder_top_01/dff_40/a_16_n67# adder_top_01/phibar adder_top_01/dff_40/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1504 gnd adder_top_01/phibar adder_top_01/dff_40/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1505 adder_top_01/dff_40/a_66_0# adder_top_01/phibar adder_top_01/dff_40/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1506 adder_top_01/a0_dff adder_top_01/dff_40/a_66_0# vdd vdd pfet w=15 l=2
++  ad=140 pd=72 as=0 ps=0
+M1507 adder_top_01/dff_40/a_45_n69# adder_top_01/dff_40/a_16_n67# adder_top_01/dff_40/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1508 adder_top_01/dff_40/a_66_n69# adder_top_01/dff_40/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1509 vdd adder_top_01/phibar adder_top_01/dff_40/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1510 adder_top_01/dff_40/a_16_n67# A4 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1511 adder_top_01/dff_40/a_66_0# adder_top_01/dff_40/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1512 adder_top_01/s0_in adder_top_01/xor_90/a_21_n18# adder_top_01/c0_dff Gnd nfet w=4 l=2
++  ad=40 pd=36 as=74 ps=48
+M1513 adder_top_01/s0_in adder_top_01/c0_dff adder_top_01/p0 vdd pfet w=10 l=2
++  ad=105 pd=62 as=155 ps=92
+M1514 adder_top_01/xor_90/a_21_n18# adder_top_01/p0 gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1515 adder_top_01/c0_dff adder_top_01/p0 adder_top_01/s0_in vdd pfet w=11 l=2
++  ad=145 pd=74 as=0 ps=0
+M1516 adder_top_01/xor_90/a_21_n18# adder_top_01/p0 vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1517 adder_top_01/s0_in adder_top_01/c0_dff adder_top_01/xor_90/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1518 adder_top_01/dff_41/a_16_0# B4 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1519 adder_top_01/b0_dff adder_top_01/dff_41/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=74 pd=48 as=0 ps=0
+M1520 adder_top_01/dff_41/a_16_n67# adder_top_01/phibar adder_top_01/dff_41/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1521 gnd adder_top_01/phibar adder_top_01/dff_41/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1522 adder_top_01/dff_41/a_66_0# adder_top_01/phibar adder_top_01/dff_41/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1523 adder_top_01/b0_dff adder_top_01/dff_41/a_66_0# vdd vdd pfet w=15 l=2
++  ad=145 pd=74 as=0 ps=0
+M1524 adder_top_01/dff_41/a_45_n69# adder_top_01/dff_41/a_16_n67# adder_top_01/dff_41/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1525 adder_top_01/dff_41/a_66_n69# adder_top_01/dff_41/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1526 vdd adder_top_01/phibar adder_top_01/dff_41/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1527 adder_top_01/dff_41/a_16_n67# B4 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1528 adder_top_01/dff_41/a_66_0# adder_top_01/dff_41/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1529 adder_top_01/s1_in adder_top_01/xor_91/a_21_n18# adder_top_01/c1 Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1530 adder_top_01/s1_in adder_top_01/c1 adder_top_01/p1 vdd pfet w=10 l=2
++  ad=105 pd=62 as=155 ps=92
+M1531 adder_top_01/xor_91/a_21_n18# adder_top_01/p1 gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1532 adder_top_01/c1 adder_top_01/p1 adder_top_01/s1_in vdd pfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1533 adder_top_01/xor_91/a_21_n18# adder_top_01/p1 vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1534 adder_top_01/s1_in adder_top_01/c1 adder_top_01/xor_91/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1535 adder_top_01/g0bar adder_top_01/a0_dff vdd vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1536 vdd adder_top_01/b0_dff adder_top_01/g0bar vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1537 gnd adder_top_01/b0_dff adder_top_01/nand2_50/a_16_n44# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1538 adder_top_01/nand2_50/a_16_n44# adder_top_01/a0_dff adder_top_01/g0bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1539 adder_top_01/dff_42/a_16_0# A5 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1540 adder_top_01/a1_dff adder_top_01/dff_42/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1541 adder_top_01/dff_42/a_16_n67# adder_top_01/phibar adder_top_01/dff_42/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1542 gnd adder_top_01/phibar adder_top_01/dff_42/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1543 adder_top_01/dff_42/a_66_0# adder_top_01/phibar adder_top_01/dff_42/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1544 adder_top_01/a1_dff adder_top_01/dff_42/a_66_0# vdd vdd pfet w=15 l=2
++  ad=140 pd=72 as=0 ps=0
+M1545 adder_top_01/dff_42/a_45_n69# adder_top_01/dff_42/a_16_n67# adder_top_01/dff_42/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1546 adder_top_01/dff_42/a_66_n69# adder_top_01/dff_42/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1547 vdd adder_top_01/phibar adder_top_01/dff_42/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1548 adder_top_01/dff_42/a_16_n67# A5 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1549 adder_top_01/dff_42/a_66_0# adder_top_01/dff_42/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1550 adder_top_01/s2_in adder_top_01/xor_92/a_21_n18# adder_top_01/c2 Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1551 adder_top_01/s2_in adder_top_01/c2 adder_top_01/p2 vdd pfet w=10 l=2
++  ad=105 pd=62 as=155 ps=92
+M1552 adder_top_01/xor_92/a_21_n18# adder_top_01/p2 gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1553 adder_top_01/c2 adder_top_01/p2 adder_top_01/s2_in vdd pfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1554 adder_top_01/xor_92/a_21_n18# adder_top_01/p2 vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1555 adder_top_01/s2_in adder_top_01/c2 adder_top_01/xor_92/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1556 adder_top_01/g1bar adder_top_01/a1_dff vdd vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1557 vdd adder_top_01/b1_dff adder_top_01/g1bar vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1558 gnd adder_top_01/b1_dff adder_top_01/nand2_52/a_16_n44# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1559 adder_top_01/nand2_52/a_16_n44# adder_top_01/a1_dff adder_top_01/g1bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1560 adder_top_01/phi_1 clk vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1561 adder_top_01/phi_1 clk gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1562 adder_top_01/dff_43/a_16_0# B5 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1563 adder_top_01/b1_dff adder_top_01/dff_43/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=74 pd=48 as=0 ps=0
+M1564 adder_top_01/dff_43/a_16_n67# adder_top_01/phibar adder_top_01/dff_43/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1565 gnd adder_top_01/phibar adder_top_01/dff_43/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1566 adder_top_01/dff_43/a_66_0# adder_top_01/phibar adder_top_01/dff_43/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1567 adder_top_01/b1_dff adder_top_01/dff_43/a_66_0# vdd vdd pfet w=15 l=2
++  ad=145 pd=74 as=0 ps=0
+M1568 adder_top_01/dff_43/a_45_n69# adder_top_01/dff_43/a_16_n67# adder_top_01/dff_43/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1569 adder_top_01/dff_43/a_66_n69# adder_top_01/dff_43/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1570 vdd adder_top_01/phibar adder_top_01/dff_43/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1571 adder_top_01/dff_43/a_16_n67# B5 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1572 adder_top_01/dff_43/a_66_0# adder_top_01/dff_43/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1573 adder_top_01/s3_in adder_top_01/xor_93/a_21_n18# adder_top_01/c3 Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1574 adder_top_01/s3_in adder_top_01/c3 adder_top_01/p3 vdd pfet w=10 l=2
++  ad=105 pd=62 as=155 ps=92
+M1575 adder_top_01/xor_93/a_21_n18# adder_top_01/p3 gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1576 adder_top_01/c3 adder_top_01/p3 adder_top_01/s3_in vdd pfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1577 adder_top_01/xor_93/a_21_n18# adder_top_01/p3 vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1578 adder_top_01/s3_in adder_top_01/c3 adder_top_01/xor_93/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1579 adder_top_01/phibar_1 clk vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1580 adder_top_01/phibar_1 clk gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1581 adder_top_01/dff_44/a_16_0# A6 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1582 adder_top_01/a2_dff adder_top_01/dff_44/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1583 adder_top_01/dff_44/a_16_n67# adder_top_01/phibar adder_top_01/dff_44/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1584 gnd adder_top_01/phibar adder_top_01/dff_44/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1585 adder_top_01/dff_44/a_66_0# adder_top_01/phibar adder_top_01/dff_44/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1586 adder_top_01/a2_dff adder_top_01/dff_44/a_66_0# vdd vdd pfet w=15 l=2
++  ad=140 pd=72 as=0 ps=0
+M1587 adder_top_01/dff_44/a_45_n69# adder_top_01/dff_44/a_16_n67# adder_top_01/dff_44/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1588 adder_top_01/dff_44/a_66_n69# adder_top_01/dff_44/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1589 vdd adder_top_01/phibar adder_top_01/dff_44/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1590 adder_top_01/dff_44/a_16_n67# A6 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1591 adder_top_01/dff_44/a_66_0# adder_top_01/dff_44/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1592 adder_top_01/dff_45/a_16_0# B6 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1593 adder_top_01/b2_dff adder_top_01/dff_45/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=74 pd=48 as=0 ps=0
+M1594 adder_top_01/dff_45/a_16_n67# adder_top_01/phibar adder_top_01/dff_45/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1595 gnd adder_top_01/phibar adder_top_01/dff_45/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1596 adder_top_01/dff_45/a_66_0# adder_top_01/phibar adder_top_01/dff_45/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1597 adder_top_01/b2_dff adder_top_01/dff_45/a_66_0# vdd vdd pfet w=15 l=2
++  ad=145 pd=74 as=0 ps=0
+M1598 adder_top_01/dff_45/a_45_n69# adder_top_01/dff_45/a_16_n67# adder_top_01/dff_45/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1599 adder_top_01/dff_45/a_66_n69# adder_top_01/dff_45/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1600 vdd adder_top_01/phibar adder_top_01/dff_45/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1601 adder_top_01/dff_45/a_16_n67# B6 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1602 adder_top_01/dff_45/a_66_0# adder_top_01/dff_45/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1603 adder_top_01/g2bar adder_top_01/a2_dff vdd vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1604 vdd adder_top_01/b2_dff adder_top_01/g2bar vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1605 gnd adder_top_01/b2_dff adder_top_01/nand2_54/a_16_n44# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1606 adder_top_01/nand2_54/a_16_n44# adder_top_01/a2_dff adder_top_01/g2bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1607 adder_top_01/carry_c1_70/p2_1_10/a_16_0# adder_top_01/phibar vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1608 adder_top_01/carry_c1_70/p2_1_10/out adder_top_01/carry_c1_70/n1_3_00/out adder_top_01/carry_c1_70/p2_1_10/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1609 adder_top_01/carry_c1_70/p2_1_10/out adder_top_01/phibar gnd Gnd nfet w=4 l=2
++  ad=33 pd=24 as=0 ps=0
+M1610 adder_top_01/carry_c1_70/n1_3_00/out adder_top_01/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1611 adder_top_01/carry_c1_70/n1_3_00/a_25_n53# adder_top_01/c0_dff adder_top_01/carry_c1_70/n1_3_00/a_16_n53# Gnd nfet w=8 l=2
++  ad=48 pd=28 as=56 ps=30
+M1612 adder_top_01/carry_c1_70/n1_3_00/a_16_n53# adder_top_01/phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1613 adder_top_01/carry_c1_70/n1_3_00/out adder_top_01/p0 adder_top_01/carry_c1_70/n1_3_00/a_25_n53# Gnd nfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1614 adder_top_01/c1bar adder_top_01/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1615 adder_top_01/c1bar adder_top_01/carry_c1_70/p2_1_10/out adder_top_01/carry_c1_70/n3_2_20/a_16_n62# Gnd nfet w=8 l=2
++  ad=72 pd=34 as=120 ps=62
+M1616 adder_top_01/carry_c1_70/n3_2_20/a_16_n62# adder_top_01/phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1617 adder_top_01/carry_c1_70/n3_2_20/a_16_n62# adder_top_01/g0 adder_top_01/c1bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1618 adder_top_01/dff_46/a_16_0# A7 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1619 adder_top_01/a3_dff adder_top_01/dff_46/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1620 adder_top_01/dff_46/a_16_n67# adder_top_01/phibar adder_top_01/dff_46/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1621 gnd adder_top_01/phibar adder_top_01/dff_46/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1622 adder_top_01/dff_46/a_66_0# adder_top_01/phibar adder_top_01/dff_46/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1623 adder_top_01/a3_dff adder_top_01/dff_46/a_66_0# vdd vdd pfet w=15 l=2
++  ad=140 pd=72 as=0 ps=0
+M1624 adder_top_01/dff_46/a_45_n69# adder_top_01/dff_46/a_16_n67# adder_top_01/dff_46/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1625 adder_top_01/dff_46/a_66_n69# adder_top_01/dff_46/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1626 vdd adder_top_01/phibar adder_top_01/dff_46/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1627 adder_top_01/dff_46/a_16_n67# A7 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1628 adder_top_01/dff_46/a_66_0# adder_top_01/dff_46/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1629 adder_top_01/p0 adder_top_01/xor_51/a_21_n18# adder_top_01/b0_dff Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1630 adder_top_01/p0 adder_top_01/b0_dff adder_top_01/a0_dff vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1631 adder_top_01/xor_51/a_21_n18# adder_top_01/a0_dff gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1632 adder_top_01/b0_dff adder_top_01/a0_dff adder_top_01/p0 vdd pfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1633 adder_top_01/xor_51/a_21_n18# adder_top_01/a0_dff vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1634 adder_top_01/p0 adder_top_01/b0_dff adder_top_01/xor_51/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1635 adder_top_01/phi_3 adder_top_01/phi_2 vdd vdd pfet w=21 l=2
++  ad=147 pd=56 as=0 ps=0
+M1636 adder_top_01/phi_3 adder_top_01/phi_2 gnd Gnd nfet w=9 l=2
++  ad=62 pd=32 as=0 ps=0
+M1637 vdd adder_top_01/phi_2 adder_top_01/phi_3 vdd pfet w=21 l=2
++  ad=0 pd=0 as=0 ps=0
+M1638 gnd adder_top_01/phi_2 adder_top_01/phi_3 Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1639 adder_top_01/dff_47/a_16_0# B7 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1640 adder_top_01/b3_dff adder_top_01/dff_47/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=74 pd=48 as=0 ps=0
+M1641 adder_top_01/dff_47/a_16_n67# adder_top_01/phibar adder_top_01/dff_47/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1642 gnd adder_top_01/phibar adder_top_01/dff_47/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1643 adder_top_01/dff_47/a_66_0# adder_top_01/phibar adder_top_01/dff_47/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1644 adder_top_01/b3_dff adder_top_01/dff_47/a_66_0# vdd vdd pfet w=15 l=2
++  ad=145 pd=74 as=0 ps=0
+M1645 adder_top_01/dff_47/a_45_n69# adder_top_01/dff_47/a_16_n67# adder_top_01/dff_47/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1646 adder_top_01/dff_47/a_66_n69# adder_top_01/dff_47/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1647 vdd adder_top_01/phibar adder_top_01/dff_47/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1648 adder_top_01/dff_47/a_16_n67# B7 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1649 adder_top_01/dff_47/a_66_0# adder_top_01/dff_47/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1650 adder_top_01/p1 adder_top_01/xor_53/a_21_n18# adder_top_01/b1_dff Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1651 adder_top_01/p1 adder_top_01/b1_dff adder_top_01/a1_dff vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1652 adder_top_01/xor_53/a_21_n18# adder_top_01/a1_dff gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1653 adder_top_01/b1_dff adder_top_01/a1_dff adder_top_01/p1 vdd pfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1654 adder_top_01/xor_53/a_21_n18# adder_top_01/a1_dff vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1655 adder_top_01/p1 adder_top_01/b1_dff adder_top_01/xor_53/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1656 adder_top_01/g3bar adder_top_01/a3_dff vdd vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1657 vdd adder_top_01/b3_dff adder_top_01/g3bar vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1658 gnd adder_top_01/b3_dff adder_top_01/nand2_56/a_16_n44# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1659 adder_top_01/nand2_56/a_16_n44# adder_top_01/a3_dff adder_top_01/g3bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1660 adder_top_01/dff_48/a_16_0# C4_0 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1661 adder_top_01/c0_dff adder_top_01/dff_48/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=0 pd=0 as=0 ps=0
+M1662 adder_top_01/dff_48/a_16_n67# adder_top_01/phibar adder_top_01/dff_48/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1663 gnd adder_top_01/phibar adder_top_01/dff_48/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1664 adder_top_01/dff_48/a_66_0# adder_top_01/phibar adder_top_01/dff_48/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1665 adder_top_01/c0_dff adder_top_01/dff_48/a_66_0# vdd vdd pfet w=15 l=2
++  ad=0 pd=0 as=0 ps=0
+M1666 adder_top_01/dff_48/a_45_n69# adder_top_01/dff_48/a_16_n67# adder_top_01/dff_48/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1667 adder_top_01/dff_48/a_66_n69# adder_top_01/dff_48/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1668 vdd adder_top_01/phibar adder_top_01/dff_48/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1669 adder_top_01/dff_48/a_16_n67# C4_0 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1670 adder_top_01/dff_48/a_66_0# adder_top_01/dff_48/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1671 adder_top_01/p2 adder_top_01/xor_55/a_21_n18# adder_top_01/b2_dff Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1672 adder_top_01/p2 adder_top_01/b2_dff adder_top_01/a2_dff vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1673 adder_top_01/xor_55/a_21_n18# adder_top_01/a2_dff gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1674 adder_top_01/b2_dff adder_top_01/a2_dff adder_top_01/p2 vdd pfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1675 adder_top_01/xor_55/a_21_n18# adder_top_01/a2_dff vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1676 adder_top_01/p2 adder_top_01/b2_dff adder_top_01/xor_55/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1677 adder_top_01/carry_c4_73/n1_2_00/a_16_n42# adder_top_01/phi gnd Gnd nfet w=6 l=2
++  ad=48 pd=28 as=0 ps=0
+M1678 adder_top_01/carry_c4_73/n1_2_00/out adder_top_01/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1679 adder_top_01/carry_c4_73/n1_2_00/out adder_top_01/p3 adder_top_01/carry_c4_73/n1_2_00/a_16_n42# Gnd nfet w=6 l=2
++  ad=42 pd=26 as=0 ps=0
+M1680 adder_top_01/carry_c4_73/n1_3_02/out adder_top_01/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1681 adder_top_01/carry_c4_73/n1_3_02/a_25_n53# adder_top_01/p3 adder_top_01/carry_c4_73/n1_3_02/a_16_n53# Gnd nfet w=8 l=2
++  ad=48 pd=28 as=56 ps=30
+M1682 adder_top_01/carry_c4_73/n1_3_02/a_16_n53# adder_top_01/phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1683 adder_top_01/carry_c4_73/n1_3_02/out adder_top_01/p2 adder_top_01/carry_c4_73/n1_3_02/a_25_n53# Gnd nfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1684 adder_top_01/carry_c4_73/n1_3_03/out adder_top_01/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1685 adder_top_01/carry_c4_73/n1_3_03/a_25_n53# adder_top_01/c0_dff adder_top_01/carry_c4_73/n1_3_03/a_16_n53# Gnd nfet w=8 l=2
++  ad=48 pd=28 as=56 ps=30
+M1686 adder_top_01/carry_c4_73/n1_3_03/a_16_n53# adder_top_01/phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1687 adder_top_01/carry_c4_73/n1_3_03/out adder_top_01/p0 adder_top_01/carry_c4_73/n1_3_03/a_25_n53# Gnd nfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1688 adder_top_01/c4bar adder_top_01/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1689 adder_top_01/c4bar adder_top_01/carry_c4_73/n3_3_20/in_1 adder_top_01/carry_c4_73/n3_3_20/a_16_n71# Gnd nfet w=8 l=2
++  ad=128 pd=64 as=136 ps=66
+M1690 adder_top_01/carry_c4_73/n3_3_20/a_16_n71# adder_top_01/phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1691 adder_top_01/carry_c4_73/n3_3_20/a_16_n71# adder_top_01/carry_c4_73/n3_3_20/in_2 adder_top_01/c4bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1692 adder_top_01/c4bar adder_top_01/g3 adder_top_01/carry_c4_73/n3_3_20/a_16_n71# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1693 adder_top_01/carry_c4_73/n1_4_01/out adder_top_01/phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1694 adder_top_01/carry_c4_73/n1_4_01/out adder_top_01/p1 adder_top_01/carry_c4_73/n1_4_01/a_32_n64# Gnd nfet w=10 l=2
++  ad=70 pd=34 as=60 ps=32
+M1695 adder_top_01/carry_c4_73/n1_4_01/a_32_n64# adder_top_01/p2 adder_top_01/carry_c4_73/n1_4_01/a_25_n64# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=50 ps=30
+M1696 adder_top_01/carry_c4_73/n1_4_01/a_25_n64# adder_top_01/p3 adder_top_01/carry_c4_73/n1_4_01/a_16_n64# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=70 ps=34
+M1697 adder_top_01/carry_c4_73/n1_4_01/a_16_n64# adder_top_01/phi gnd Gnd nfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1698 adder_top_01/carry_c4_73/p2_2x2_10/a_16_0# adder_top_01/phibar vdd vdd pfet w=10 l=2
++  ad=130 pd=66 as=0 ps=0
+M1699 adder_top_01/carry_c4_73/p2_2x2_10/a_16_0# adder_top_01/carry_c4_73/n1_2_00/out adder_top_01/carry_c4_73/p2_2x2_10/a_34_0# vdd pfet w=10 l=2
++  ad=0 pd=0 as=50 ps=30
+M1700 adder_top_01/carry_c4_73/p2_2x2_10/a_50_0# adder_top_01/carry_c4_73/n1_4_01/out adder_top_01/carry_c4_73/p2_2x2_10/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1701 adder_top_01/carry_c4_73/p2_2x2_10/a_34_0# adder_top_01/g2bar adder_top_01/carry_c4_73/n3_3_20/in_1 vdd pfet w=10 l=2
++  ad=0 pd=0 as=120 ps=64
+M1702 adder_top_01/carry_c4_73/n3_3_20/in_1 adder_top_01/g0bar adder_top_01/carry_c4_73/p2_2x2_10/a_50_0# vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1703 adder_top_01/carry_c4_73/n3_3_20/in_1 adder_top_01/phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1704 adder_top_01/carry_c4_73/p2_2x2_11/a_16_0# adder_top_01/phibar vdd vdd pfet w=10 l=2
++  ad=130 pd=66 as=0 ps=0
+M1705 adder_top_01/carry_c4_73/p2_2x2_11/a_16_0# adder_top_01/carry_c4_73/n1_3_02/out adder_top_01/carry_c4_73/p2_2x2_11/a_34_0# vdd pfet w=10 l=2
++  ad=0 pd=0 as=50 ps=30
+M1706 adder_top_01/carry_c4_73/p2_2x2_11/a_50_0# adder_top_01/carry_c4_73/n1_4_01/out adder_top_01/carry_c4_73/p2_2x2_11/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1707 adder_top_01/carry_c4_73/p2_2x2_11/a_34_0# adder_top_01/g1bar adder_top_01/carry_c4_73/n3_3_20/in_2 vdd pfet w=10 l=2
++  ad=0 pd=0 as=120 ps=64
+M1708 adder_top_01/carry_c4_73/n3_3_20/in_2 adder_top_01/carry_c4_73/n1_3_03/out adder_top_01/carry_c4_73/p2_2x2_11/a_50_0# vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1709 adder_top_01/carry_c4_73/n3_3_20/in_2 adder_top_01/phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1710 adder_top_01/p3 adder_top_01/xor_57/a_21_n18# adder_top_01/b3_dff Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1711 adder_top_01/p3 adder_top_01/b3_dff adder_top_01/a3_dff vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1712 adder_top_01/xor_57/a_21_n18# adder_top_01/a3_dff gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1713 adder_top_01/b3_dff adder_top_01/a3_dff adder_top_01/p3 vdd pfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1714 adder_top_01/xor_57/a_21_n18# adder_top_01/a3_dff vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1715 adder_top_01/p3 adder_top_01/b3_dff adder_top_01/xor_57/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 adder_top_00/p0 adder_top_00/phibar 0.54fF
+C1 adder_top_01/carry_c3_72/n3_4_20/a_16_n80# adder_top_01/carry_c3_72/p2_2_11/out 0.22fF
+C2 adder_top_00/xor_93/a_21_n18# gnd 0.09fF
+C3 adder_top_00/p0 adder_top_00/carry_c2_71/n1_3_01/out 0.12fF
+C4 adder_top_00/dff_48/a_16_n67# vdd 0.10fF
+C5 gnd adder_top_00/b0_dff 0.23fF
+C6 adder_top_01/xor_90/a_21_n18# adder_top_01/c0_dff 0.01fF
+C7 adder_top_01/xor_93/a_21_n18# adder_top_01/s3_in 0.48fF
+C8 adder_top_01/phibar adder_top_01/dff_40/a_16_n67# 0.38fF
+C9 adder_top_00/phibar adder_top_00/c4_in 0.96fF
+C10 adder_top_01/g0 adder_top_01/carry_c1_70/p2_1_10/out 0.66fF
+C11 adder_top_01/dff_41/a_16_n67# adder_top_01/dff_41/a_37_n69# 0.15fF
+C12 adder_top_00/phibar adder_top_00/dff_102/a_37_n69# 0.30fF
+C13 adder_top_00/g2bar adder_top_00/a2_dff 0.15fF
+C14 adder_top_00/carry_c4_73/n1_3_03/out gnd 0.03fF
+C15 adder_top_00/c2 adder_top_00/p1 0.11fF
+C16 adder_top_00/c0_dff adder_top_00/g0bar 0.43fF
+C17 adder_top_00/p0 adder_top_00/b0_dff 0.35fF
+C18 B1 vdd 0.65fF
+C19 adder_top_00/c3 vdd 1.41fF
+C20 adder_top_01/b2_dff adder_top_01/c0_dff 0.22fF
+C21 adder_top_01/phi adder_top_01/p3 1.55fF
+C22 adder_top_01/c1bar adder_top_01/c1 0.07fF
+C23 vdd adder_top_00/g3 0.60fF
+C24 adder_top_01/carry_c3_72/p2_2_12/out adder_top_01/carry_c3_72/p2_2_11/out 1.23fF
+C25 adder_top_01/carry_c4_73/n1_2_00/out adder_top_01/p3 0.10fF
+C26 adder_top_00/dff_46/a_16_n67# adder_top_00/phibar 0.38fF
+C27 adder_top_01/g0 adder_top_01/phi 0.53fF
+C28 adder_top_01/c2bar adder_top_01/carry_c2_71/n3_3_20/a_16_n71# 0.75fF
+C29 adder_top_00/p2 vdd 2.48fF
+C30 adder_top_01/phi_3 gnd 0.04fF
+C31 adder_top_01/carry_c4_73/n3_3_20/in_2 gnd 0.12fF
+C32 adder_top_01/s0_in gnd 0.11fF
+C33 adder_top_01/c1 adder_top_01/xor_91/a_21_n18# 0.01fF
+C34 adder_top_00/dff_41/a_16_n67# adder_top_00/dff_41/a_37_n69# 0.15fF
+C35 adder_top_00/dff_47/a_16_n67# gnd 0.06fF
+C36 adder_top_00/dff_48/a_16_n67# adder_top_00/phibar 0.38fF
+C37 adder_top_00/c4bar adder_top_00/carry_c4_73/n3_3_20/in_2 0.11fF
+C38 adder_top_00/dff_101/a_66_0# gnd 0.01fF
+C39 adder_top_01/carry_c3_72/n1_3_02/out adder_top_01/phibar 0.13fF
+C40 adder_top_01/s3_in gnd 0.11fF
+C41 adder_top_01/phibar adder_top_01/dff_42/a_66_0# 0.20fF
+C42 adder_top_00/a3_dff adder_top_00/c0_dff 0.22fF
+C43 adder_top_01/g1bar adder_top_01/carry_c4_73/n1_3_03/out 0.11fF
+C44 vdd adder_top_00/dff_42/a_37_n69# 0.19fF
+C45 adder_top_00/g1bar adder_top_00/g0bar 2.98fF
+C46 adder_top_00/dff_103/a_16_n67# vdd 0.10fF
+C47 adder_top_01/c0_dff gnd 0.88fF
+C48 vdd A5 0.76fF
+C49 adder_top_00/phi vdd 5.14fF
+C50 adder_top_01/c1 vdd 1.41fF
+C51 vdd adder_top_00/dff_40/a_37_n69# 0.19fF
+C52 adder_top_01/p2 adder_top_01/c0_dff 0.32fF
+C53 adder_top_00/c3 adder_top_00/phibar 0.11fF
+C54 B1 adder_top_00/phibar 1.36fF
+C55 adder_top_00/phibar adder_top_00/g3 0.11fF
+C56 adder_top_00/p2 adder_top_00/phibar 0.54fF
+C57 vdd adder_top_01/carry_c4_73/p2_2x2_10/a_16_0# 0.20fF
+C58 adder_top_00/carry_c4_73/p2_2x2_11/a_16_0# adder_top_00/g1bar 0.09fF
+C59 adder_top_01/a2_dff adder_top_01/c0_dff 0.22fF
+C60 adder_top_01/dff_44/a_66_0# vdd 0.19fF
+C61 adder_top_00/xor_57/a_21_n18# adder_top_00/b3_dff 0.01fF
+C62 adder_top_00/carry_c4_73/n1_3_02/out gnd 0.03fF
+C63 B5 gnd 0.11fF
+C64 adder_top_01/phi adder_top_01/carry_c3_72/p2_2_10/out 0.09fF
+C65 adder_top_01/carry_c2_71/p2_2_10/out adder_top_01/c2bar 0.11fF
+C66 vdd adder_top_00/b2_dff 1.58fF
+C67 adder_top_01/dff_102/a_16_n67# adder_top_01/dff_102/a_37_n69# 0.15fF
+C68 vdd adder_top_01/carry_c1_70/p2_1_10/out 0.10fF
+C69 adder_top_01/dff_103/a_66_0# vdd 0.19fF
+C70 adder_top_00/c3 adder_top_00/xor_93/a_21_n18# 0.01fF
+C71 vdd adder_top_00/carry_c1_70/p2_1_10/out 0.10fF
+C72 adder_top_00/dff_42/a_37_n69# adder_top_00/phibar 0.30fF
+C73 adder_top_00/xor_91/a_21_n18# vdd 0.02fF
+C74 adder_top_01/g2 adder_top_01/g3 0.47fF
+C75 adder_top_00/p1 vdd 2.59fF
+C76 adder_top_01/dff_42/a_16_n67# adder_top_01/phibar 0.38fF
+C77 adder_top_00/dff_103/a_16_n67# adder_top_00/phibar 0.38fF
+C78 adder_top_00/phi adder_top_00/phibar 9.21fF
+C79 adder_top_01/c2 adder_top_01/xor_92/a_21_n18# 0.01fF
+C80 adder_top_01/s2_in adder_top_01/phibar 0.86fF
+C81 adder_top_00/dff_42/a_66_0# gnd 0.01fF
+C82 adder_top_01/carry_c3_72/p2_2_12/out adder_top_01/carry_c3_72/n3_4_20/a_16_n80# 0.22fF
+C83 adder_top_00/dff_44/a_16_n67# vdd 0.10fF
+C84 adder_top_00/phibar adder_top_00/dff_40/a_37_n69# 0.30fF
+C85 adder_top_01/g0bar gnd 3.81fF
+C86 adder_top_00/carry_c4_73/p2_2x2_11/a_16_0# adder_top_00/carry_c4_73/n3_3_20/in_2 0.48fF
+C87 adder_top_01/dff_42/a_37_n69# vdd 0.19fF
+C88 vdd adder_top_01/phi 5.14fF
+C89 adder_top_00/dff_48/a_37_n69# vdd 0.19fF
+C90 vdd adder_top_01/carry_c4_73/n1_2_00/out 0.17fF
+C91 adder_top_01/p3 adder_top_01/carry_c4_73/n1_4_01/out 0.12fF
+C92 adder_top_01/p2 adder_top_01/g0bar 1.20fF
+C93 adder_top_01/phibar adder_top_01/carry_c4_73/n1_3_03/out 1.27fF
+C94 adder_top_01/g2 adder_top_01/carry_c3_72/n1_3_01/out 0.11fF
+C95 adder_top_00/carry_c4_73/n3_3_20/in_1 adder_top_00/carry_c4_73/n3_3_20/a_16_n71# 0.21fF
+C96 adder_top_01/b0_dff adder_top_01/g0bar 0.41fF
+C97 adder_top_01/g2 adder_top_01/p0 0.11fF
+C98 adder_top_01/p1 gnd 5.12fF
+C99 vdd adder_top_01/carry_c4_73/p2_2x2_11/a_16_0# 0.20fF
+C100 adder_top_00/dff_101/a_16_n67# gnd 0.06fF
+C101 B2 gnd 0.22fF
+C102 adder_top_01/p2 adder_top_01/p1 3.44fF
+C103 adder_top_00/c2 adder_top_00/xor_92/a_21_n18# 0.01fF
+C104 adder_top_00/carry_c3_72/n1_3_01/out vdd 0.50fF
+C105 adder_top_00/p1 adder_top_00/xor_53/a_21_n18# 0.48fF
+C106 adder_top_00/p1 adder_top_00/phibar 1.95fF
+C107 adder_top_01/g1bar adder_top_01/phibar 1.82fF
+C108 adder_top_01/phi_2 adder_top_01/phi_1 0.07fF
+C109 adder_top_00/dff_44/a_16_n67# adder_top_00/phibar 0.38fF
+C110 adder_top_00/dff_40/a_16_n67# gnd 0.06fF
+C111 adder_top_00/g0 gnd 1.31fF
+C112 adder_top_00/dff_48/a_37_n69# adder_top_00/phibar 0.30fF
+C113 adder_top_00/dff_104/a_16_n67# adder_top_00/dff_104/a_37_n69# 0.15fF
+C114 adder_top_01/carry_c3_72/p2_2_10/out adder_top_01/carry_c3_72/p2_2_11/out 1.20fF
+C115 adder_top_01/dff_102/a_16_n67# gnd 0.06fF
+C116 adder_top_01/carry_c2_71/n1_2_00/out vdd 0.22fF
+C117 adder_top_00/p3 vdd 3.55fF
+C118 adder_top_00/dff_104/a_16_n67# vdd 0.10fF
+C119 adder_top_01/c3 adder_top_01/c2 0.29fF
+C120 adder_top_01/dff_44/a_16_n67# vdd 0.10fF
+C121 adder_top_00/carry_c3_72/n1_3_01/out adder_top_00/carry_c3_72/n1_3_02/out 0.86fF
+C122 adder_top_01/phibar_2 gnd 0.12fF
+C123 adder_top_00/carry_c3_72/p2_2_11/out adder_top_00/c3bar 0.11fF
+C124 adder_top_01/a3_dff adder_top_01/b3_dff 2.18fF
+C125 vdd adder_top_00/xor_51/a_21_n18# 0.02fF
+C126 vdd adder_top_00/carry_c3_72/n1_2_00/out 0.22fF
+C127 adder_top_01/dff_40/a_37_n69# adder_top_01/phibar 0.30fF
+C128 adder_top_01/carry_c3_72/n1_3_01/out adder_top_01/carry_c3_72/n1_3_02/out 0.86fF
+C129 adder_top_00/dff_41/a_16_n67# gnd 0.06fF
+C130 adder_top_00/g1 adder_top_00/g0bar 0.22fF
+C131 adder_top_00/carry_c4_73/n1_4_01/out adder_top_00/g1bar 0.22fF
+C132 adder_top_00/dff_47/a_66_0# vdd 0.19fF
+C133 S7 vdd 0.10fF
+C134 adder_top_00/carry_c3_72/n1_3_01/out adder_top_00/phibar 1.65fF
+C135 adder_top_01/b2_dff adder_top_01/g2bar 0.41fF
+C136 clk B0 0.11fF
+C137 vdd adder_top_01/carry_c3_72/p2_2_11/out 0.10fF
+C138 C4_0 B4 0.11fF
+C139 adder_top_01/c1 adder_top_01/c0_dff 0.11fF
+C140 adder_top_01/dff_101/a_16_n67# adder_top_01/phibar 0.38fF
+C141 adder_top_01/phibar B4 2.11fF
+C142 adder_top_00/b3_dff adder_top_00/g3bar 0.41fF
+C143 vdd adder_top_01/c4bar 0.52fF
+C144 adder_top_01/phibar adder_top_01/s1_in 0.86fF
+C145 adder_top_00/phibar_2 adder_top_00/phibar_1 0.16fF
+C146 vdd adder_top_01/carry_c4_73/n1_4_01/out 0.34fF
+C147 vdd adder_top_00/carry_c3_72/p2_2_12/out 0.10fF
+C148 vdd adder_top_00/dff_45/a_66_0# 0.19fF
+C149 adder_top_00/p3 adder_top_00/phibar 0.22fF
+C150 adder_top_01/dff_102/a_66_0# vdd 0.19fF
+C151 adder_top_01/phi_3 adder_top_01/phi 0.25fF
+C152 adder_top_01/g3 adder_top_01/carry_c4_73/n3_3_20/a_16_n71# 0.22fF
+C153 C4_0 adder_top_01/phibar 0.85fF
+C154 adder_top_01/dff_48/a_37_n69# adder_top_01/phibar 0.30fF
+C155 adder_top_00/dff_104/a_16_n67# adder_top_00/phibar 0.38fF
+C156 adder_top_01/carry_c4_73/n3_3_20/in_2 adder_top_01/phi 0.31fF
+C157 adder_top_00/b1_dff vdd 1.58fF
+C158 vdd adder_top_00/xor_92/a_21_n18# 0.02fF
+C159 adder_top_00/g2 vdd 0.54fF
+C160 adder_top_01/carry_c3_72/n1_2_00/out vdd 0.22fF
+C161 adder_top_00/a1_dff gnd 0.23fF
+C162 adder_top_00/carry_c4_73/n1_4_01/out adder_top_00/carry_c4_73/n3_3_20/in_2 0.09fF
+C163 C4_0 clk 0.11fF
+C164 adder_top_01/c2 vdd 1.41fF
+C165 adder_top_00/phibar adder_top_00/carry_c3_72/n1_2_00/out 0.24fF
+C166 adder_top_00/carry_c3_72/p2_2_10/out vdd 0.10fF
+C167 adder_top_00/carry_c2_71/n1_2_00/out gnd 0.15fF
+C168 adder_top_01/g2bar gnd 0.46fF
+C169 adder_top_00/dff_47/a_66_0# adder_top_00/phibar 0.20fF
+C170 adder_top_01/dff_47/a_16_n67# adder_top_01/phibar 0.38fF
+C171 C0 clk 0.11fF
+C172 adder_top_00/carry_c4_73/n3_3_20/in_1 adder_top_00/carry_c4_73/n3_3_20/in_2 1.03fF
+C173 adder_top_01/p2 adder_top_01/g2bar 1.98fF
+C174 adder_top_01/carry_c4_73/n3_3_20/in_2 adder_top_01/carry_c4_73/p2_2x2_11/a_16_0# 0.48fF
+C175 vdd adder_top_00/phi_1 0.22fF
+C176 adder_top_01/dff_47/a_37_n69# vdd 0.19fF
+C177 gnd adder_top_01/carry_c4_73/n3_3_20/in_1 0.12fF
+C178 adder_top_01/a2_dff adder_top_01/g2bar 0.15fF
+C179 adder_top_01/carry_c3_72/n3_4_20/a_16_n80# adder_top_01/carry_c3_72/p2_2_10/out 0.11fF
+C180 A6 gnd 0.11fF
+C181 adder_top_01/c0_dff adder_top_01/phi 1.49fF
+C182 gnd adder_top_00/dff_43/a_66_0# 0.01fF
+C183 vdd C8 0.10fF
+C184 adder_top_00/xor_51/a_21_n18# adder_top_00/b0_dff 0.01fF
+C185 adder_top_00/c2 adder_top_00/c1 0.29fF
+C186 S5 gnd 0.01fF
+C187 adder_top_00/phibar adder_top_00/dff_45/a_66_0# 0.20fF
+C188 adder_top_01/xor_51/a_21_n18# gnd 0.09fF
+C189 adder_top_00/dff_48/a_66_0# gnd 0.01fF
+C190 adder_top_01/p1 adder_top_01/c1 1.64fF
+C191 adder_top_01/a0_dff vdd 1.79fF
+C192 adder_top_00/b3_dff gnd 0.12fF
+C193 adder_top_00/b1_dff adder_top_00/xor_53/a_21_n18# 0.01fF
+C194 adder_top_00/g2 adder_top_00/phibar 0.32fF
+C195 A3 gnd 0.22fF
+C196 adder_top_00/b1_dff adder_top_00/phibar 0.11fF
+C197 adder_top_01/g3 adder_top_01/g1bar 2.86fF
+C198 adder_top_00/dff_44/a_37_n69# vdd 0.19fF
+C199 adder_top_00/s1_in gnd 0.11fF
+C200 adder_top_01/xor_53/a_21_n18# adder_top_01/b1_dff 0.01fF
+C201 adder_top_00/xor_90/a_21_n18# gnd 0.09fF
+C202 adder_top_01/xor_51/a_21_n18# adder_top_01/b0_dff 0.01fF
+C203 adder_top_01/carry_c3_72/p2_2_12/out adder_top_01/carry_c3_72/p2_2_10/out 0.20fF
+C204 adder_top_00/c0_dff adder_top_00/carry_c2_71/n1_2_02/out 0.10fF
+C205 adder_top_01/phi_2 gnd 0.16fF
+C206 adder_top_01/a1_dff gnd 0.23fF
+C207 adder_top_00/phi adder_top_00/g0 0.53fF
+C208 adder_top_01/phibar adder_top_01/dff_43/a_16_n67# 0.38fF
+C209 adder_top_00/dff_40/a_16_n67# adder_top_00/dff_40/a_37_n69# 0.15fF
+C210 adder_top_00/phibar_2 gnd 0.12fF
+C211 gnd adder_top_01/carry_c4_73/n1_3_02/out 0.03fF
+C212 adder_top_00/g2bar adder_top_00/g0bar 2.72fF
+C213 adder_top_01/g1bar adder_top_01/p0 0.22fF
+C214 adder_top_00/dff_45/a_16_n67# adder_top_00/dff_45/a_37_n69# 0.15fF
+C215 vdd adder_top_01/dff_43/a_37_n69# 0.19fF
+C216 adder_top_00/carry_c1_70/n3_2_20/a_16_n62# gnd 0.08fF
+C217 adder_top_01/g0bar adder_top_01/phi 0.97fF
+C218 adder_top_00/dff_44/a_66_0# gnd 0.01fF
+C219 adder_top_01/g0bar adder_top_01/carry_c4_73/n1_2_00/out 0.11fF
+C220 adder_top_01/carry_c2_71/n1_2_02/out adder_top_01/phibar 0.83fF
+C221 adder_top_01/carry_c3_72/p2_2_12/out vdd 0.10fF
+C222 adder_top_01/carry_c4_73/n3_3_20/in_2 adder_top_01/c4bar 0.11fF
+C223 adder_top_00/dff_44/a_37_n69# adder_top_00/phibar 0.30fF
+C224 adder_top_01/p1 adder_top_01/phi 1.24fF
+C225 adder_top_00/carry_c4_73/p2_2x2_10/a_16_0# vdd 0.20fF
+C226 adder_top_01/carry_c4_73/n3_3_20/in_2 adder_top_01/carry_c4_73/n1_4_01/out 0.09fF
+C227 gnd adder_top_00/carry_c4_73/n3_3_20/a_16_n71# 0.08fF
+C228 adder_top_01/dff_40/a_66_0# vdd 0.19fF
+C229 adder_top_00/p3 adder_top_00/carry_c4_73/n1_3_02/out 0.12fF
+C230 vdd adder_top_00/dff_100/a_16_n67# 0.10fF
+C231 adder_top_00/g0 adder_top_00/carry_c1_70/p2_1_10/out 0.66fF
+C232 adder_top_01/dff_100/a_37_n69# adder_top_01/dff_100/a_16_n67# 0.15fF
+C233 adder_top_01/c3 adder_top_01/p3 1.31fF
+C234 adder_top_01/phibar_1 gnd 0.12fF
+C235 adder_top_01/c2bar gnd 0.17fF
+C236 adder_top_01/g3 adder_top_01/phibar 0.11fF
+C237 adder_top_00/dff_104/a_66_0# gnd 0.01fF
+C238 vdd adder_top_00/c1 1.41fF
+C239 adder_top_00/dff_46/a_66_0# vdd 0.19fF
+C240 A2 clk 0.11fF
+C241 adder_top_01/dff_100/a_16_n67# vdd 0.10fF
+C242 adder_top_01/carry_c2_71/p2_2_11/out adder_top_01/c2bar 0.11fF
+C243 A4 vdd 0.22fF
+C244 adder_top_00/g2bar adder_top_00/carry_c4_73/n1_2_00/out 0.94fF
+C245 adder_top_01/xor_53/a_21_n18# vdd 0.02fF
+C246 adder_top_01/xor_92/a_21_n18# vdd 0.02fF
+C247 adder_top_01/carry_c2_71/n1_2_00/out adder_top_01/g0bar 0.56fF
+C248 adder_top_00/c0_dff gnd 0.88fF
+C249 adder_top_01/c1bar adder_top_01/g0 0.11fF
+C250 B3 gnd 0.22fF
+C251 adder_top_01/carry_c3_72/n1_3_01/out adder_top_01/phibar 1.65fF
+C252 adder_top_00/dff_103/a_16_n67# adder_top_00/dff_103/a_37_n69# 0.15fF
+C253 adder_top_01/c2 adder_top_01/c0_dff 0.11fF
+C254 adder_top_01/p0 adder_top_01/phibar 0.54fF
+C255 adder_top_01/g3bar adder_top_01/p3 0.13fF
+C256 adder_top_01/dff_48/a_66_0# vdd 0.19fF
+C257 adder_top_00/dff_100/a_16_n67# adder_top_00/phibar 0.38fF
+C258 adder_top_01/p1 adder_top_01/carry_c2_71/n1_2_00/out 0.10fF
+C259 A1 B0 4.29fF
+C260 adder_top_00/c0_dff adder_top_00/p0 12.01fF
+C261 adder_top_00/s0_in gnd 0.11fF
+C262 adder_top_01/g2bar adder_top_01/carry_c4_73/p2_2x2_10/a_16_0# 0.09fF
+C263 adder_top_01/dff_46/a_16_n67# adder_top_01/phibar 0.38fF
+C264 vdd adder_top_01/p3 3.55fF
+C265 adder_top_00/dff_46/a_66_0# adder_top_00/phibar 0.20fF
+C266 adder_top_00/c1bar gnd 0.14fF
+C267 adder_top_01/carry_c4_73/p2_2x2_10/a_16_0# adder_top_01/carry_c4_73/n3_3_20/in_1 0.48fF
+C268 adder_top_01/g0 vdd 0.11fF
+C269 adder_top_01/dff_103/a_16_n67# gnd 0.06fF
+C270 adder_top_01/dff_104/a_66_0# gnd 0.01fF
+C271 adder_top_00/s2_in gnd 0.11fF
+C272 adder_top_00/g1bar gnd 3.50fF
+C273 adder_top_00/c2 vdd 1.41fF
+C274 adder_top_01/g0bar adder_top_01/carry_c4_73/n1_4_01/out 1.25fF
+C275 adder_top_01/b1_dff vdd 1.58fF
+C276 adder_top_00/xor_55/a_21_n18# gnd 0.09fF
+C277 adder_top_00/carry_c1_70/n1_3_00/out gnd 0.03fF
+C278 adder_top_01/g2 gnd 1.36fF
+C279 adder_top_00/carry_c2_71/n1_2_00/out adder_top_00/p1 0.10fF
+C280 adder_top_01/p2 adder_top_01/g2 0.22fF
+C281 adder_top_01/carry_c1_70/n1_3_00/out adder_top_01/phibar 0.69fF
+C282 adder_top_01/g1 adder_top_01/g1bar 0.07fF
+C283 adder_top_00/p0 adder_top_00/g1bar 0.22fF
+C284 adder_top_01/g2bar adder_top_01/phi 0.22fF
+C285 vdd adder_top_01/dff_104/a_16_n67# 0.10fF
+C286 adder_top_00/g3 adder_top_00/carry_c4_73/n3_3_20/a_16_n71# 0.22fF
+C287 gnd adder_top_01/dff_40/a_16_n67# 0.06fF
+C288 clk A1 0.11fF
+C289 adder_top_01/g2bar adder_top_01/carry_c4_73/n1_2_00/out 0.94fF
+C290 adder_top_00/carry_c4_73/n1_4_01/out adder_top_00/g2bar 0.11fF
+C291 adder_top_01/c3 vdd 1.41fF
+C292 gnd adder_top_00/carry_c4_73/n3_3_20/in_2 0.12fF
+C293 vdd adder_top_00/dff_41/a_66_0# 0.19fF
+C294 adder_top_01/p1 adder_top_01/c2 0.11fF
+C295 adder_top_01/phi adder_top_01/carry_c4_73/n3_3_20/in_1 0.10fF
+C296 adder_top_00/g2bar adder_top_00/carry_c4_73/n3_3_20/in_1 0.15fF
+C297 adder_top_01/carry_c4_73/n1_2_00/out adder_top_01/carry_c4_73/n3_3_20/in_1 0.09fF
+C298 S4 gnd 0.01fF
+C299 adder_top_00/a2_dff gnd 0.23fF
+C300 adder_top_01/c1bar vdd 0.21fF
+C301 adder_top_00/carry_c4_73/n1_2_00/out adder_top_00/g0bar 0.11fF
+C302 adder_top_01/carry_c2_71/n1_3_01/out adder_top_01/phibar 0.13fF
+C303 vdd adder_top_01/dff_41/a_66_0# 0.19fF
+C304 adder_top_01/dff_45/a_16_n67# adder_top_01/phibar 0.38fF
+C305 vdd adder_top_01/carry_c3_72/p2_2_10/out 0.10fF
+C306 adder_top_00/xor_91/a_21_n18# adder_top_00/s1_in 0.48fF
+C307 S0 gnd 0.01fF
+C308 adder_top_01/g0bar adder_top_01/a0_dff 0.15fF
+C309 adder_top_00/c3 adder_top_00/c0_dff 0.11fF
+C310 adder_top_00/g1 adder_top_00/carry_c2_71/n1_2_02/out 0.11fF
+C311 vdd adder_top_01/xor_91/a_21_n18# 0.02fF
+C312 adder_top_00/c0_dff adder_top_00/g3 0.11fF
+C313 vdd adder_top_01/dff_45/a_37_n69# 0.19fF
+C314 adder_top_00/p2 adder_top_00/c0_dff 0.32fF
+C315 adder_top_00/a0_dff vdd 1.79fF
+C316 adder_top_01/g3bar vdd 0.29fF
+C317 vdd adder_top_01/dff_101/a_37_n69# 0.19fF
+C318 adder_top_01/dff_100/a_37_n69# vdd 0.19fF
+C319 adder_top_00/dff_42/a_16_n67# gnd 0.06fF
+C320 adder_top_01/carry_c3_72/n1_3_02/out gnd 0.03fF
+C321 adder_top_01/dff_48/a_16_n67# vdd 0.10fF
+C322 gnd adder_top_01/dff_42/a_66_0# 0.01fF
+C323 adder_top_00/dff_104/a_37_n69# vdd 0.19fF
+C324 adder_top_00/carry_c2_71/p2_2_11/out adder_top_00/carry_c2_71/p2_2_10/out 1.12fF
+C325 adder_top_01/dff_45/a_66_0# adder_top_01/phibar 0.20fF
+C326 adder_top_00/carry_c1_70/n3_2_20/a_16_n62# adder_top_00/carry_c1_70/p2_1_10/out 0.21fF
+C327 adder_top_00/dff_41/a_66_0# adder_top_00/phibar 0.20fF
+C328 adder_top_00/carry_c2_71/p2_2_11/out gnd 0.12fF
+C329 B6 vdd 0.76fF
+C330 adder_top_01/g1 adder_top_01/phibar 0.11fF
+C331 adder_top_01/g3 adder_top_01/p0 0.11fF
+C332 adder_top_01/dff_100/a_66_0# adder_top_01/phibar 0.20fF
+C333 vdd adder_top_01/dff_103/a_37_n69# 0.19fF
+C334 adder_top_00/phi adder_top_00/c0_dff 1.49fF
+C335 adder_top_01/dff_47/a_66_0# adder_top_01/phibar 0.20fF
+C336 adder_top_01/carry_c2_71/p2_2_10/out adder_top_01/carry_c2_71/n3_3_20/a_16_n71# 0.11fF
+C337 adder_top_00/g1bar adder_top_00/g3 2.86fF
+C338 adder_top_00/p2 adder_top_00/g1bar 1.32fF
+C339 adder_top_01/carry_c4_73/n1_3_02/out adder_top_01/carry_c4_73/p2_2x2_11/a_16_0# 0.09fF
+C340 adder_top_00/p2 adder_top_00/xor_55/a_21_n18# 0.48fF
+C341 adder_top_00/dff_46/a_37_n69# adder_top_00/dff_46/a_16_n67# 0.15fF
+C342 B7 vdd 0.76fF
+C343 adder_top_00/dff_43/a_16_n67# vdd 0.10fF
+C344 vdd adder_top_00/carry_c3_72/n1_3_02/out 0.32fF
+C345 adder_top_01/dff_101/a_66_0# adder_top_01/phibar 0.20fF
+C346 adder_top_00/c0_dff adder_top_00/b2_dff 0.22fF
+C347 adder_top_00/p3 adder_top_00/b3_dff 0.35fF
+C348 adder_top_00/dff_104/a_37_n69# adder_top_00/phibar 0.30fF
+C349 adder_top_01/g2bar adder_top_01/carry_c4_73/n1_4_01/out 0.11fF
+C350 adder_top_00/carry_c4_73/n1_4_01/out adder_top_00/g0bar 1.25fF
+C351 adder_top_00/g1 adder_top_00/carry_c2_71/p2_2_10/out 0.66fF
+C352 adder_top_01/carry_c4_73/n3_3_20/a_16_n71# gnd 0.08fF
+C353 adder_top_01/dff_46/a_66_0# vdd 0.19fF
+C354 adder_top_01/phi_1 clk 0.07fF
+C355 adder_top_01/c0_dff adder_top_01/p3 0.11fF
+C356 gnd S6 0.01fF
+C357 adder_top_00/xor_53/a_21_n18# vdd 0.02fF
+C358 adder_top_01/dff_42/a_16_n67# gnd 0.06fF
+C359 adder_top_00/b1_dff adder_top_00/a1_dff 3.25fF
+C360 vdd adder_top_00/phibar 12.49fF
+C361 adder_top_01/s2_in gnd 0.11fF
+C362 adder_top_00/carry_c4_73/n3_3_20/in_1 adder_top_00/g0bar 0.09fF
+C363 adder_top_00/g1 gnd 0.74fF
+C364 adder_top_00/phi adder_top_00/g1bar 0.43fF
+C365 adder_top_00/a0_dff adder_top_00/b0_dff 3.22fF
+C366 vdd adder_top_00/carry_c2_71/n1_3_01/out 0.33fF
+C367 adder_top_01/carry_c2_71/n1_3_01/out adder_top_01/carry_c2_71/n1_2_02/out 0.87fF
+C368 adder_top_01/carry_c4_73/n3_3_20/in_1 adder_top_01/carry_c4_73/n1_4_01/out 0.09fF
+C369 adder_top_00/carry_c4_73/n3_3_20/in_2 adder_top_00/g3 0.99fF
+C370 adder_top_00/c0_dff adder_top_00/p1 1.13fF
+C371 adder_top_01/b1_dff adder_top_01/c0_dff 0.11fF
+C372 gnd adder_top_01/carry_c4_73/n1_3_03/out 0.03fF
+C373 adder_top_00/p0 adder_top_00/g1 0.22fF
+C374 adder_top_00/xor_93/a_21_n18# vdd 0.02fF
+C375 adder_top_01/c3 adder_top_01/s3_in 0.35fF
+C376 vdd adder_top_00/b0_dff 1.47fF
+C377 adder_top_00/c2bar adder_top_00/carry_c2_71/p2_2_10/out 0.11fF
+C378 adder_top_01/carry_c1_70/n3_2_20/a_16_n62# gnd 0.08fF
+C379 adder_top_00/dff_43/a_16_n67# adder_top_00/phibar 0.38fF
+C380 adder_top_00/carry_c3_72/n1_3_02/out adder_top_00/phibar 0.13fF
+C381 adder_top_01/p1 adder_top_01/xor_53/a_21_n18# 0.48fF
+C382 adder_top_00/xor_55/a_21_n18# adder_top_00/b2_dff 0.01fF
+C383 adder_top_01/c3 adder_top_01/c0_dff 0.11fF
+C384 adder_top_01/dff_102/a_37_n69# adder_top_01/phibar 0.30fF
+C385 adder_top_00/c2bar gnd 0.17fF
+C386 adder_top_01/a3_dff gnd 0.10fF
+C387 adder_top_00/phi adder_top_00/carry_c4_73/n3_3_20/in_2 0.31fF
+C388 adder_top_00/phibar_1 clk 0.07fF
+C389 A7 C4_0 0.11fF
+C390 A7 adder_top_01/phibar 1.09fF
+C391 adder_top_00/carry_c4_73/n1_3_03/out vdd 0.28fF
+C392 adder_top_01/g1bar gnd 3.50fF
+C393 adder_top_01/g1 adder_top_01/carry_c2_71/n1_2_02/out 0.11fF
+C394 adder_top_00/g1bar adder_top_00/p1 1.08fF
+C395 adder_top_00/carry_c4_73/n1_4_01/out adder_top_00/carry_c4_73/n1_2_00/out 1.42fF
+C396 adder_top_00/phibar adder_top_00/carry_c2_71/n1_3_01/out 0.13fF
+C397 adder_top_01/b3_dff adder_top_01/xor_57/a_21_n18# 0.01fF
+C398 adder_top_01/g0bar adder_top_01/p3 0.22fF
+C399 adder_top_01/dff_46/a_37_n69# vdd 0.19fF
+C400 adder_top_01/p2 adder_top_01/g1bar 1.32fF
+C401 adder_top_01/carry_c4_73/n1_3_02/out adder_top_01/carry_c4_73/n1_4_01/out 1.39fF
+C402 adder_top_01/g0 adder_top_01/g0bar 0.07fF
+C403 adder_top_01/c4_in adder_top_01/phibar 0.96fF
+C404 adder_top_01/phi_3 vdd 0.42fF
+C405 adder_top_00/carry_c4_73/n1_2_00/out adder_top_00/carry_c4_73/n3_3_20/in_1 0.09fF
+C406 adder_top_01/carry_c4_73/n3_3_20/in_2 vdd 0.17fF
+C407 adder_top_01/s0_in vdd 0.15fF
+C408 adder_top_01/carry_c2_71/n1_3_01/out adder_top_01/p0 0.12fF
+C409 adder_top_01/p1 adder_top_01/p3 0.31fF
+C410 adder_top_01/g2 adder_top_01/phi 0.52fF
+C411 adder_top_01/dff_41/a_16_n67# adder_top_01/phibar 0.38fF
+C412 adder_top_01/g1 adder_top_01/carry_c2_71/n3_3_20/a_16_n71# 0.21fF
+C413 adder_top_00/dff_42/a_16_n67# adder_top_00/dff_42/a_37_n69# 0.15fF
+C414 adder_top_00/dff_47/a_16_n67# vdd 0.10fF
+C415 adder_top_00/a2_dff adder_top_00/b2_dff 2.51fF
+C416 adder_top_00/carry_c3_72/p2_2_11/out gnd 0.12fF
+C417 adder_top_00/dff_101/a_66_0# vdd 0.19fF
+C418 adder_top_00/p3 adder_top_00/c0_dff 0.11fF
+C419 adder_top_01/s3_in vdd 0.26fF
+C420 adder_top_01/p1 adder_top_01/b1_dff 0.35fF
+C421 adder_top_01/dff_44/a_16_n67# adder_top_01/dff_44/a_37_n69# 0.15fF
+C422 B0 gnd 0.22fF
+C423 adder_top_01/dff_41/a_37_n69# vdd 0.19fF
+C424 adder_top_00/phi adder_top_00/carry_c2_71/p2_2_11/out 0.09fF
+C425 vdd adder_top_01/c0_dff 4.01fF
+C426 adder_top_00/carry_c4_73/n1_3_03/out adder_top_00/phibar 1.27fF
+C427 adder_top_01/dff_101/a_16_n67# gnd 0.06fF
+C428 gnd B4 0.11fF
+C429 adder_top_00/dff_45/a_16_n67# gnd 0.06fF
+C430 gnd adder_top_01/s1_in 0.11fF
+C431 adder_top_01/dff_43/a_66_0# adder_top_01/phibar 0.20fF
+C432 adder_top_01/g1 adder_top_01/p0 0.22fF
+C433 adder_top_00/carry_c4_73/n1_3_02/out vdd 0.28fF
+C434 adder_top_00/g2bar gnd 0.46fF
+C435 B5 vdd 0.76fF
+C436 C4_0 gnd 19.73fF
+C437 adder_top_01/phibar gnd 3.60fF
+C438 adder_top_00/p3 adder_top_00/g1bar 0.52fF
+C439 adder_top_00/dff_47/a_16_n67# adder_top_00/phibar 0.38fF
+C440 adder_top_00/c3bar gnd 0.15fF
+C441 adder_top_01/c2 adder_top_01/c2bar 0.07fF
+C442 adder_top_00/dff_101/a_66_0# adder_top_00/phibar 0.20fF
+C443 C0 gnd 0.11fF
+C444 adder_top_00/carry_c3_72/p2_2_11/out adder_top_00/carry_c3_72/n3_4_20/a_16_n80# 0.22fF
+C445 adder_top_01/carry_c2_71/p2_2_10/out adder_top_01/g1 0.66fF
+C446 adder_top_01/p2 adder_top_01/phibar 0.54fF
+C447 clk gnd 0.32fF
+C448 adder_top_00/g2bar adder_top_00/p0 0.11fF
+C449 adder_top_00/g2 adder_top_00/c0_dff 0.22fF
+C450 adder_top_01/dff_47/a_16_n67# gnd 0.06fF
+C451 adder_top_00/c0_dff adder_top_00/b1_dff 0.11fF
+C452 adder_top_00/g1bar adder_top_00/carry_c3_72/n1_2_00/out 0.65fF
+C453 adder_top_00/carry_c4_73/n1_4_01/out adder_top_00/carry_c4_73/n3_3_20/in_1 0.09fF
+C454 vdd adder_top_00/dff_42/a_66_0# 0.19fF
+C455 adder_top_00/phi adder_top_00/g1 4.72fF
+C456 adder_top_01/dff_104/a_16_n67# adder_top_01/dff_104/a_37_n69# 0.15fF
+C457 adder_top_01/g0bar vdd 1.38fF
+C458 gnd adder_top_00/c4bar 0.06fF
+C459 adder_top_00/dff_43/a_37_n69# vdd 0.19fF
+C460 adder_top_01/g2 adder_top_01/carry_c3_72/p2_2_11/out 0.09fF
+C461 adder_top_01/b3_dff gnd 0.12fF
+C462 adder_top_00/carry_c4_73/n1_3_02/out adder_top_00/phibar 0.09fF
+C463 adder_top_00/dff_103/a_66_0# gnd 0.01fF
+C464 adder_top_01/p1 vdd 2.59fF
+C465 adder_top_00/dff_101/a_16_n67# vdd 0.10fF
+C466 adder_top_00/a3_dff adder_top_00/g3bar 0.15fF
+C467 adder_top_00/c3bar adder_top_00/carry_c3_72/n3_4_20/a_16_n80# 1.26fF
+C468 B2 vdd 0.65fF
+C469 adder_top_00/s1_in adder_top_00/c1 0.35fF
+C470 adder_top_00/g2 adder_top_00/g1bar 0.22fF
+C471 adder_top_00/b1_dff adder_top_00/g1bar 0.41fF
+C472 adder_top_00/xor_92/a_21_n18# adder_top_00/s2_in 0.48fF
+C473 adder_top_01/g2bar adder_top_01/p3 0.64fF
+C474 adder_top_00/dff_43/a_16_n67# adder_top_00/dff_43/a_37_n69# 0.15fF
+C475 adder_top_00/c4bar adder_top_00/c4_in 0.07fF
+C476 adder_top_00/g1 adder_top_00/p1 0.22fF
+C477 adder_top_00/dff_42/a_66_0# adder_top_00/phibar 0.20fF
+C478 adder_top_00/dff_40/a_16_n67# vdd 0.10fF
+C479 vdd adder_top_00/g0 0.11fF
+C480 gnd adder_top_01/dff_43/a_16_n67# 0.06fF
+C481 adder_top_01/dff_42/a_16_n67# adder_top_01/dff_42/a_37_n69# 0.15fF
+C482 adder_top_00/dff_43/a_37_n69# adder_top_00/phibar 0.30fF
+C483 adder_top_00/s3_in gnd 0.11fF
+C484 adder_top_01/dff_102/a_16_n67# vdd 0.10fF
+C485 adder_top_01/carry_c1_70/n3_2_20/a_16_n62# adder_top_01/carry_c1_70/p2_1_10/out 0.21fF
+C486 adder_top_00/carry_c4_73/n1_3_03/out adder_top_00/carry_c4_73/n1_3_02/out 0.11fF
+C487 vdd adder_top_01/dff_104/a_37_n69# 0.19fF
+C488 gnd adder_top_00/g0bar 3.81fF
+C489 adder_top_01/s0_in adder_top_01/c0_dff 0.35fF
+C490 adder_top_01/carry_c2_71/n1_2_02/out gnd 0.04fF
+C491 adder_top_00/g2bar adder_top_00/g3 0.22fF
+C492 adder_top_00/dff_101/a_16_n67# adder_top_00/phibar 0.38fF
+C493 adder_top_00/phi adder_top_00/carry_c3_72/p2_2_11/out 0.09fF
+C494 adder_top_01/phibar_2 vdd 0.63fF
+C495 adder_top_00/p2 adder_top_00/g2bar 1.98fF
+C496 B2 adder_top_00/phibar 1.11fF
+C497 adder_top_00/phi B0 0.35fF
+C498 adder_top_00/c3 adder_top_00/c3bar 0.07fF
+C499 vdd adder_top_00/dff_41/a_16_n67# 0.10fF
+C500 adder_top_00/p0 adder_top_00/g0bar 2.73fF
+C501 B1 clk 0.11fF
+C502 adder_top_01/carry_c2_71/n3_3_20/a_16_n71# gnd 0.08fF
+C503 B4 A5 4.29fF
+C504 adder_top_00/g0 adder_top_00/phibar 2.56fF
+C505 adder_top_00/a3_dff gnd 0.10fF
+C506 adder_top_00/dff_40/a_16_n67# adder_top_00/phibar 0.38fF
+C507 adder_top_01/g2 adder_top_01/carry_c3_72/n3_4_20/a_16_n80# 0.21fF
+C508 A2 gnd 0.22fF
+C509 adder_top_01/p3 adder_top_01/carry_c4_73/n1_3_02/out 0.12fF
+C510 adder_top_01/carry_c2_71/p2_2_11/out adder_top_01/carry_c2_71/n3_3_20/a_16_n71# 0.22fF
+C511 adder_top_01/g1bar adder_top_01/phi 0.43fF
+C512 adder_top_01/g3 gnd 1.46fF
+C513 adder_top_01/b1_dff adder_top_01/a1_dff 3.25fF
+C514 adder_top_01/c1 adder_top_01/s1_in 0.35fF
+C515 adder_top_00/phi adder_top_00/g2bar 0.22fF
+C516 adder_top_01/p2 adder_top_01/g3 0.32fF
+C517 adder_top_00/c4bar adder_top_00/g3 0.11fF
+C518 C4_0 A5 0.11fF
+C519 adder_top_01/phibar A5 1.70fF
+C520 adder_top_00/c0_dff adder_top_00/c1 0.11fF
+C521 adder_top_01/g1bar adder_top_01/carry_c4_73/p2_2x2_11/a_16_0# 0.09fF
+C522 adder_top_01/carry_c3_72/n1_3_01/out gnd 0.14fF
+C523 adder_top_00/carry_c4_73/n1_2_00/out gnd 0.15fF
+C524 vdd adder_top_00/a1_dff 1.90fF
+C525 adder_top_00/dff_103/a_37_n69# vdd 0.19fF
+C526 adder_top_00/carry_c2_71/n1_2_00/out vdd 0.22fF
+C527 adder_top_01/g2bar vdd 1.10fF
+C528 adder_top_01/p0 gnd 0.87fF
+C529 adder_top_00/dff_101/a_37_n69# vdd 0.19fF
+C530 adder_top_01/g2 adder_top_01/carry_c3_72/p2_2_12/out 0.20fF
+C531 adder_top_00/dff_41/a_16_n67# adder_top_00/phibar 0.38fF
+C532 adder_top_01/p2 adder_top_01/carry_c3_72/n1_3_01/out 0.12fF
+C533 adder_top_00/g2bar adder_top_00/b2_dff 0.41fF
+C534 adder_top_01/p2 adder_top_01/p0 0.22fF
+C535 adder_top_01/dff_44/a_66_0# adder_top_01/phibar 0.20fF
+C536 vdd adder_top_01/carry_c4_73/n3_3_20/in_1 0.17fF
+C537 adder_top_01/carry_c4_73/n3_3_20/a_16_n71# adder_top_01/c4bar 0.75fF
+C538 adder_top_01/g0bar adder_top_01/c0_dff 0.43fF
+C539 adder_top_01/b0_dff adder_top_01/p0 0.35fF
+C540 S2 gnd 0.01fF
+C541 adder_top_01/dff_46/a_16_n67# gnd 0.06fF
+C542 A6 vdd 0.76fF
+C543 adder_top_01/carry_c2_71/p2_2_10/out gnd 0.12fF
+C544 adder_top_01/phi B4 0.35fF
+C545 vdd adder_top_00/dff_43/a_66_0# 0.19fF
+C546 adder_top_01/dff_103/a_66_0# adder_top_01/phibar 0.20fF
+C547 adder_top_00/c1bar adder_top_00/c1 0.07fF
+C548 adder_top_01/carry_c2_71/p2_2_10/out adder_top_01/carry_c2_71/p2_2_11/out 1.12fF
+C549 vdd S5 0.10fF
+C550 adder_top_01/xor_51/a_21_n18# vdd 0.02fF
+C551 adder_top_00/dff_48/a_66_0# vdd 0.19fF
+C552 adder_top_00/c3 adder_top_00/s3_in 0.35fF
+C553 adder_top_01/p1 adder_top_01/c0_dff 1.13fF
+C554 adder_top_00/b3_dff vdd 1.58fF
+C555 adder_top_00/c2 adder_top_00/c0_dff 0.11fF
+C556 vdd A3 0.65fF
+C557 adder_top_01/carry_c4_73/n1_3_03/out adder_top_01/carry_c4_73/n1_4_01/out 1.42fF
+C558 adder_top_00/p2 adder_top_00/g0bar 1.20fF
+C559 adder_top_00/a1_dff adder_top_00/phibar 0.11fF
+C560 adder_top_00/s1_in vdd 0.26fF
+C561 adder_top_01/phibar adder_top_01/phi 9.21fF
+C562 vdd adder_top_00/xor_90/a_21_n18# 0.02fF
+C563 adder_top_00/dff_103/a_37_n69# adder_top_00/phibar 0.30fF
+C564 adder_top_01/c2 adder_top_01/s2_in 0.35fF
+C565 adder_top_01/dff_42/a_37_n69# adder_top_01/phibar 0.30fF
+C566 adder_top_00/carry_c2_71/n1_2_00/out adder_top_00/phibar 0.24fF
+C567 adder_top_01/phibar adder_top_01/carry_c4_73/n1_2_00/out 0.20fF
+C568 A1 gnd 0.22fF
+C569 adder_top_00/dff_101/a_37_n69# adder_top_00/phibar 0.30fF
+C570 adder_top_01/carry_c1_70/n1_3_00/out gnd 0.03fF
+C571 adder_top_01/phi_2 vdd 0.33fF
+C572 S3 gnd 0.01fF
+C573 adder_top_01/a1_dff vdd 1.90fF
+C574 adder_top_00/phibar_2 vdd 0.63fF
+C575 vdd adder_top_01/carry_c4_73/n1_3_02/out 0.28fF
+C576 adder_top_00/phibar adder_top_00/dff_43/a_66_0# 0.20fF
+C577 A2 B1 4.43fF
+C578 S1 gnd 0.01fF
+C579 adder_top_00/carry_c4_73/n1_4_01/out gnd 0.11fF
+C580 vdd adder_top_00/dff_44/a_66_0# 0.19fF
+C581 adder_top_01/g1bar adder_top_01/carry_c4_73/n1_4_01/out 0.22fF
+C582 adder_top_00/phi adder_top_00/g0bar 0.97fF
+C583 adder_top_01/carry_c2_71/n1_3_01/out gnd 0.03fF
+C584 adder_top_00/dff_48/a_66_0# adder_top_00/phibar 0.20fF
+C585 adder_top_00/c2 adder_top_00/s2_in 0.35fF
+C586 adder_top_00/carry_c4_73/n3_3_20/in_1 gnd 0.12fF
+C587 adder_top_01/dff_45/a_16_n67# gnd 0.06fF
+C588 adder_top_00/dff_40/a_66_0# gnd 0.01fF
+C589 adder_top_01/p1 adder_top_01/g0bar 1.85fF
+C590 A3 adder_top_00/phibar 1.09fF
+C591 adder_top_01/carry_c3_72/n1_2_00/out adder_top_01/g1bar 0.65fF
+C592 adder_top_00/xor_57/a_21_n18# gnd 0.09fF
+C593 adder_top_00/s1_in adder_top_00/phibar 0.86fF
+C594 adder_top_00/p3 adder_top_00/g2bar 0.64fF
+C595 adder_top_01/carry_c2_71/n1_2_00/out adder_top_01/phibar 0.24fF
+C596 adder_top_00/carry_c3_72/p2_2_11/out adder_top_00/carry_c3_72/p2_2_12/out 1.23fF
+C597 adder_top_00/dff_100/a_66_0# gnd 0.01fF
+C598 adder_top_01/dff_45/a_66_0# gnd 0.01fF
+C599 adder_top_01/c2bar vdd 0.32fF
+C600 adder_top_00/phibar_2 adder_top_00/phibar 0.34fF
+C601 adder_top_01/dff_44/a_16_n67# adder_top_01/phibar 0.38fF
+C602 adder_top_01/phibar_1 vdd 0.44fF
+C603 adder_top_00/dff_104/a_66_0# vdd 0.19fF
+C604 adder_top_00/carry_c3_72/p2_2_11/out adder_top_00/g2 0.09fF
+C605 adder_top_00/p1 adder_top_00/g0bar 1.85fF
+C606 adder_top_00/phibar adder_top_00/dff_44/a_66_0# 0.20fF
+C607 adder_top_01/xor_55/a_21_n18# adder_top_01/b2_dff 0.01fF
+C608 adder_top_01/dff_44/a_37_n69# vdd 0.19fF
+C609 adder_top_01/g1 gnd 0.74fF
+C610 adder_top_00/carry_c3_72/p2_2_10/out adder_top_00/carry_c3_72/p2_2_11/out 1.20fF
+C611 adder_top_01/dff_100/a_66_0# gnd 0.01fF
+C612 adder_top_01/carry_c4_73/n3_3_20/in_2 adder_top_01/carry_c4_73/n3_3_20/in_1 1.03fF
+C613 adder_top_00/c0_dff vdd 4.01fF
+C614 adder_top_01/dff_47/a_66_0# gnd 0.01fF
+C615 adder_top_01/g1 adder_top_01/carry_c2_71/p2_2_11/out 0.09fF
+C616 B3 vdd 0.65fF
+C617 adder_top_01/carry_c2_71/n1_2_02/out adder_top_01/phi 0.11fF
+C618 adder_top_01/g2bar adder_top_01/c0_dff 0.11fF
+C619 adder_top_01/c1 adder_top_01/p0 0.11fF
+C620 adder_top_01/phibar adder_top_01/carry_c4_73/n1_4_01/out 0.40fF
+C621 adder_top_01/g2 adder_top_01/carry_c3_72/p2_2_10/out 0.66fF
+C622 adder_top_00/c3bar adder_top_00/carry_c3_72/p2_2_12/out 0.22fF
+C623 adder_top_00/g2 adder_top_00/g2bar 0.18fF
+C624 vdd adder_top_00/s0_in 0.15fF
+C625 adder_top_01/phi_1 gnd 0.22fF
+C626 adder_top_01/dff_102/a_66_0# adder_top_01/phibar 0.20fF
+C627 adder_top_01/dff_101/a_66_0# gnd 0.01fF
+C628 gnd adder_top_00/dff_102/a_66_0# 0.01fF
+C629 adder_top_01/phi_3 adder_top_01/phi_2 0.16fF
+C630 adder_top_01/carry_c3_72/n1_2_00/out adder_top_01/phibar 0.24fF
+C631 adder_top_00/c0_dff adder_top_00/carry_c3_72/n1_3_02/out 0.12fF
+C632 adder_top_01/xor_55/a_21_n18# gnd 0.09fF
+C633 adder_top_00/dff_104/a_66_0# adder_top_00/phibar 0.20fF
+C634 adder_top_00/carry_c3_72/n1_3_01/out adder_top_00/g0bar 0.78fF
+C635 adder_top_00/carry_c3_72/p2_2_10/out adder_top_00/c3bar 0.11fF
+C636 vdd adder_top_00/c1bar 0.21fF
+C637 adder_top_01/g3 adder_top_01/phi 0.42fF
+C638 adder_top_01/p2 adder_top_01/xor_55/a_21_n18# 0.48fF
+C639 adder_top_01/dff_103/a_16_n67# vdd 0.10fF
+C640 adder_top_01/dff_104/a_66_0# vdd 0.19fF
+C641 adder_top_00/g1bar vdd 1.18fF
+C642 vdd adder_top_00/s2_in 0.26fF
+C643 gnd A0 8.41fF
+C644 adder_top_00/carry_c4_73/n1_4_01/out adder_top_00/g3 0.11fF
+C645 adder_top_00/xor_55/a_21_n18# vdd 0.02fF
+C646 adder_top_01/xor_92/a_21_n18# adder_top_01/s2_in 0.48fF
+C647 adder_top_00/c0_dff adder_top_00/phibar 9.05fF
+C648 vdd adder_top_00/carry_c1_70/n1_3_00/out 0.23fF
+C649 adder_top_01/carry_c4_73/n3_3_20/in_2 adder_top_01/carry_c4_73/n1_3_02/out 0.09fF
+C650 adder_top_01/g2 vdd 0.54fF
+C651 adder_top_01/dff_103/a_16_n67# adder_top_01/dff_103/a_37_n69# 0.15fF
+C652 B5 A6 4.43fF
+C653 adder_top_01/xor_57/a_21_n18# gnd 0.09fF
+C654 B3 adder_top_00/phibar 0.86fF
+C655 adder_top_01/dff_47/a_37_n69# adder_top_01/phibar 0.30fF
+C656 adder_top_00/carry_c4_73/n3_3_20/in_1 adder_top_00/g3 0.20fF
+C657 clk adder_top_00/phi_1 0.07fF
+C658 adder_top_01/carry_c3_72/n1_3_01/out adder_top_01/phi 0.11fF
+C659 adder_top_00/p3 adder_top_00/g0bar 0.22fF
+C660 adder_top_01/g0bar adder_top_01/g2bar 2.72fF
+C661 adder_top_01/dff_47/a_16_n67# adder_top_01/dff_47/a_37_n69# 0.15fF
+C662 adder_top_01/a1_dff adder_top_01/c0_dff 0.11fF
+C663 vdd adder_top_01/dff_40/a_16_n67# 0.10fF
+C664 adder_top_01/p0 adder_top_01/phi 3.04fF
+C665 adder_top_00/phibar_1 gnd 0.12fF
+C666 adder_top_00/s0_in adder_top_00/phibar 0.86fF
+C667 adder_top_00/carry_c2_71/n1_2_02/out gnd 0.04fF
+C668 A7 gnd 0.11fF
+C669 adder_top_01/g0bar adder_top_01/carry_c4_73/n3_3_20/in_1 0.09fF
+C670 vdd adder_top_00/carry_c4_73/n3_3_20/in_2 0.17fF
+C671 adder_top_00/phi adder_top_00/carry_c4_73/n1_4_01/out 0.11fF
+C672 adder_top_01/carry_c2_71/p2_2_10/out adder_top_01/phi 0.09fF
+C673 adder_top_00/g3bar gnd 0.03fF
+C674 adder_top_00/dff_101/a_37_n69# adder_top_00/dff_101/a_16_n67# 0.15fF
+C675 S4 vdd 0.10fF
+C676 adder_top_00/a2_dff vdd 1.90fF
+C677 adder_top_00/g1bar adder_top_00/phibar 1.82fF
+C678 adder_top_00/s2_in adder_top_00/phibar 0.86fF
+C679 adder_top_01/xor_90/a_21_n18# gnd 0.09fF
+C680 adder_top_00/phi adder_top_00/carry_c4_73/n3_3_20/in_1 0.10fF
+C681 adder_top_00/carry_c4_73/n1_3_03/out adder_top_00/c0_dff 0.12fF
+C682 adder_top_00/dff_46/a_37_n69# vdd 0.19fF
+C683 adder_top_00/carry_c2_71/n3_3_20/a_16_n71# adder_top_00/carry_c2_71/p2_2_11/out 0.22fF
+C684 adder_top_01/c4_in gnd 0.06fF
+C685 adder_top_00/carry_c1_70/n1_3_00/out adder_top_00/phibar 0.69fF
+C686 S0 vdd 0.10fF
+C687 adder_top_00/phi_2 gnd 0.16fF
+C688 adder_top_01/p2 adder_top_01/c4_in 0.42fF
+C689 adder_top_00/dff_102/a_16_n67# gnd 0.06fF
+C690 adder_top_01/xor_93/a_21_n18# gnd 0.09fF
+C691 adder_top_01/phibar adder_top_01/dff_43/a_37_n69# 0.30fF
+C692 adder_top_01/dff_41/a_16_n67# gnd 0.06fF
+C693 vdd adder_top_00/dff_42/a_16_n67# 0.10fF
+C694 adder_top_00/g2 adder_top_00/g0bar 2.76fF
+C695 adder_top_01/carry_c3_72/n1_3_02/out vdd 0.32fF
+C696 adder_top_01/b2_dff gnd 0.23fF
+C697 vdd adder_top_01/dff_42/a_66_0# 0.19fF
+C698 adder_top_00/g2bar adder_top_00/carry_c4_73/p2_2x2_10/a_16_0# 0.09fF
+C699 adder_top_01/carry_c1_70/n3_2_20/a_16_n62# adder_top_01/g0 0.11fF
+C700 adder_top_00/p3 adder_top_00/carry_c4_73/n1_2_00/out 0.10fF
+C701 adder_top_01/p2 adder_top_01/b2_dff 0.35fF
+C702 adder_top_00/c2bar adder_top_00/c2 0.07fF
+C703 adder_top_00/carry_c2_71/p2_2_11/out vdd 0.10fF
+C704 adder_top_01/g1bar adder_top_01/p3 0.52fF
+C705 B2 A3 4.57fF
+C706 adder_top_01/g3 adder_top_01/c4bar 0.11fF
+C707 adder_top_01/a2_dff adder_top_01/b2_dff 2.51fF
+C708 adder_top_00/carry_c4_73/n1_3_03/out adder_top_00/g1bar 0.11fF
+C709 adder_top_01/dff_40/a_66_0# adder_top_01/phibar 0.20fF
+C710 adder_top_01/g3 adder_top_01/carry_c4_73/n1_4_01/out 0.11fF
+C711 adder_top_01/dff_43/a_66_0# gnd 0.01fF
+C712 adder_top_00/dff_46/a_37_n69# adder_top_00/phibar 0.30fF
+C713 adder_top_01/b1_dff adder_top_01/g1bar 0.41fF
+C714 adder_top_00/dff_102/a_16_n67# adder_top_00/dff_102/a_37_n69# 0.15fF
+C715 adder_top_00/carry_c2_71/n3_3_20/a_16_n71# adder_top_00/g1 0.21fF
+C716 adder_top_00/phi_2 adder_top_00/phi_3 0.16fF
+C717 adder_top_00/carry_c2_71/p2_2_10/out gnd 0.12fF
+C718 A4 C4_0 0.11fF
+C719 A4 adder_top_01/phibar 1.75fF
+C720 adder_top_01/dff_100/a_16_n67# adder_top_01/phibar 0.38fF
+C721 adder_top_01/c3bar gnd 0.15fF
+C722 adder_top_00/dff_42/a_16_n67# adder_top_00/phibar 0.38fF
+C723 adder_top_01/p2 gnd 0.76fF
+C724 adder_top_01/carry_c2_71/p2_2_11/out gnd 0.12fF
+C725 A4 clk 0.11fF
+C726 adder_top_01/carry_c1_70/n3_2_20/a_16_n62# adder_top_01/c1bar 0.60fF
+C727 adder_top_01/a2_dff gnd 0.23fF
+C728 adder_top_01/b0_dff gnd 0.23fF
+C729 vdd S6 0.10fF
+C730 adder_top_00/carry_c4_73/n1_3_03/out adder_top_00/carry_c4_73/n3_3_20/in_2 0.09fF
+C731 adder_top_01/dff_42/a_16_n67# vdd 0.10fF
+C732 adder_top_01/s2_in vdd 0.26fF
+C733 adder_top_00/carry_c1_70/n3_2_20/a_16_n62# adder_top_00/g0 0.11fF
+C734 adder_top_00/p0 gnd 0.87fF
+C735 adder_top_00/g1 vdd 0.49fF
+C736 adder_top_01/dff_48/a_66_0# adder_top_01/phibar 0.20fF
+C737 adder_top_01/dff_43/a_16_n67# adder_top_01/dff_43/a_37_n69# 0.15fF
+C738 adder_top_00/c2bar adder_top_00/carry_c2_71/n3_3_20/a_16_n71# 0.75fF
+C739 adder_top_00/phi A0 0.07fF
+C740 adder_top_01/c2 adder_top_01/p0 0.11fF
+C741 adder_top_00/g3bar adder_top_00/g3 0.07fF
+C742 gnd adder_top_00/c4_in 0.06fF
+C743 adder_top_01/g2 adder_top_01/c0_dff 0.22fF
+C744 adder_top_01/g1 adder_top_01/phi 4.72fF
+C745 vdd adder_top_01/carry_c4_73/n1_3_03/out 0.28fF
+C746 adder_top_01/a3_dff adder_top_01/g3bar 0.15fF
+C747 adder_top_00/carry_c4_73/n1_4_01/out adder_top_00/p3 0.12fF
+C748 adder_top_00/g1bar adder_top_00/carry_c4_73/n1_3_02/out 0.86fF
+C749 adder_top_01/phibar adder_top_01/p3 0.22fF
+C750 adder_top_01/g2bar adder_top_01/carry_c4_73/n3_3_20/in_1 0.15fF
+C751 adder_top_00/phi_3 gnd 0.04fF
+C752 adder_top_00/carry_c3_72/n3_4_20/a_16_n80# gnd 0.11fF
+C753 adder_top_01/g0 adder_top_01/phibar 2.56fF
+C754 adder_top_01/b1_dff adder_top_01/phibar 0.11fF
+C755 adder_top_00/p3 adder_top_00/xor_57/a_21_n18# 0.48fF
+C756 adder_top_00/dff_46/a_16_n67# gnd 0.06fF
+C757 adder_top_00/c2bar vdd 0.32fF
+C758 adder_top_01/a3_dff vdd 1.90fF
+C759 adder_top_00/phi adder_top_00/carry_c2_71/n1_2_02/out 0.11fF
+C760 adder_top_01/g1bar vdd 1.18fF
+C761 adder_top_00/g1 adder_top_00/phibar 0.11fF
+C762 adder_top_00/dff_48/a_16_n67# gnd 0.06fF
+C763 adder_top_01/dff_104/a_16_n67# adder_top_01/phibar 0.38fF
+C764 adder_top_01/b3_dff adder_top_01/p3 0.35fF
+C765 adder_top_00/carry_c4_73/n1_3_02/out adder_top_00/carry_c4_73/n3_3_20/in_2 0.09fF
+C766 adder_top_01/c3 adder_top_01/phibar 0.11fF
+C767 adder_top_01/g2 adder_top_01/g0bar 2.76fF
+C768 adder_top_01/phibar_2 adder_top_01/phibar_1 0.16fF
+C769 adder_top_01/dff_101/a_16_n67# adder_top_01/dff_101/a_37_n69# 0.15fF
+C770 adder_top_01/xor_91/a_21_n18# adder_top_01/s1_in 0.48fF
+C771 adder_top_00/carry_c3_72/p2_2_11/out vdd 0.10fF
+C772 adder_top_01/carry_c3_72/n1_3_02/out adder_top_01/c0_dff 0.12fF
+C773 B1 gnd 0.22fF
+C774 adder_top_00/c3 gnd 0.06fF
+C775 vdd B0 0.65fF
+C776 gnd adder_top_00/g3 1.46fF
+C777 adder_top_01/dff_40/a_37_n69# vdd 0.19fF
+C778 adder_top_01/p1 adder_top_01/g2 0.11fF
+C779 adder_top_01/phibar adder_top_01/dff_41/a_66_0# 0.20fF
+C780 adder_top_00/p2 gnd 0.76fF
+C781 adder_top_01/dff_101/a_16_n67# vdd 0.10fF
+C782 vdd B4 0.76fF
+C783 adder_top_01/dff_45/a_37_n69# adder_top_01/phibar 0.30fF
+C784 adder_top_00/carry_c4_73/p2_2x2_10/a_16_0# adder_top_00/carry_c4_73/n1_2_00/out 0.09fF
+C785 adder_top_00/c1bar adder_top_00/g0 0.11fF
+C786 adder_top_01/dff_101/a_37_n69# adder_top_01/phibar 0.30fF
+C787 adder_top_01/dff_100/a_37_n69# adder_top_01/phibar 0.30fF
+C788 adder_top_00/p0 adder_top_00/g3 0.11fF
+C789 adder_top_00/dff_45/a_16_n67# vdd 0.10fF
+C790 vdd adder_top_01/s1_in 0.26fF
+C791 adder_top_01/dff_48/a_16_n67# adder_top_01/dff_48/a_37_n69# 0.15fF
+C792 adder_top_00/p2 adder_top_00/p0 0.22fF
+C793 adder_top_01/carry_c4_73/n3_3_20/in_2 adder_top_01/carry_c4_73/n3_3_20/a_16_n71# 0.11fF
+C794 adder_top_01/dff_48/a_16_n67# adder_top_01/phibar 0.38fF
+C795 adder_top_00/phi adder_top_00/carry_c2_71/p2_2_10/out 0.09fF
+C796 adder_top_00/g2bar vdd 1.10fF
+C797 adder_top_00/c3 adder_top_00/c4_in 0.29fF
+C798 adder_top_00/p2 adder_top_00/c4_in 0.42fF
+C799 adder_top_00/dff_103/a_16_n67# gnd 0.06fF
+C800 C4_0 vdd 33.96fF
+C801 C4_0 B6 0.11fF
+C802 gnd A5 0.11fF
+C803 adder_top_01/dff_48/a_37_n69# vdd 0.19fF
+C804 vdd adder_top_01/phibar 12.49fF
+C805 adder_top_00/c3bar vdd 0.32fF
+C806 adder_top_00/phi gnd 5.09fF
+C807 B6 adder_top_01/phibar 1.11fF
+C808 adder_top_01/c1 gnd 0.16fF
+C809 C0 vdd 0.78fF
+C810 adder_top_01/carry_c4_73/n3_3_20/in_2 adder_top_01/carry_c4_73/n1_3_03/out 0.09fF
+C811 adder_top_01/dff_103/a_37_n69# adder_top_01/phibar 0.30fF
+C812 B0 adder_top_00/phibar 2.11fF
+C813 vdd clk 1.17fF
+C814 adder_top_01/dff_47/a_16_n67# vdd 0.10fF
+C815 adder_top_01/b3_dff adder_top_01/g3bar 0.41fF
+C816 adder_top_00/c0_dff adder_top_00/a1_dff 0.11fF
+C817 adder_top_01/dff_44/a_66_0# gnd 0.01fF
+C818 adder_top_00/dff_100/a_37_n69# adder_top_00/dff_100/a_16_n67# 0.15fF
+C819 adder_top_00/phi adder_top_00/p0 3.04fF
+C820 B7 C4_0 4.03fF
+C821 adder_top_00/b2_dff gnd 0.23fF
+C822 B7 adder_top_01/phibar 0.86fF
+C823 adder_top_01/g3 adder_top_01/p3 0.32fF
+C824 adder_top_00/dff_45/a_16_n67# adder_top_00/phibar 0.38fF
+C825 adder_top_01/carry_c1_70/p2_1_10/out gnd 0.09fF
+C826 adder_top_01/dff_103/a_66_0# gnd 0.01fF
+C827 vdd adder_top_00/c4bar 0.52fF
+C828 adder_top_01/c0_dff adder_top_01/carry_c4_73/n1_3_03/out 0.12fF
+C829 adder_top_01/b3_dff vdd 1.58fF
+C830 adder_top_00/g2bar adder_top_00/phibar 2.61fF
+C831 adder_top_00/carry_c1_70/p2_1_10/out gnd 0.09fF
+C832 adder_top_00/dff_103/a_66_0# vdd 0.19fF
+C833 adder_top_01/carry_c4_73/n3_3_20/in_2 adder_top_01/g1bar 0.15fF
+C834 adder_top_00/xor_91/a_21_n18# gnd 0.09fF
+C835 adder_top_01/dff_46/a_66_0# adder_top_01/phibar 0.20fF
+C836 adder_top_00/p3 adder_top_00/g3bar 0.13fF
+C837 adder_top_00/p1 gnd 5.12fF
+C838 adder_top_00/phi adder_top_00/phi_3 0.25fF
+C839 C0 adder_top_00/phibar 0.85fF
+C840 adder_top_00/dff_44/a_16_n67# gnd 0.06fF
+C841 adder_top_01/p0 adder_top_01/p3 0.11fF
+C842 gnd adder_top_01/phi 5.09fF
+C843 adder_top_01/carry_c4_73/n1_2_00/out gnd 0.15fF
+C844 adder_top_00/c0_dff adder_top_00/b3_dff 0.47fF
+C845 adder_top_00/g1bar adder_top_00/a1_dff 0.15fF
+C846 adder_top_00/a0_dff adder_top_00/g0bar 0.15fF
+C847 adder_top_01/a3_dff adder_top_01/c0_dff 0.22fF
+C848 adder_top_00/carry_c4_73/p2_2x2_10/a_16_0# adder_top_00/carry_c4_73/n3_3_20/in_1 0.48fF
+C849 adder_top_01/p2 adder_top_01/phi 1.33fF
+C850 adder_top_01/carry_c2_71/p2_2_11/out adder_top_01/phi 0.09fF
+C851 adder_top_00/c0_dff adder_top_00/xor_90/a_21_n18# 0.01fF
+C852 adder_top_00/p0 adder_top_00/p1 6.88fF
+C853 adder_top_01/g1bar adder_top_01/c0_dff 2.06fF
+C854 adder_top_00/c3 adder_top_00/p2 0.11fF
+C855 adder_top_00/p2 adder_top_00/g3 0.32fF
+C856 vdd adder_top_01/dff_43/a_16_n67# 0.10fF
+C857 adder_top_01/g2 adder_top_01/g2bar 0.18fF
+C858 adder_top_00/s3_in vdd 0.26fF
+C859 vdd adder_top_00/g0bar 1.38fF
+C860 adder_top_00/dff_103/a_66_0# adder_top_00/phibar 0.20fF
+C861 adder_top_01/c4_in adder_top_01/c4bar 0.07fF
+C862 adder_top_01/carry_c2_71/n1_2_02/out vdd 0.28fF
+C863 adder_top_00/xor_90/a_21_n18# adder_top_00/s0_in 0.48fF
+C864 adder_top_00/carry_c3_72/n1_3_01/out gnd 0.14fF
+C865 adder_top_00/dff_45/a_37_n69# vdd 0.19fF
+C866 adder_top_01/g3bar adder_top_01/g3 0.07fF
+C867 adder_top_00/phi adder_top_00/g3 0.42fF
+C868 adder_top_01/dff_46/a_37_n69# adder_top_01/phibar 0.30fF
+C869 adder_top_00/carry_c4_73/p2_2x2_11/a_16_0# vdd 0.20fF
+C870 adder_top_00/phi adder_top_00/p2 1.33fF
+C871 adder_top_01/carry_c2_71/n1_2_00/out gnd 0.15fF
+C872 adder_top_01/s0_in adder_top_01/phibar 0.86fF
+C873 adder_top_00/p3 gnd 0.43fF
+C874 adder_top_00/a3_dff vdd 1.90fF
+C875 adder_top_00/dff_104/a_16_n67# gnd 0.06fF
+C876 A2 vdd 0.65fF
+C877 adder_top_01/g0bar adder_top_01/g1bar 2.98fF
+C878 adder_top_01/dff_44/a_16_n67# gnd 0.06fF
+C879 adder_top_01/g3 vdd 0.60fF
+C880 adder_top_01/s3_in adder_top_01/phibar 0.96fF
+C881 adder_top_00/xor_51/a_21_n18# gnd 0.09fF
+C882 adder_top_00/carry_c1_70/n3_2_20/a_16_n62# adder_top_00/c1bar 0.60fF
+C883 gnd adder_top_00/carry_c3_72/n1_2_00/out 0.15fF
+C884 adder_top_00/s3_in adder_top_00/phibar 0.96fF
+C885 adder_top_01/dff_41/a_37_n69# adder_top_01/phibar 0.30fF
+C886 adder_top_00/phi_2 adder_top_00/phi_1 0.07fF
+C887 adder_top_00/p2 adder_top_00/b2_dff 0.35fF
+C888 adder_top_00/dff_47/a_37_n69# vdd 0.19fF
+C889 adder_top_00/phibar adder_top_00/g0bar 5.92fF
+C890 adder_top_00/dff_48/a_16_n67# adder_top_00/dff_48/a_37_n69# 0.15fF
+C891 adder_top_00/dff_47/a_66_0# gnd 0.01fF
+C892 S7 gnd 0.01fF
+C893 adder_top_00/p3 adder_top_00/p0 0.11fF
+C894 adder_top_01/p1 adder_top_01/g1bar 1.08fF
+C895 adder_top_01/c0_dff adder_top_01/phibar 9.05fF
+C896 gnd adder_top_01/carry_c3_72/p2_2_11/out 0.12fF
+C897 adder_top_00/dff_45/a_37_n69# adder_top_00/phibar 0.30fF
+C898 adder_top_01/carry_c3_72/n1_3_01/out vdd 0.50fF
+C899 adder_top_01/c3bar adder_top_01/carry_c3_72/p2_2_11/out 0.11fF
+C900 adder_top_00/carry_c4_73/n1_2_00/out vdd 0.17fF
+C901 adder_top_00/p3 adder_top_00/c4_in 0.11fF
+C902 adder_top_00/p0 adder_top_00/xor_51/a_21_n18# 0.48fF
+C903 gnd adder_top_01/c4bar 0.06fF
+C904 vdd adder_top_01/p0 2.48fF
+C905 adder_top_00/xor_93/a_21_n18# adder_top_00/s3_in 0.48fF
+C906 adder_top_00/p2 adder_top_00/p1 3.44fF
+C907 gnd adder_top_01/carry_c4_73/n1_4_01/out 0.11fF
+C908 adder_top_00/carry_c3_72/p2_2_12/out gnd 0.12fF
+C909 adder_top_00/b0_dff adder_top_00/g0bar 0.41fF
+C910 B5 C4_0 0.11fF
+C911 B5 adder_top_01/phibar 1.36fF
+C912 adder_top_00/dff_45/a_66_0# gnd 0.01fF
+C913 adder_top_01/dff_102/a_66_0# gnd 0.01fF
+C914 A2 adder_top_00/phibar 1.34fF
+C915 S2 vdd 0.10fF
+C916 adder_top_01/dff_46/a_16_n67# vdd 0.10fF
+C917 adder_top_01/carry_c2_71/p2_2_10/out vdd 0.10fF
+C918 adder_top_00/b1_dff gnd 0.21fF
+C919 adder_top_00/xor_92/a_21_n18# gnd 0.09fF
+C920 adder_top_00/g2 gnd 1.36fF
+C921 adder_top_01/carry_c3_72/n1_2_00/out gnd 0.15fF
+C922 adder_top_00/c0_dff adder_top_00/s0_in 0.35fF
+C923 adder_top_01/c2 gnd 0.16fF
+C924 adder_top_00/carry_c3_72/p2_2_10/out gnd 0.12fF
+C925 adder_top_01/b3_dff adder_top_01/c0_dff 0.47fF
+C926 adder_top_00/dff_47/a_37_n69# adder_top_00/phibar 0.30fF
+C927 adder_top_00/phi adder_top_00/carry_c1_70/p2_1_10/out 0.26fF
+C928 adder_top_01/p2 adder_top_01/carry_c3_72/n1_2_00/out 0.10fF
+C929 adder_top_00/dff_100/a_37_n69# vdd 0.19fF
+C930 adder_top_00/phi adder_top_00/p1 1.24fF
+C931 adder_top_01/p2 adder_top_01/c2 1.47fF
+C932 adder_top_00/phi_1 gnd 0.22fF
+C933 adder_top_00/g2 adder_top_00/p0 0.11fF
+C934 adder_top_00/c0_dff adder_top_00/g1bar 2.06fF
+C935 adder_top_01/g0bar adder_top_01/phibar 5.92fF
+C936 adder_top_00/carry_c4_73/n1_2_00/out adder_top_00/phibar 0.20fF
+C937 adder_top_00/carry_c4_73/n3_3_20/in_2 adder_top_00/carry_c4_73/n3_3_20/a_16_n71# 0.11fF
+C938 adder_top_00/carry_c3_72/n1_3_01/out adder_top_00/p2 0.12fF
+C939 adder_top_00/c0_dff adder_top_00/carry_c1_70/n1_3_00/out 0.12fF
+C940 vdd A1 0.65fF
+C941 vdd adder_top_01/carry_c1_70/n1_3_00/out 0.23fF
+C942 gnd C8 0.01fF
+C943 adder_top_00/carry_c3_72/p2_2_12/out adder_top_00/carry_c3_72/n3_4_20/a_16_n80# 0.22fF
+C944 S3 vdd 0.10fF
+C945 adder_top_01/carry_c4_73/n3_3_20/a_16_n71# adder_top_01/carry_c4_73/n3_3_20/in_1 0.21fF
+C946 adder_top_01/p1 adder_top_01/phibar 1.95fF
+C947 adder_top_01/dff_45/a_16_n67# adder_top_01/dff_45/a_37_n69# 0.15fF
+C948 adder_top_01/a0_dff gnd 0.23fF
+C949 adder_top_01/carry_c4_73/n1_2_00/out adder_top_01/carry_c4_73/p2_2x2_10/a_16_0# 0.09fF
+C950 adder_top_00/p3 adder_top_00/g3 0.32fF
+C951 adder_top_00/c3 adder_top_00/p3 1.31fF
+C952 adder_top_00/g2 adder_top_00/carry_c3_72/n3_4_20/a_16_n80# 0.21fF
+C953 S1 vdd 0.10fF
+C954 adder_top_00/carry_c4_73/n1_4_01/out vdd 0.34fF
+C955 adder_top_00/p2 adder_top_00/p3 3.20fF
+C956 adder_top_00/carry_c3_72/p2_2_10/out adder_top_00/carry_c3_72/n3_4_20/a_16_n80# 0.11fF
+C957 adder_top_01/carry_c3_72/n3_4_20/a_16_n80# gnd 0.11fF
+C958 adder_top_01/carry_c1_70/p2_1_10/out adder_top_01/phi 0.26fF
+C959 B2 clk 0.11fF
+C960 adder_top_01/b0_dff adder_top_01/a0_dff 3.22fF
+C961 adder_top_01/carry_c2_71/n1_2_02/out adder_top_01/c0_dff 0.10fF
+C962 adder_top_00/carry_c3_72/n1_3_01/out adder_top_00/phi 0.11fF
+C963 adder_top_01/c3bar adder_top_01/carry_c3_72/n3_4_20/a_16_n80# 1.26fF
+C964 adder_top_01/carry_c2_71/n1_3_01/out vdd 0.33fF
+C965 adder_top_00/dff_100/a_37_n69# adder_top_00/phibar 0.30fF
+C966 vdd adder_top_00/carry_c4_73/n3_3_20/in_1 0.17fF
+C967 vdd adder_top_01/dff_45/a_16_n67# 0.10fF
+C968 adder_top_00/dff_40/a_66_0# vdd 0.19fF
+C969 adder_top_01/xor_57/a_21_n18# adder_top_01/p3 0.48fF
+C970 adder_top_01/carry_c4_73/n3_3_20/in_2 adder_top_01/g3 0.99fF
+C971 adder_top_00/p2 adder_top_00/carry_c3_72/n1_2_00/out 0.10fF
+C972 adder_top_00/c0_dff adder_top_00/a2_dff 0.22fF
+C973 adder_top_00/xor_57/a_21_n18# vdd 0.02fF
+C974 adder_top_01/g2bar adder_top_01/g1bar 0.11fF
+C975 A1 adder_top_00/phibar 1.70fF
+C976 adder_top_01/dff_102/a_16_n67# adder_top_01/phibar 0.38fF
+C977 adder_top_00/dff_47/a_16_n67# adder_top_00/dff_47/a_37_n69# 0.15fF
+C978 adder_top_01/dff_104/a_37_n69# adder_top_01/phibar 0.30fF
+C979 adder_top_00/phi adder_top_00/p3 1.55fF
+C980 adder_top_00/dff_100/a_66_0# vdd 0.19fF
+C981 adder_top_01/dff_45/a_66_0# vdd 0.19fF
+C982 adder_top_01/carry_c3_72/p2_2_12/out gnd 0.12fF
+C983 adder_top_00/carry_c4_73/p2_2x2_11/a_16_0# adder_top_00/carry_c4_73/n1_3_02/out 0.09fF
+C984 adder_top_01/g3 adder_top_01/c0_dff 0.11fF
+C985 adder_top_01/c3bar adder_top_01/carry_c3_72/p2_2_12/out 0.22fF
+C986 adder_top_01/phibar_2 adder_top_01/phibar 0.34fF
+C987 adder_top_00/carry_c4_73/n1_4_01/out adder_top_00/phibar 0.40fF
+C988 adder_top_00/g2 adder_top_00/g3 0.47fF
+C989 adder_top_01/dff_46/a_37_n69# adder_top_01/dff_46/a_16_n67# 0.15fF
+C990 adder_top_00/g1bar adder_top_00/carry_c4_73/n3_3_20/in_2 0.15fF
+C991 adder_top_01/dff_40/a_66_0# gnd 0.01fF
+C992 adder_top_01/g1 vdd 0.49fF
+C993 adder_top_00/dff_100/a_16_n67# gnd 0.06fF
+C994 adder_top_01/dff_100/a_66_0# vdd 0.19fF
+C995 adder_top_00/p2 adder_top_00/g2 0.22fF
+C996 adder_top_01/c4_in adder_top_01/p3 0.11fF
+C997 adder_top_01/carry_c4_73/n1_3_02/out adder_top_01/carry_c4_73/n1_3_03/out 0.11fF
+C998 adder_top_01/dff_47/a_66_0# vdd 0.19fF
+C999 vdd adder_top_00/dff_41/a_37_n69# 0.19fF
+C1000 adder_top_00/dff_40/a_66_0# adder_top_00/phibar 0.20fF
+C1001 adder_top_01/c0_dff adder_top_01/p0 12.01fF
+C1002 adder_top_00/phi adder_top_00/carry_c3_72/p2_2_12/out 0.29fF
+C1003 gnd adder_top_00/c1 0.16fF
+C1004 adder_top_00/dff_46/a_66_0# gnd 0.01fF
+C1005 adder_top_01/dff_100/a_16_n67# gnd 0.06fF
+C1006 A4 gnd 8.30fF
+C1007 adder_top_00/p3 adder_top_00/p1 0.31fF
+C1008 adder_top_01/g1bar adder_top_01/a1_dff 0.15fF
+C1009 adder_top_01/phi_1 vdd 0.22fF
+C1010 adder_top_00/dff_100/a_66_0# adder_top_00/phibar 0.20fF
+C1011 adder_top_01/xor_53/a_21_n18# gnd 0.09fF
+C1012 adder_top_01/dff_101/a_66_0# vdd 0.19fF
+C1013 adder_top_01/xor_92/a_21_n18# gnd 0.09fF
+C1014 adder_top_00/phi adder_top_00/g2 0.52fF
+C1015 vdd adder_top_00/dff_102/a_66_0# 0.19fF
+C1016 adder_top_01/g1bar adder_top_01/carry_c4_73/n1_3_02/out 0.86fF
+C1017 adder_top_01/xor_55/a_21_n18# vdd 0.02fF
+C1018 adder_top_00/p0 adder_top_00/c1 0.11fF
+C1019 adder_top_00/carry_c4_73/n1_4_01/out adder_top_00/carry_c4_73/n1_3_03/out 1.42fF
+C1020 adder_top_00/phi adder_top_00/carry_c3_72/p2_2_10/out 0.09fF
+C1021 adder_top_01/g2bar adder_top_01/phibar 2.61fF
+C1022 adder_top_01/c2 adder_top_01/c1 0.29fF
+C1023 adder_top_01/c3 adder_top_01/c4_in 0.29fF
+C1024 adder_top_01/dff_48/a_66_0# gnd 0.01fF
+C1025 adder_top_00/g0 adder_top_00/g0bar 0.07fF
+C1026 vdd A0 0.11fF
+C1027 adder_top_00/c0_dff adder_top_00/g1 0.11fF
+C1028 adder_top_01/xor_57/a_21_n18# vdd 0.02fF
+C1029 adder_top_00/dff_41/a_37_n69# adder_top_00/phibar 0.30fF
+C1030 adder_top_01/c3 adder_top_01/xor_93/a_21_n18# 0.01fF
+C1031 C4_0 A6 0.11fF
+C1032 adder_top_01/phi adder_top_01/carry_c3_72/p2_2_11/out 0.09fF
+C1033 A6 adder_top_01/phibar 1.34fF
+C1034 adder_top_01/g0bar adder_top_01/carry_c3_72/n1_3_01/out 0.78fF
+C1035 gnd adder_top_01/p3 0.43fF
+C1036 adder_top_01/carry_c1_70/n1_3_00/out adder_top_01/c0_dff 0.12fF
+C1037 adder_top_01/g0bar adder_top_01/p0 2.73fF
+C1038 adder_top_01/g0 gnd 1.31fF
+C1039 adder_top_00/c2 gnd 0.16fF
+C1040 adder_top_00/phibar_1 vdd 0.44fF
+C1041 adder_top_01/p2 adder_top_01/p3 3.20fF
+C1042 adder_top_01/phi adder_top_01/carry_c4_73/n1_4_01/out 0.11fF
+C1043 adder_top_01/b1_dff gnd 0.21fF
+C1044 adder_top_01/carry_c4_73/n1_2_00/out adder_top_01/carry_c4_73/n1_4_01/out 1.42fF
+C1045 adder_top_00/g2 adder_top_00/p1 0.11fF
+C1046 adder_top_00/b1_dff adder_top_00/p1 0.35fF
+C1047 vdd adder_top_01/dff_102/a_37_n69# 0.19fF
+C1048 adder_top_00/phibar adder_top_00/dff_102/a_66_0# 0.20fF
+C1049 vdd adder_top_00/carry_c2_71/n1_2_02/out 0.28fF
+C1050 A7 B6 4.57fF
+C1051 A7 vdd 0.76fF
+C1052 adder_top_01/p1 adder_top_01/p0 6.88fF
+C1053 adder_top_00/g3bar vdd 0.29fF
+C1054 clk A3 0.11fF
+C1055 adder_top_00/c2 adder_top_00/p0 0.11fF
+C1056 adder_top_00/phibar A0 1.75fF
+C1057 adder_top_00/g1bar adder_top_00/g1 0.07fF
+C1058 adder_top_01/xor_90/a_21_n18# vdd 0.02fF
+C1059 adder_top_01/dff_104/a_16_n67# gnd 0.06fF
+C1060 vdd adder_top_01/c4_in 0.57fF
+C1061 adder_top_01/a1_dff adder_top_01/phibar 0.11fF
+C1062 adder_top_00/phi_2 vdd 0.33fF
+C1063 adder_top_00/carry_c4_73/n1_4_01/out adder_top_00/carry_c4_73/n1_3_02/out 1.39fF
+C1064 adder_top_01/c3 gnd 0.06fF
+C1065 adder_top_00/dff_102/a_16_n67# vdd 0.10fF
+C1066 adder_top_01/phibar adder_top_01/carry_c4_73/n1_3_02/out 0.09fF
+C1067 adder_top_01/xor_93/a_21_n18# vdd 0.02fF
+C1068 adder_top_01/c3 adder_top_01/c3bar 0.07fF
+C1069 adder_top_00/dff_41/a_66_0# gnd 0.01fF
+C1070 adder_top_01/dff_41/a_16_n67# vdd 0.10fF
+C1071 adder_top_00/carry_c2_71/n3_3_20/a_16_n71# adder_top_00/carry_c2_71/p2_2_10/out 0.11fF
+C1072 adder_top_01/c3 adder_top_01/p2 0.11fF
+C1073 adder_top_01/c1bar gnd 0.14fF
+C1074 adder_top_01/b2_dff vdd 1.58fF
+C1075 adder_top_00/carry_c3_72/n1_3_01/out adder_top_00/g2 0.11fF
+C1076 adder_top_00/carry_c2_71/n3_3_20/a_16_n71# gnd 0.08fF
+C1077 gnd adder_top_01/dff_41/a_66_0# 0.01fF
+C1078 gnd adder_top_01/carry_c3_72/p2_2_10/out 0.12fF
+C1079 adder_top_00/carry_c2_71/n1_2_00/out adder_top_00/g0bar 0.56fF
+C1080 adder_top_00/carry_c2_71/n1_2_02/out adder_top_00/phibar 0.83fF
+C1081 adder_top_01/c3bar adder_top_01/carry_c3_72/p2_2_10/out 0.11fF
+C1082 gnd adder_top_01/xor_91/a_21_n18# 0.09fF
+C1083 adder_top_00/dff_44/a_16_n67# adder_top_00/dff_44/a_37_n69# 0.15fF
+C1084 adder_top_00/carry_c2_71/n1_2_02/out adder_top_00/carry_c2_71/n1_3_01/out 0.87fF
+C1085 adder_top_01/g3bar gnd 0.03fF
+C1086 adder_top_00/a0_dff gnd 0.23fF
+C1087 adder_top_01/g1 adder_top_01/c0_dff 0.11fF
+C1088 adder_top_01/dff_43/a_66_0# vdd 0.19fF
+C1089 adder_top_01/g2 adder_top_01/g1bar 0.22fF
+C1090 adder_top_01/dff_48/a_16_n67# gnd 0.06fF
+C1091 adder_top_00/carry_c2_71/p2_2_10/out vdd 0.10fF
+C1092 adder_top_00/dff_102/a_16_n67# adder_top_00/phibar 0.38fF
+C1093 vdd gnd 44.18fF
+C1094 B6 gnd 0.11fF
+C1095 adder_top_00/g2bar adder_top_00/c0_dff 0.11fF
+C1096 adder_top_01/g2bar adder_top_01/g3 0.22fF
+C1097 adder_top_01/phibar_1 clk 0.07fF
+C1098 adder_top_01/c3bar vdd 0.32fF
+C1099 adder_top_01/dff_44/a_37_n69# adder_top_01/phibar 0.30fF
+C1100 adder_top_01/p2 vdd 2.48fF
+C1101 adder_top_00/c4bar adder_top_00/carry_c4_73/n3_3_20/a_16_n71# 0.75fF
+C1102 adder_top_01/carry_c2_71/p2_2_11/out vdd 0.10fF
+C1103 adder_top_00/c3 adder_top_00/c2 0.29fF
+C1104 adder_top_01/a2_dff vdd 1.90fF
+C1105 adder_top_01/b0_dff vdd 1.47fF
+C1106 adder_top_00/c2 adder_top_00/p2 1.47fF
+C1107 adder_top_01/g3 adder_top_01/carry_c4_73/n3_3_20/in_1 0.20fF
+C1108 adder_top_01/carry_c3_72/p2_2_12/out adder_top_01/phi 0.29fF
+C1109 C0 B3 4.71fF
+C1110 adder_top_00/p0 vdd 2.48fF
+C1111 adder_top_00/g1 adder_top_00/carry_c2_71/p2_2_11/out 0.09fF
+C1112 B3 clk 0.11fF
+C1113 B7 gnd 0.11fF
+C1114 adder_top_00/g2 adder_top_00/carry_c3_72/p2_2_12/out 0.20fF
+C1115 adder_top_01/g1 adder_top_01/g0bar 0.22fF
+C1116 adder_top_00/dff_43/a_16_n67# gnd 0.06fF
+C1117 vdd adder_top_00/c4_in 0.57fF
+C1118 adder_top_01/g2bar adder_top_01/p0 0.11fF
+C1119 adder_top_00/carry_c3_72/n1_3_02/out gnd 0.03fF
+C1120 adder_top_00/carry_c3_72/p2_2_10/out adder_top_00/carry_c3_72/p2_2_12/out 0.20fF
+C1121 adder_top_00/a3_dff adder_top_00/b3_dff 2.18fF
+C1122 adder_top_00/xor_91/a_21_n18# adder_top_00/c1 0.01fF
+C1123 vdd adder_top_00/dff_102/a_37_n69# 0.19fF
+C1124 adder_top_01/dff_40/a_37_n69# adder_top_01/dff_40/a_16_n67# 0.15fF
+C1125 adder_top_00/g2bar adder_top_00/g1bar 0.11fF
+C1126 adder_top_01/dff_46/a_66_0# gnd 0.01fF
+C1127 adder_top_00/p1 adder_top_00/c1 1.64fF
+C1128 adder_top_00/xor_53/a_21_n18# gnd 0.09fF
+C1129 adder_top_00/phibar gnd 3.60fF
+C1130 adder_top_00/phi_3 vdd 0.42fF
+C1131 adder_top_01/g1 adder_top_01/p1 0.22fF
+C1132 adder_top_01/xor_90/a_21_n18# adder_top_01/s0_in 0.48fF
+C1133 adder_top_00/carry_c3_72/p2_2_10/out adder_top_00/g2 0.66fF
+C1134 adder_top_01/dff_103/a_16_n67# adder_top_01/phibar 0.38fF
+C1135 gnd adder_top_00/carry_c2_71/n1_3_01/out 0.03fF
+C1136 adder_top_01/dff_104/a_66_0# adder_top_01/phibar 0.20fF
+C1137 A4 adder_top_01/phi 0.07fF
+C1138 vdd adder_top_00/dff_46/a_16_n67# 0.10fF
+C1139 adder_top_00/c2bar adder_top_00/carry_c2_71/p2_2_11/out 0.11fF
+C1140 adder_top_01/g2 adder_top_01/phibar 0.32fF
+C1141 adder_top_01/xor_51/a_21_n18# adder_top_01/p0 0.48fF
+C1142 adder_top_01/xor_57/a_21_n18# Gnd 0.74fF
+C1143 adder_top_01/carry_c4_73/p2_2x2_11/a_16_0# Gnd 0.12fF
+C1144 adder_top_01/carry_c4_73/n1_3_03/out Gnd 1.50fF
+C1145 adder_top_01/carry_c4_73/n3_3_20/in_1 Gnd 1.82fF
+C1146 adder_top_01/carry_c4_73/p2_2x2_10/a_16_0# Gnd 0.12fF
+C1147 adder_top_01/g2bar Gnd 1.62fF
+C1148 adder_top_01/carry_c4_73/n1_4_01/out Gnd 2.20fF
+C1149 adder_top_01/carry_c4_73/n3_3_20/a_16_n71# Gnd 0.83fF
+C1150 adder_top_01/g3 Gnd 1.43fF
+C1151 adder_top_01/c4bar Gnd 1.51fF
+C1152 adder_top_01/carry_c4_73/n1_3_02/out Gnd 0.90fF
+C1153 adder_top_01/p3 Gnd 2.29fF
+C1154 adder_top_01/carry_c4_73/n1_2_00/out Gnd 1.30fF
+C1155 adder_top_01/xor_55/a_21_n18# Gnd 0.74fF
+C1156 adder_top_01/dff_48/a_37_n69# Gnd 1.11fF
+C1157 adder_top_01/dff_48/a_16_n67# Gnd 1.07fF
+C1158 adder_top_01/dff_48/a_66_0# Gnd 1.11fF
+C1159 adder_top_01/g3bar Gnd 1.03fF
+C1160 adder_top_01/xor_53/a_21_n18# Gnd 0.74fF
+C1161 adder_top_01/dff_47/a_37_n69# Gnd 1.11fF
+C1162 adder_top_01/dff_47/a_16_n67# Gnd 1.07fF
+C1163 B7 Gnd 3.92fF
+C1164 adder_top_01/dff_47/a_66_0# Gnd 1.11fF
+C1165 adder_top_01/phi_3 Gnd 0.70fF
+C1166 adder_top_01/xor_51/a_21_n18# Gnd 0.74fF
+C1167 adder_top_01/a3_dff Gnd 1.37fF
+C1168 adder_top_01/dff_46/a_37_n69# Gnd 1.11fF
+C1169 adder_top_01/dff_46/a_16_n67# Gnd 1.07fF
+C1170 A7 Gnd 0.42fF
+C1171 adder_top_01/dff_46/a_66_0# Gnd 1.11fF
+C1172 adder_top_01/carry_c1_70/n3_2_20/a_16_n62# Gnd 0.77fF
+C1173 adder_top_01/g0 Gnd 1.12fF
+C1174 adder_top_01/c1bar Gnd 0.77fF
+C1175 adder_top_01/p0 Gnd 2.72fF
+C1176 adder_top_01/c0_dff Gnd 3.45fF
+C1177 adder_top_01/carry_c1_70/n1_3_00/out Gnd 0.81fF
+C1178 adder_top_01/carry_c1_70/p2_1_10/out Gnd 1.11fF
+C1179 adder_top_01/b2_dff Gnd 1.68fF
+C1180 adder_top_01/dff_45/a_37_n69# Gnd 1.11fF
+C1181 adder_top_01/dff_45/a_16_n67# Gnd 1.07fF
+C1182 B6 Gnd 3.92fF
+C1183 adder_top_01/dff_45/a_66_0# Gnd 1.11fF
+C1184 adder_top_01/a2_dff Gnd 1.37fF
+C1185 adder_top_01/dff_44/a_37_n69# Gnd 1.11fF
+C1186 adder_top_01/dff_44/a_16_n67# Gnd 1.07fF
+C1187 A6 Gnd 1.38fF
+C1188 adder_top_01/dff_44/a_66_0# Gnd 1.11fF
+C1189 adder_top_01/phibar_1 Gnd 0.44fF
+C1190 adder_top_01/s3_in Gnd 1.14fF
+C1191 adder_top_01/xor_93/a_21_n18# Gnd 0.74fF
+C1192 adder_top_01/dff_43/a_37_n69# Gnd 1.11fF
+C1193 adder_top_01/dff_43/a_16_n67# Gnd 1.07fF
+C1194 B5 Gnd 8.04fF
+C1195 adder_top_01/dff_43/a_66_0# Gnd 1.11fF
+C1196 adder_top_01/phi_1 Gnd 0.60fF
+C1197 adder_top_01/s2_in Gnd 1.09fF
+C1198 adder_top_01/xor_92/a_21_n18# Gnd 0.74fF
+C1199 adder_top_01/dff_42/a_37_n69# Gnd 1.11fF
+C1200 adder_top_01/dff_42/a_16_n67# Gnd 1.07fF
+C1201 A5 Gnd 0.42fF
+C1202 adder_top_01/dff_42/a_66_0# Gnd 1.11fF
+C1203 adder_top_01/g0bar Gnd 3.01fF
+C1204 adder_top_01/s1_in Gnd 1.03fF
+C1205 adder_top_01/xor_91/a_21_n18# Gnd 0.74fF
+C1206 adder_top_01/dff_41/a_37_n69# Gnd 1.11fF
+C1207 adder_top_01/dff_41/a_16_n67# Gnd 1.07fF
+C1208 B4 Gnd 6.43fF
+C1209 adder_top_01/dff_41/a_66_0# Gnd 1.11fF
+C1210 adder_top_01/s0_in Gnd 1.01fF
+C1211 adder_top_01/xor_90/a_21_n18# Gnd 0.74fF
+C1212 adder_top_01/a0_dff Gnd 1.55fF
+C1213 adder_top_01/dff_40/a_37_n69# Gnd 1.11fF
+C1214 adder_top_01/dff_40/a_16_n67# Gnd 1.07fF
+C1215 A4 Gnd 1.72fF
+C1216 adder_top_01/dff_40/a_66_0# Gnd 1.11fF
+C1217 adder_top_01/carry_c3_72/p2_2_11/out Gnd 1.34fF
+C1218 adder_top_01/carry_c3_72/n1_3_01/out Gnd 2.14fF
+C1219 adder_top_01/carry_c3_72/p2_2_10/out Gnd 2.08fF
+C1220 adder_top_01/carry_c3_72/n1_2_00/out Gnd 1.13fF
+C1221 adder_top_01/carry_c3_72/n1_3_02/out Gnd 0.96fF
+C1222 adder_top_01/carry_c3_72/n3_4_20/a_16_n80# Gnd 1.57fF
+C1223 adder_top_01/carry_c3_72/p2_2_12/out Gnd 2.22fF
+C1224 adder_top_01/g2 Gnd 1.48fF
+C1225 adder_top_01/c3bar Gnd 1.96fF
+C1226 adder_top_01/p2 Gnd 3.59fF
+C1227 adder_top_01/c1 Gnd 1.30fF
+C1228 S7 Gnd 0.90fF
+C1229 adder_top_01/dff_103/a_37_n69# Gnd 1.11fF
+C1230 adder_top_01/dff_103/a_16_n67# Gnd 1.07fF
+C1231 adder_top_01/dff_103/a_66_0# Gnd 1.11fF
+C1232 C8 Gnd 0.90fF
+C1233 adder_top_01/dff_104/a_37_n69# Gnd 1.11fF
+C1234 adder_top_01/dff_104/a_16_n67# Gnd 1.07fF
+C1235 adder_top_01/dff_104/a_66_0# Gnd 1.11fF
+C1236 adder_top_01/phibar_2 Gnd 0.55fF
+C1237 S6 Gnd 0.90fF
+C1238 adder_top_01/dff_102/a_37_n69# Gnd 1.11fF
+C1239 adder_top_01/dff_102/a_16_n67# Gnd 1.07fF
+C1240 adder_top_01/dff_102/a_66_0# Gnd 1.11fF
+C1241 S5 Gnd 0.90fF
+C1242 adder_top_01/dff_101/a_37_n69# Gnd 1.11fF
+C1243 adder_top_01/dff_101/a_16_n67# Gnd 1.07fF
+C1244 adder_top_01/dff_101/a_66_0# Gnd 1.11fF
+C1245 S4 Gnd 0.85fF
+C1246 adder_top_01/dff_100/a_37_n69# Gnd 1.11fF
+C1247 adder_top_01/dff_100/a_16_n67# Gnd 1.07fF
+C1248 adder_top_01/dff_100/a_66_0# Gnd 1.11fF
+C1249 adder_top_01/phi_2 Gnd 0.69fF
+C1250 adder_top_01/carry_c2_71/n3_3_20/a_16_n71# Gnd 0.83fF
+C1251 adder_top_01/carry_c2_71/p2_2_11/out Gnd 1.06fF
+C1252 adder_top_01/c2bar Gnd 1.51fF
+C1253 adder_top_01/carry_c2_71/n1_2_02/out Gnd 0.50fF
+C1254 adder_top_01/carry_c2_71/p2_2_10/out Gnd 2.01fF
+C1255 adder_top_01/carry_c2_71/n1_3_01/out Gnd 0.95fF
+C1256 adder_top_01/p1 Gnd 3.33fF
+C1257 adder_top_01/carry_c2_71/n1_2_00/out Gnd 0.98fF
+C1258 adder_top_00/xor_57/a_21_n18# Gnd 0.74fF
+C1259 adder_top_00/carry_c4_73/p2_2x2_11/a_16_0# Gnd 0.12fF
+C1260 adder_top_00/carry_c4_73/n1_3_03/out Gnd 1.50fF
+C1261 adder_top_00/carry_c4_73/n3_3_20/in_1 Gnd 1.82fF
+C1262 adder_top_00/carry_c4_73/p2_2x2_10/a_16_0# Gnd 0.12fF
+C1263 adder_top_00/g2bar Gnd 1.62fF
+C1264 adder_top_00/carry_c4_73/n1_4_01/out Gnd 2.20fF
+C1265 adder_top_00/carry_c4_73/n3_3_20/a_16_n71# Gnd 0.83fF
+C1266 adder_top_00/g3 Gnd 1.43fF
+C1267 adder_top_00/c4bar Gnd 1.51fF
+C1268 adder_top_00/carry_c4_73/n1_3_02/out Gnd 0.90fF
+C1269 adder_top_00/p3 Gnd 2.29fF
+C1270 adder_top_00/carry_c4_73/n1_2_00/out Gnd 1.30fF
+C1271 adder_top_00/xor_55/a_21_n18# Gnd 0.74fF
+C1272 adder_top_00/dff_48/a_37_n69# Gnd 1.11fF
+C1273 adder_top_00/dff_48/a_16_n67# Gnd 1.07fF
+C1274 C0 Gnd 1.38fF
+C1275 adder_top_00/dff_48/a_66_0# Gnd 1.11fF
+C1276 adder_top_00/g3bar Gnd 1.03fF
+C1277 adder_top_00/xor_53/a_21_n18# Gnd 0.74fF
+C1278 adder_top_00/dff_47/a_37_n69# Gnd 1.11fF
+C1279 adder_top_00/dff_47/a_16_n67# Gnd 1.07fF
+C1280 B3 Gnd 3.92fF
+C1281 adder_top_00/dff_47/a_66_0# Gnd 1.11fF
+C1282 adder_top_00/phi_3 Gnd 0.70fF
+C1283 adder_top_00/xor_51/a_21_n18# Gnd 0.74fF
+C1284 adder_top_00/a3_dff Gnd 1.37fF
+C1285 adder_top_00/dff_46/a_37_n69# Gnd 1.11fF
+C1286 adder_top_00/dff_46/a_16_n67# Gnd 1.07fF
+C1287 A3 Gnd 0.42fF
+C1288 adder_top_00/dff_46/a_66_0# Gnd 1.11fF
+C1289 adder_top_00/carry_c1_70/n3_2_20/a_16_n62# Gnd 0.77fF
+C1290 adder_top_00/g0 Gnd 1.12fF
+C1291 adder_top_00/c1bar Gnd 0.77fF
+C1292 adder_top_00/p0 Gnd 2.72fF
+C1293 adder_top_00/c0_dff Gnd 3.45fF
+C1294 adder_top_00/carry_c1_70/n1_3_00/out Gnd 0.81fF
+C1295 adder_top_00/carry_c1_70/p2_1_10/out Gnd 1.11fF
+C1296 adder_top_00/b2_dff Gnd 1.68fF
+C1297 adder_top_00/dff_45/a_37_n69# Gnd 1.11fF
+C1298 adder_top_00/dff_45/a_16_n67# Gnd 1.07fF
+C1299 B2 Gnd 3.92fF
+C1300 adder_top_00/dff_45/a_66_0# Gnd 1.11fF
+C1301 adder_top_00/a2_dff Gnd 1.37fF
+C1302 adder_top_00/dff_44/a_37_n69# Gnd 1.11fF
+C1303 adder_top_00/dff_44/a_16_n67# Gnd 1.07fF
+C1304 A2 Gnd 0.42fF
+C1305 adder_top_00/dff_44/a_66_0# Gnd 1.11fF
+C1306 adder_top_00/phibar_1 Gnd 0.44fF
+C1307 adder_top_00/s3_in Gnd 1.14fF
+C1308 adder_top_00/xor_93/a_21_n18# Gnd 0.74fF
+C1309 adder_top_00/dff_43/a_37_n69# Gnd 1.11fF
+C1310 adder_top_00/dff_43/a_16_n67# Gnd 1.07fF
+C1311 B1 Gnd 8.04fF
+C1312 adder_top_00/dff_43/a_66_0# Gnd 1.11fF
+C1313 gnd Gnd 379.94fF
+C1314 adder_top_00/phi_1 Gnd 0.60fF
+C1315 clk Gnd 2.08fF
+C1316 vdd Gnd 866.56fF
+C1317 adder_top_00/s2_in Gnd 1.09fF
+C1318 adder_top_00/xor_92/a_21_n18# Gnd 0.74fF
+C1319 adder_top_00/dff_42/a_37_n69# Gnd 1.11fF
+C1320 adder_top_00/dff_42/a_16_n67# Gnd 1.07fF
+C1321 A1 Gnd 0.42fF
+C1322 adder_top_00/dff_42/a_66_0# Gnd 1.11fF
+C1323 adder_top_00/g0bar Gnd 3.01fF
+C1324 adder_top_00/s1_in Gnd 1.03fF
+C1325 adder_top_00/xor_91/a_21_n18# Gnd 0.74fF
+C1326 adder_top_00/dff_41/a_37_n69# Gnd 1.11fF
+C1327 adder_top_00/dff_41/a_16_n67# Gnd 1.07fF
+C1328 B0 Gnd 6.43fF
+C1329 adder_top_00/dff_41/a_66_0# Gnd 1.11fF
+C1330 adder_top_00/s0_in Gnd 1.01fF
+C1331 adder_top_00/xor_90/a_21_n18# Gnd 0.74fF
+C1332 adder_top_00/a0_dff Gnd 1.55fF
+C1333 adder_top_00/dff_40/a_37_n69# Gnd 1.11fF
+C1334 adder_top_00/dff_40/a_16_n67# Gnd 1.07fF
+C1335 A0 Gnd 0.77fF
+C1336 adder_top_00/dff_40/a_66_0# Gnd 1.11fF
+C1337 adder_top_00/carry_c3_72/p2_2_11/out Gnd 1.34fF
+C1338 adder_top_00/carry_c3_72/n1_3_01/out Gnd 2.14fF
+C1339 adder_top_00/carry_c3_72/p2_2_10/out Gnd 2.08fF
+C1340 adder_top_00/carry_c3_72/n1_2_00/out Gnd 1.13fF
+C1341 adder_top_00/carry_c3_72/n1_3_02/out Gnd 0.96fF
+C1342 adder_top_00/carry_c3_72/n3_4_20/a_16_n80# Gnd 1.57fF
+C1343 adder_top_00/carry_c3_72/p2_2_12/out Gnd 2.22fF
+C1344 adder_top_00/g2 Gnd 1.48fF
+C1345 adder_top_00/c3bar Gnd 1.96fF
+C1346 adder_top_00/p2 Gnd 3.59fF
+C1347 adder_top_00/c1 Gnd 1.30fF
+C1348 S3 Gnd 0.73fF
+C1349 adder_top_00/dff_103/a_37_n69# Gnd 1.11fF
+C1350 adder_top_00/dff_103/a_16_n67# Gnd 1.07fF
+C1351 adder_top_00/dff_103/a_66_0# Gnd 1.11fF
+C1352 C4_0 Gnd 39.46fF
+C1353 adder_top_00/dff_104/a_37_n69# Gnd 1.11fF
+C1354 adder_top_00/dff_104/a_16_n67# Gnd 1.07fF
+C1355 adder_top_00/dff_104/a_66_0# Gnd 1.11fF
+C1356 adder_top_00/phibar_2 Gnd 0.55fF
+C1357 S2 Gnd 0.90fF
+C1358 adder_top_00/dff_102/a_37_n69# Gnd 1.11fF
+C1359 adder_top_00/dff_102/a_16_n67# Gnd 1.07fF
+C1360 adder_top_00/dff_102/a_66_0# Gnd 1.11fF
+C1361 S1 Gnd 0.90fF
+C1362 adder_top_00/dff_101/a_37_n69# Gnd 1.11fF
+C1363 adder_top_00/dff_101/a_16_n67# Gnd 1.07fF
+C1364 adder_top_00/dff_101/a_66_0# Gnd 1.11fF
+C1365 S0 Gnd 0.90fF
+C1366 adder_top_00/dff_100/a_37_n69# Gnd 1.11fF
+C1367 adder_top_00/dff_100/a_16_n67# Gnd 1.07fF
+C1368 adder_top_00/dff_100/a_66_0# Gnd 1.11fF
+C1369 adder_top_00/phi_2 Gnd 0.69fF
+C1370 adder_top_00/carry_c2_71/n3_3_20/a_16_n71# Gnd 0.83fF
+C1371 adder_top_00/carry_c2_71/p2_2_11/out Gnd 1.06fF
+C1372 adder_top_00/c2bar Gnd 1.51fF
+C1373 adder_top_00/carry_c2_71/n1_2_02/out Gnd 0.50fF
+C1374 adder_top_00/carry_c2_71/p2_2_10/out Gnd 2.01fF
+C1375 adder_top_00/carry_c2_71/n1_3_01/out Gnd 0.95fF
+C1376 adder_top_00/p1 Gnd 3.33fF
+C1377 adder_top_00/carry_c2_71/n1_2_00/out Gnd 0.98fF

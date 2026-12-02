@@ -1,0 +1,29 @@
+.option scale=0.09u
+
+M1000 a_16_n49# in_1 vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=180 ps=84
+M1001 gnd a_16_n49# out Gnd nfet w=4 l=2
++  ad=91 pd=68 as=37 ps=26
+M1002 a_34_0# in_2 vdd vdd pfet w=20 l=2
++  ad=160 pd=56 as=0 ps=0
+M1003 out a_16_n49# a_34_0# vdd pfet w=20 l=2
++  ad=140 pd=54 as=0 ps=0
+M1004 out in_2 gnd Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1005 a_16_n49# in_1 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+C0 in_1 vdd 0.11fF
+C1 in_1 in_2 0.09fF
+C2 out gnd 0.16fF
+C3 out vdd 0.10fF
+C4 a_16_n49# out 0.09fF
+C5 in_2 vdd 0.06fF
+C6 a_16_n49# gnd 0.18fF
+C7 a_16_n49# vdd 0.17fF
+C8 a_16_n49# in_2 0.37fF
+C9 gnd Gnd 0.58fF
+C10 out Gnd 0.59fF
+C11 in_1 Gnd 0.29fF
+C12 a_16_n49# Gnd 0.79fF
+C13 in_2 Gnd 0.39fF
+C14 vdd Gnd 2.36fF

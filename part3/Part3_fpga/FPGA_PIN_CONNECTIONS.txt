@@ -1,0 +1,95 @@
+FPGA board: Real Digital Boolean board
+FPGA part: xc7s50csga324-1 (Spartan-7)
+Clock: 100 MHz on-board oscillator on pin F14
+All pins use LVCMOS33 (3.3 V logic)
+No switches or buttons are used. The test inputs are generated inside the FPGA and change every 0.5 s (50,000,000 clock cycles), so the 8 test steps repeat every 4 s.
+
+VIVADO STEPS
+
+4-bit CLA:
+1. New project, part xc7s50csga324-1
+2. Add design sources: cla_4.v and cla_4bit_dso_top.v
+3. Add constraints: cla_4bit_dso_top.xdc
+4. Set cla_4bit_dso_top as top
+5. Run Synthesis, Run Implementation, Generate Bitstream
+6. Open Hardware Manager, Open Target, Auto Connect, Program Device
+
+SIMD 8-bit adder:
+1. New project, part xc7s50csga324-1
+2. Add design sources: SIMD.v and simd_8bit_dso_top.v
+3. Add constraints: simd_8bit_dso_top.xdc
+4. Set simd_8bit_dso_top as top
+5. Run Synthesis, Run Implementation, Generate Bitstream
+6. Open Hardware Manager, Open Target, Auto Connect, Program Device
+
+Use one project per design (or only one .xdc enabled at a time).
+
+4-BIT CLA (cla_4bit_dso_top) PIN CONNECTIONS
+
+clk -> F14 -> 100 MHz clock
+led[0] -> G1 -> LD0 -> Sum[0]
+led[1] -> G2 -> LD1 -> Sum[1]
+led[2] -> F1 -> LD2 -> Sum[2]
+led[3] -> F2 -> LD3 -> Sum[3]
+led[4] -> E1 -> LD4 -> Cout
+led[5] to led[15] -> E2, E3, E5, E6, C3, B2, A2, B3, A3, B4, A4 -> LD5 to LD15 -> always off
+ja[0] -> B13 -> Pmod header -> Sum[0] (same as LD0)
+ja[1] -> A13 -> Pmod header -> Sum[1] (same as LD1)
+ja[2] -> B14 -> Pmod header -> Sum[2] (same as LD2)
+ja[3] -> A14 -> Pmod header -> Sum[3] (same as LD3)
+ja[4] -> E12 -> Pmod header -> Cout (same as LD4)
+
+4-bit CLA test steps (0.5 s each):
+step 0: A = 0000, B = 0000, Cin = 0 -> Sum = 0000, Cout = 0 (0 + 0 = 0)
+step 1: A = 0010, B = 0011, Cin = 0 -> Sum = 0101, Cout = 0 (2 + 3 = 5)
+step 2: A = 0111, B = 0001, Cin = 0 -> Sum = 1000, Cout = 0 (7 + 1 = 8)
+step 3: A = 1111, B = 0000, Cin = 1 -> Sum = 0000, Cout = 1 (15 + 0 + 1 = 16, carry through all 4 bits)
+step 4: A = 1111, B = 0000, Cin = 0 -> Sum = 1111, Cout = 0 (15 + 0 = 15)
+step 5: A = 1111, B = 1111, Cin = 0 -> Sum = 1110, Cout = 1 (15 + 15 = 30)
+step 6: A = 1010, B = 0101, Cin = 1 -> Sum = 0000, Cout = 1 (10 + 5 + 1 = 16)
+step 7: A = 1001, B = 0110, Cin = 0 -> Sum = 1111, Cout = 0 (9 + 6 = 15)
+
+SIMD 8-BIT ADDER (simd_8bit_dso_top) PIN CONNECTIONS
+
+clk -> F14 -> 100 MHz clock
+led[0] -> G1 -> LD0 -> Sum[0]
+led[1] -> G2 -> LD1 -> Sum[1]
+led[2] -> F1 -> LD2 -> Sum[2]
+led[3] -> F2 -> LD3 -> Sum[3]
+led[4] -> E1 -> LD4 -> Sum[4]
+led[5] -> E2 -> LD5 -> Sum[5]
+led[6] -> E3 -> LD6 -> Sum[6]
+led[7] -> E5 -> LD7 -> Sum[7]
+led[8] -> E6 -> LD8 -> Cout0 (carry out of the lower 4 bits)
+led[9] -> C3 -> LD9 -> Cout1 (carry out of the upper 4 bits)
+led[10] to led[14] -> B2, A2, B3, A3, B4 -> LD10 to LD14 -> always off
+led[15] -> A4 -> LD15 -> SIMD_MODE (off = 8-bit mode, on = dual 4-bit mode)
+ja[0] -> B13 -> Pmod header -> Sum[0] (same as LD0)
+ja[1] -> A13 -> Pmod header -> Sum[1] (same as LD1)
+ja[2] -> B14 -> Pmod header -> Sum[2] (same as LD2)
+ja[3] -> A14 -> Pmod header -> Sum[3] (same as LD3)
+ja[4] -> E12 -> Pmod header -> Cout0 (same as LD8)
+ja[5] -> D12 -> Pmod header -> Sum[4] (same as LD4)
+ja[6] -> C13 -> Pmod header -> Cout1 (same as LD9)
+ja[7] -> C14 -> Pmod header -> SIMD_MODE (same as LD15)
+
+SIMD test steps (0.5 s each), Sum in hex:
+step 0: SIMD_MODE = 0, A = 00, B = 00, Cin = 0 -> Sum = 00, Cout0 = 0, Cout1 = 0
+step 1: SIMD_MODE = 0, A = 0F, B = 01, Cin = 0 -> Sum = 10, Cout0 = 1, Cout1 = 0 (carry goes from the lower half into the upper half)
+step 2: SIMD_MODE = 0, A = FF, B = 00, Cin = 1 -> Sum = 00, Cout0 = 1, Cout1 = 1 (carry through all 8 bits)
+step 3: SIMD_MODE = 0, A = 3A, B = 47, Cin = 0 -> Sum = 81, Cout0 = 1, Cout1 = 0
+step 4: SIMD_MODE = 1, A = 00, B = 00, Cin = 0 -> Sum = 00, Cout0 = 0, Cout1 = 0
+step 5: SIMD_MODE = 1, A = 0F, B = 01, Cin = 0 -> Sum = 00, Cout0 = 1, Cout1 = 0 (carry blocked, upper half stays 0)
+step 6: SIMD_MODE = 1, A = FF, B = 00, Cin = 1 -> Sum = F0, Cout0 = 1, Cout1 = 0 (lower half 0, upper half F)
+step 7: SIMD_MODE = 1, A = FA, B = 27, Cin = 0 -> Sum = 11, Cout0 = 1, Cout1 = 1 (A + 7 = 1 carry 1, F + 2 = 1 carry 1, kept separate)
+Compare step 1 with step 5 and step 2 with step 6: same kind of inputs, but in dual 4-bit mode the carry does not cross into the upper half (Sum[4], ja[5], stays 0).
+
+PMOD HEADER AND OSCILLOSCOPE (DSO)
+
+The ja outputs are the Pmod A signals of the Boolean board (schematic nets JA1_P = B13, JA1_N = A13, JA2_P = B14, JA2_N = A14, JA3_P = E12, JA3_N = D12, JA4_P = C13, JA4_N = C14).
+Before measuring, confirm which header hole is which ja signal: every ja signal also drives an LED (listed above), so probe a hole and check that the scope trace changes exactly when that LED changes.
+Connect the probe ground clip to a GND pin of the header.
+Logic high is about 3.3 V, logic low is 0 V.
+Timebase 500 ms/div (or 1 s/div) in roll mode, so all 8 steps (4 s) fit on the screen.
+4-bit CLA: trigger on the rising edge of ja[4] (Cout), which first goes high at step 3.
+SIMD: trigger on the rising edge of ja[7] (SIMD_MODE), which goes high at step 4.

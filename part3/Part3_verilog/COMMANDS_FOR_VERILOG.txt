@@ -1,0 +1,7 @@
+iverilog -o cla4_sim cla_4.v cla_4_tb.v
+vvp cla4_sim
+gtkwave cla_4bit_registered.vcd
+
+iverilog -o simd_sim SIMD.v SIMD_tb.v
+vvp simd_sim
+gtkwave simd_8bit_registered.vcd
