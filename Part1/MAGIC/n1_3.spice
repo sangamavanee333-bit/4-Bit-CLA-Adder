@@ -1,0 +1,23 @@
+.option scale=0.09u
+
+M1000 out clock vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=60 ps=32
+M1001 a_25_n53# in_2 a_16_n53# Gnd nfet w=8 l=2
++  ad=48 pd=28 as=56 ps=30
+M1002 a_16_n53# clock gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1003 out in_1 a_25_n53# Gnd nfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+C0 clock in_2 0.17fF
+C1 out in_2 0.12fF
+C2 out gnd 0.03fF
+C3 clock in_1 0.09fF
+C4 vdd clock 0.11fF
+C5 vdd out 0.10fF
+C6 in_2 in_1 0.46fF
+C7 gnd Gnd 0.27fF
+C8 in_1 Gnd 0.24fF
+C9 in_2 Gnd 0.29fF
+C10 out Gnd 0.61fF
+C11 clock Gnd 0.29fF
+C12 vdd Gnd 1.43fF

@@ -1,0 +1,24 @@
+.option scale=0.09u
+
+M1000 a_16_0# clockbar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=60 ps=32
+M1001 a_24_0# in_1 a_16_0# vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1002 out in_2 a_24_0# vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1003 out clockbar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=29 ps=22
+C0 vdd clockbar 0.06fF
+C1 vdd in_1 0.12fF
+C2 gnd out 0.12fF
+C3 vdd in_2 0.06fF
+C4 clockbar in_1 0.13fF
+C5 clockbar in_2 0.45fF
+C6 in_1 in_2 0.27fF
+C7 vdd out 0.10fF
+C8 gnd Gnd 0.30fF
+C9 out Gnd 0.53fF
+C10 in_2 Gnd 0.21fF
+C11 in_1 Gnd 0.06fF
+C12 clockbar Gnd 0.45fF
+C13 vdd Gnd 1.43fF

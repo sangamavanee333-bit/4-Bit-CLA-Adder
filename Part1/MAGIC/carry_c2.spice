@@ -1,0 +1,119 @@
+.option scale=0.09u
+
+M1000 n1_2_00/a_16_n42# phi gnd Gnd nfet w=6 l=2
++  ad=48 pd=28 as=226 ps=148
+M1001 n1_2_00/out phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=360 ps=192
+M1002 n1_2_00/out p1 n1_2_00/a_16_n42# Gnd nfet w=6 l=2
++  ad=42 pd=26 as=0 ps=0
+M1003 n1_2_02/a_16_n42# phi gnd Gnd nfet w=6 l=2
++  ad=48 pd=28 as=0 ps=0
+M1004 n1_2_02/out phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1005 n1_2_02/out c0_dff n1_2_02/a_16_n42# Gnd nfet w=6 l=2
++  ad=42 pd=26 as=0 ps=0
+M1006 n1_3_01/out phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1007 n1_3_01/a_25_n53# p0 n1_3_01/a_16_n53# Gnd nfet w=8 l=2
++  ad=48 pd=28 as=56 ps=30
+M1008 n1_3_01/a_16_n53# phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1009 n1_3_01/out p1 n1_3_01/a_25_n53# Gnd nfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1010 p2_2_10/a_16_0# phibar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1011 p2_2_10/a_24_0# n1_2_00/out p2_2_10/a_16_0# vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1012 p2_2_10/out g0bar p2_2_10/a_24_0# vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1013 p2_2_10/out phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1014 p2_2_11/a_16_0# phibar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1015 p2_2_11/a_24_0# n1_3_01/out p2_2_11/a_16_0# vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1016 p2_2_11/out n1_2_02/out p2_2_11/a_24_0# vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1017 p2_2_11/out phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1018 c2bar phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1019 c2bar g1 n3_3_20/a_16_n71# Gnd nfet w=8 l=2
++  ad=128 pd=64 as=136 ps=66
+M1020 n3_3_20/a_16_n71# phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1021 n3_3_20/a_16_n71# p2_2_10/out c2bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1022 c2bar p2_2_11/out n3_3_20/a_16_n71# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 p0 vdd 0.11fF
+C1 g0bar vdd 0.06fF
+C2 n1_2_00/out gnd 0.15fF
+C3 p1 gnd 0.22fF
+C4 n3_3_20/a_16_n71# gnd 0.08fF
+C5 phibar phi 0.11fF
+C6 p2_2_11/out gnd 0.12fF
+C7 g1 n1_2_02/out 0.11fF
+C8 g1 gnd 0.51fF
+C9 n3_3_20/a_16_n71# p2_2_10/out 0.11fF
+C10 n1_2_02/out phi 0.11fF
+C11 phi gnd 0.32fF
+C12 p2_2_11/out p2_2_10/out 1.12fF
+C13 g1 p2_2_10/out 0.66fF
+C14 c0_dff n1_2_02/out 0.10fF
+C15 n1_2_00/out vdd 0.22fF
+C16 p2_2_10/out phi 0.09fF
+C17 vdd p1 0.11fF
+C18 p2_2_11/out vdd 0.10fF
+C19 c2bar n3_3_20/a_16_n71# 0.75fF
+C20 g1 vdd 0.28fF
+C21 p2_2_11/out c2bar 0.11fF
+C22 vdd phi 0.87fF
+C23 c0_dff vdd 0.11fF
+C24 n1_2_02/out phibar 0.83fF
+C25 phibar gnd 0.68fF
+C26 n1_3_01/out phibar 0.13fF
+C27 n1_2_02/out gnd 0.04fF
+C28 n1_3_01/out n1_2_02/out 0.87fF
+C29 n1_3_01/out gnd 0.03fF
+C30 n1_2_00/out g0bar 0.56fF
+C31 p0 p1 0.93fF
+C32 p2_2_10/out gnd 0.12fF
+C33 vdd phibar 0.35fF
+C34 p0 phi 0.28fF
+C35 vdd n1_2_02/out 0.28fF
+C36 vdd gnd 0.83fF
+C37 n1_3_01/out vdd 0.33fF
+C38 c2bar gnd 0.06fF
+C39 p2_2_10/out vdd 0.10fF
+C40 n1_2_00/out p1 0.10fF
+C41 c2bar p2_2_10/out 0.11fF
+C42 p2_2_11/out n3_3_20/a_16_n71# 0.22fF
+C43 n3_3_20/a_16_n71# g1 0.21fF
+C44 p1 phi 0.51fF
+C45 p2_2_11/out g1 0.09fF
+C46 g0bar phibar 0.88fF
+C47 c2bar vdd 0.10fF
+C48 p2_2_11/out phi 0.09fF
+C49 g1 phi 3.01fF
+C50 p0 gnd 0.11fF
+C51 g0bar gnd 2.74fF
+C52 n1_3_01/out p0 0.12fF
+C53 c0_dff phi 0.21fF
+C54 n1_2_00/out phibar 0.24fF
+C55 p1 phibar 0.11fF
+C56 n3_3_20/a_16_n71# Gnd 0.83fF
+C57 g1 Gnd 0.69fF
+C58 c2bar Gnd 1.30fF
+C59 p2_2_11/out Gnd 1.06fF
+C60 n1_2_02/out Gnd 0.50fF
+C61 p2_2_10/out Gnd 2.01fF
+C62 g0bar Gnd 0.57fF
+C63 p0 Gnd 0.52fF
+C64 n1_3_01/out Gnd 0.95fF
+C65 c0_dff Gnd 0.45fF
+C66 gnd Gnd 7.51fF
+C67 p1 Gnd 1.44fF
+C68 n1_2_00/out Gnd 0.98fF
+C69 phi Gnd 2.74fF
+C70 vdd Gnd 9.64fF

@@ -1,0 +1,1402 @@
+.option scale=0.09u
+
+M1000 phi phi_3 vdd vdd pfet w=30 l=2
++  ad=390 pd=146 as=7694 ps=3744
+M1001 phi phi_3 gnd Gnd nfet w=12 l=2
++  ad=156 pd=74 as=4155 ps=2550
+M1002 gnd phi_3 phi Gnd nfet w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1003 phi phi_3 gnd Gnd nfet w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1004 vdd phi_3 phi vdd pfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1005 phi phi_3 vdd vdd pfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1006 carry_c2_71/n1_2_00/a_16_n42# phi gnd Gnd nfet w=6 l=2
++  ad=48 pd=28 as=0 ps=0
+M1007 carry_c2_71/n1_2_00/out phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1008 carry_c2_71/n1_2_00/out p1 carry_c2_71/n1_2_00/a_16_n42# Gnd nfet w=6 l=2
++  ad=42 pd=26 as=0 ps=0
+M1009 carry_c2_71/n1_2_02/a_16_n42# phi gnd Gnd nfet w=6 l=2
++  ad=48 pd=28 as=0 ps=0
+M1010 carry_c2_71/n1_2_02/out phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1011 carry_c2_71/n1_2_02/out c0_dff carry_c2_71/n1_2_02/a_16_n42# Gnd nfet w=6 l=2
++  ad=42 pd=26 as=0 ps=0
+M1012 carry_c2_71/n1_3_01/out phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1013 carry_c2_71/n1_3_01/a_25_n53# p0 carry_c2_71/n1_3_01/a_16_n53# Gnd nfet w=8 l=2
++  ad=48 pd=28 as=56 ps=30
+M1014 carry_c2_71/n1_3_01/a_16_n53# phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1015 carry_c2_71/n1_3_01/out p1 carry_c2_71/n1_3_01/a_25_n53# Gnd nfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1016 carry_c2_71/p2_2_10/a_16_0# phibar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1017 carry_c2_71/p2_2_10/a_24_0# carry_c2_71/n1_2_00/out carry_c2_71/p2_2_10/a_16_0# vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1018 carry_c2_71/p2_2_10/out g0bar carry_c2_71/p2_2_10/a_24_0# vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1019 carry_c2_71/p2_2_10/out phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1020 carry_c2_71/p2_2_11/a_16_0# phibar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1021 carry_c2_71/p2_2_11/a_24_0# carry_c2_71/n1_3_01/out carry_c2_71/p2_2_11/a_16_0# vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1022 carry_c2_71/p2_2_11/out carry_c2_71/n1_2_02/out carry_c2_71/p2_2_11/a_24_0# vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1023 carry_c2_71/p2_2_11/out phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1024 c2bar phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1025 c2bar g1 carry_c2_71/n3_3_20/a_16_n71# Gnd nfet w=8 l=2
++  ad=128 pd=64 as=136 ps=66
+M1026 carry_c2_71/n3_3_20/a_16_n71# phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1027 carry_c2_71/n3_3_20/a_16_n71# carry_c2_71/p2_2_10/out c2bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1028 c2bar carry_c2_71/p2_2_11/out carry_c2_71/n3_3_20/a_16_n71# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1029 phi_2 phi_1 vdd vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1030 phi_2 phi_1 gnd Gnd nfet w=8 l=2
++  ad=48 pd=28 as=0 ps=0
+M1031 dff_100/a_16_0# s0_in vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1032 S0 dff_100/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1033 dff_100/a_16_n67# phibar dff_100/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1034 gnd phibar dff_100/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1035 dff_100/a_66_0# phibar dff_100/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1036 S0 dff_100/a_66_0# vdd vdd pfet w=15 l=2
++  ad=90 pd=42 as=0 ps=0
+M1037 dff_100/a_45_n69# dff_100/a_16_n67# dff_100/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1038 dff_100/a_66_n69# dff_100/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1039 vdd phibar dff_100/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1040 dff_100/a_16_n67# s0_in gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1041 dff_100/a_66_0# dff_100/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1042 dff_101/a_16_0# s1_in vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1043 S1 dff_101/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1044 dff_101/a_16_n67# phibar dff_101/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1045 gnd phibar dff_101/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1046 dff_101/a_66_0# phibar dff_101/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1047 S1 dff_101/a_66_0# vdd vdd pfet w=15 l=2
++  ad=90 pd=42 as=0 ps=0
+M1048 dff_101/a_45_n69# dff_101/a_16_n67# dff_101/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1049 dff_101/a_66_n69# dff_101/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1050 vdd phibar dff_101/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1051 dff_101/a_16_n67# s1_in gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1052 dff_101/a_66_0# dff_101/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1053 dff_102/a_16_0# s2_in vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1054 S2 dff_102/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1055 dff_102/a_16_n67# phibar dff_102/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1056 gnd phibar dff_102/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1057 dff_102/a_66_0# phibar dff_102/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1058 S2 dff_102/a_66_0# vdd vdd pfet w=15 l=2
++  ad=90 pd=42 as=0 ps=0
+M1059 dff_102/a_45_n69# dff_102/a_16_n67# dff_102/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1060 dff_102/a_66_n69# dff_102/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1061 vdd phibar dff_102/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1062 dff_102/a_16_n67# s2_in gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1063 dff_102/a_66_0# dff_102/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1064 phibar_2 phibar_1 vdd vdd pfet w=16 l=2
++  ad=112 pd=46 as=0 ps=0
+M1065 vdd phibar_1 phibar_2 vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1066 phibar_2 phibar_1 gnd Gnd nfet w=7 l=2
++  ad=48 pd=28 as=0 ps=0
+M1067 gnd phibar_1 phibar_2 Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1068 dff_104/a_16_0# c4_in vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1069 C4 dff_104/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1070 dff_104/a_16_n67# phibar dff_104/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1071 gnd phibar dff_104/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1072 dff_104/a_66_0# phibar dff_104/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1073 C4 dff_104/a_66_0# vdd vdd pfet w=15 l=2
++  ad=90 pd=42 as=0 ps=0
+M1074 dff_104/a_45_n69# dff_104/a_16_n67# dff_104/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1075 dff_104/a_66_n69# dff_104/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1076 vdd phibar dff_104/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1077 dff_104/a_16_n67# c4_in gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1078 dff_104/a_66_0# dff_104/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1079 dff_103/a_16_0# s3_in vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1080 S3 dff_103/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1081 dff_103/a_16_n67# phibar dff_103/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1082 gnd phibar dff_103/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1083 dff_103/a_66_0# phibar dff_103/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1084 S3 dff_103/a_66_0# vdd vdd pfet w=15 l=2
++  ad=90 pd=42 as=0 ps=0
+M1085 dff_103/a_45_n69# dff_103/a_16_n67# dff_103/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1086 dff_103/a_66_n69# dff_103/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1087 vdd phibar dff_103/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1088 dff_103/a_16_n67# s3_in gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1089 dff_103/a_66_0# dff_103/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1090 gnd phibar_2 phibar Gnd nfet w=12 l=2
++  ad=0 pd=0 as=160 ps=74
+M1091 phibar phibar_2 vdd vdd pfet w=28 l=2
++  ad=392 pd=140 as=0 ps=0
+M1092 vdd phibar_2 phibar vdd pfet w=28 l=2
++  ad=0 pd=0 as=0 ps=0
+M1093 phibar phibar_2 gnd Gnd nfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1094 gnd phibar_2 phibar Gnd nfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1095 phibar phibar_2 gnd Gnd nfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1096 phibar phibar_2 vdd vdd pfet w=28 l=2
++  ad=0 pd=0 as=0 ps=0
+M1097 vdd phibar_2 phibar vdd pfet w=28 l=2
++  ad=0 pd=0 as=0 ps=0
+M1098 c1 c1bar vdd vdd pfet w=20 l=2
++  ad=175 pd=84 as=0 ps=0
+M1099 c1 c1bar gnd Gnd nfet w=8 l=2
++  ad=68 pd=46 as=0 ps=0
+M1100 c2 c2bar vdd vdd pfet w=20 l=2
++  ad=175 pd=84 as=0 ps=0
+M1101 c2 c2bar gnd Gnd nfet w=8 l=2
++  ad=68 pd=46 as=0 ps=0
+M1102 c3 c3bar vdd vdd pfet w=20 l=2
++  ad=175 pd=84 as=0 ps=0
+M1103 c3 c3bar gnd Gnd nfet w=8 l=2
++  ad=68 pd=46 as=0 ps=0
+M1104 c4_in c4bar vdd vdd pfet w=20 l=2
++  ad=120 pd=52 as=0 ps=0
+M1105 c4_in c4bar gnd Gnd nfet w=8 l=2
++  ad=48 pd=28 as=0 ps=0
+M1106 carry_c3_72/n1_2_00/a_16_n42# phi gnd Gnd nfet w=6 l=2
++  ad=48 pd=28 as=0 ps=0
+M1107 carry_c3_72/n1_2_00/out phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1108 carry_c3_72/n1_2_00/out p2 carry_c3_72/n1_2_00/a_16_n42# Gnd nfet w=6 l=2
++  ad=42 pd=26 as=0 ps=0
+M1109 c3bar phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1110 c3bar carry_c3_72/p2_2_11/out carry_c3_72/n3_4_20/a_16_n80# Gnd nfet w=8 l=2
++  ad=144 pd=68 as=192 ps=96
+M1111 c3bar g2 carry_c3_72/n3_4_20/a_16_n80# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1112 carry_c3_72/n3_4_20/a_16_n80# phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1113 carry_c3_72/n3_4_20/a_16_n80# carry_c3_72/p2_2_12/out c3bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1114 carry_c3_72/n3_4_20/a_16_n80# carry_c3_72/p2_2_10/out c3bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1115 carry_c3_72/n1_3_01/out phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1116 carry_c3_72/n1_3_01/a_25_n53# p2 carry_c3_72/n1_3_01/a_16_n53# Gnd nfet w=8 l=2
++  ad=48 pd=28 as=56 ps=30
+M1117 carry_c3_72/n1_3_01/a_16_n53# phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1118 carry_c3_72/n1_3_01/out p1 carry_c3_72/n1_3_01/a_25_n53# Gnd nfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1119 carry_c3_72/n1_3_02/out phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1120 carry_c3_72/n1_3_02/a_25_n53# c0_dff carry_c3_72/n1_3_02/a_16_n53# Gnd nfet w=8 l=2
++  ad=48 pd=28 as=56 ps=30
+M1121 carry_c3_72/n1_3_02/a_16_n53# phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1122 carry_c3_72/n1_3_02/out p0 carry_c3_72/n1_3_02/a_25_n53# Gnd nfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1123 carry_c3_72/p2_2_10/a_16_0# phibar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1124 carry_c3_72/p2_2_10/a_24_0# carry_c3_72/n1_2_00/out carry_c3_72/p2_2_10/a_16_0# vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1125 carry_c3_72/p2_2_10/out g1bar carry_c3_72/p2_2_10/a_24_0# vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1126 carry_c3_72/p2_2_10/out phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1127 carry_c3_72/p2_2_11/a_16_0# phibar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1128 carry_c3_72/p2_2_11/a_24_0# carry_c3_72/n1_3_01/out carry_c3_72/p2_2_11/a_16_0# vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1129 carry_c3_72/p2_2_11/out g0bar carry_c3_72/p2_2_11/a_24_0# vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1130 carry_c3_72/p2_2_11/out phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1131 carry_c3_72/p2_2_12/a_16_0# phibar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1132 carry_c3_72/p2_2_12/a_24_0# carry_c3_72/n1_3_02/out carry_c3_72/p2_2_12/a_16_0# vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1133 carry_c3_72/p2_2_12/out carry_c3_72/n1_3_01/out carry_c3_72/p2_2_12/a_24_0# vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1134 carry_c3_72/p2_2_12/out phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1135 g0 g0bar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1136 g0 g0bar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1137 g2 g2bar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1138 g2 g2bar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1139 g1 g1bar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1140 g1 g1bar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1141 g3 g3bar vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1142 g3 g3bar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1143 dff_40/a_16_0# A0 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1144 a0_dff dff_40/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1145 dff_40/a_16_n67# phibar dff_40/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1146 gnd phibar dff_40/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1147 dff_40/a_66_0# phibar dff_40/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1148 a0_dff dff_40/a_66_0# vdd vdd pfet w=15 l=2
++  ad=140 pd=72 as=0 ps=0
+M1149 dff_40/a_45_n69# dff_40/a_16_n67# dff_40/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1150 dff_40/a_66_n69# dff_40/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1151 vdd phibar dff_40/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1152 dff_40/a_16_n67# A0 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1153 dff_40/a_66_0# dff_40/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1154 s0_in xor_90/a_21_n18# c0_dff Gnd nfet w=4 l=2
++  ad=40 pd=36 as=74 ps=48
+M1155 s0_in c0_dff p0 vdd pfet w=10 l=2
++  ad=105 pd=62 as=155 ps=92
+M1156 xor_90/a_21_n18# p0 gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1157 c0_dff p0 s0_in vdd pfet w=11 l=2
++  ad=145 pd=74 as=0 ps=0
+M1158 xor_90/a_21_n18# p0 vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1159 s0_in c0_dff xor_90/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1160 dff_41/a_16_0# B0 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1161 b0_dff dff_41/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=74 pd=48 as=0 ps=0
+M1162 dff_41/a_16_n67# phibar dff_41/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1163 gnd phibar dff_41/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1164 dff_41/a_66_0# phibar dff_41/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1165 b0_dff dff_41/a_66_0# vdd vdd pfet w=15 l=2
++  ad=145 pd=74 as=0 ps=0
+M1166 dff_41/a_45_n69# dff_41/a_16_n67# dff_41/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1167 dff_41/a_66_n69# dff_41/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1168 vdd phibar dff_41/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1169 dff_41/a_16_n67# B0 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1170 dff_41/a_66_0# dff_41/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1171 s1_in xor_91/a_21_n18# c1 Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1172 s1_in c1 p1 vdd pfet w=10 l=2
++  ad=105 pd=62 as=155 ps=92
+M1173 xor_91/a_21_n18# p1 gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1174 c1 p1 s1_in vdd pfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1175 xor_91/a_21_n18# p1 vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1176 s1_in c1 xor_91/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1177 g0bar a0_dff vdd vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1178 vdd b0_dff g0bar vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1179 gnd b0_dff nand2_50/a_16_n44# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1180 nand2_50/a_16_n44# a0_dff g0bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1181 dff_42/a_16_0# A1 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1182 a1_dff dff_42/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1183 dff_42/a_16_n67# phibar dff_42/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1184 gnd phibar dff_42/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1185 dff_42/a_66_0# phibar dff_42/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1186 a1_dff dff_42/a_66_0# vdd vdd pfet w=15 l=2
++  ad=140 pd=72 as=0 ps=0
+M1187 dff_42/a_45_n69# dff_42/a_16_n67# dff_42/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1188 dff_42/a_66_n69# dff_42/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1189 vdd phibar dff_42/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1190 dff_42/a_16_n67# A1 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1191 dff_42/a_66_0# dff_42/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1192 s2_in xor_92/a_21_n18# c2 Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1193 s2_in c2 p2 vdd pfet w=10 l=2
++  ad=105 pd=62 as=155 ps=92
+M1194 xor_92/a_21_n18# p2 gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1195 c2 p2 s2_in vdd pfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1196 xor_92/a_21_n18# p2 vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1197 s2_in c2 xor_92/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1198 g1bar a1_dff vdd vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1199 vdd b1_dff g1bar vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1200 gnd b1_dff nand2_52/a_16_n44# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1201 nand2_52/a_16_n44# a1_dff g1bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1202 phi_1 clk vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1203 phi_1 clk gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1204 dff_43/a_16_0# B1 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1205 b1_dff dff_43/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=74 pd=48 as=0 ps=0
+M1206 dff_43/a_16_n67# phibar dff_43/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1207 gnd phibar dff_43/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1208 dff_43/a_66_0# phibar dff_43/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1209 b1_dff dff_43/a_66_0# vdd vdd pfet w=15 l=2
++  ad=145 pd=74 as=0 ps=0
+M1210 dff_43/a_45_n69# dff_43/a_16_n67# dff_43/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1211 dff_43/a_66_n69# dff_43/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1212 vdd phibar dff_43/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1213 dff_43/a_16_n67# B1 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1214 dff_43/a_66_0# dff_43/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1215 s3_in xor_93/a_21_n18# c3 Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1216 s3_in c3 p3 vdd pfet w=10 l=2
++  ad=105 pd=62 as=155 ps=92
+M1217 xor_93/a_21_n18# p3 gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1218 c3 p3 s3_in vdd pfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1219 xor_93/a_21_n18# p3 vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1220 s3_in c3 xor_93/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1221 phibar_1 clk vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1222 phibar_1 clk gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1223 dff_44/a_16_0# A2 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1224 a2_dff dff_44/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1225 dff_44/a_16_n67# phibar dff_44/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1226 gnd phibar dff_44/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1227 dff_44/a_66_0# phibar dff_44/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1228 a2_dff dff_44/a_66_0# vdd vdd pfet w=15 l=2
++  ad=140 pd=72 as=0 ps=0
+M1229 dff_44/a_45_n69# dff_44/a_16_n67# dff_44/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1230 dff_44/a_66_n69# dff_44/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1231 vdd phibar dff_44/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1232 dff_44/a_16_n67# A2 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1233 dff_44/a_66_0# dff_44/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1234 dff_45/a_16_0# B2 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1235 b2_dff dff_45/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=74 pd=48 as=0 ps=0
+M1236 dff_45/a_16_n67# phibar dff_45/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1237 gnd phibar dff_45/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1238 dff_45/a_66_0# phibar dff_45/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1239 b2_dff dff_45/a_66_0# vdd vdd pfet w=15 l=2
++  ad=145 pd=74 as=0 ps=0
+M1240 dff_45/a_45_n69# dff_45/a_16_n67# dff_45/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1241 dff_45/a_66_n69# dff_45/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1242 vdd phibar dff_45/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1243 dff_45/a_16_n67# B2 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1244 dff_45/a_66_0# dff_45/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1245 g2bar a2_dff vdd vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1246 vdd b2_dff g2bar vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1247 gnd b2_dff nand2_54/a_16_n44# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1248 nand2_54/a_16_n44# a2_dff g2bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1249 carry_c1_70/p2_1_10/a_16_0# phibar vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1250 carry_c1_70/p2_1_10/out carry_c1_70/n1_3_00/out carry_c1_70/p2_1_10/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1251 carry_c1_70/p2_1_10/out phibar gnd Gnd nfet w=4 l=2
++  ad=33 pd=24 as=0 ps=0
+M1252 carry_c1_70/n1_3_00/out phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1253 carry_c1_70/n1_3_00/a_25_n53# c0_dff carry_c1_70/n1_3_00/a_16_n53# Gnd nfet w=8 l=2
++  ad=48 pd=28 as=56 ps=30
+M1254 carry_c1_70/n1_3_00/a_16_n53# phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1255 carry_c1_70/n1_3_00/out p0 carry_c1_70/n1_3_00/a_25_n53# Gnd nfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1256 c1bar phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1257 c1bar carry_c1_70/p2_1_10/out carry_c1_70/n3_2_20/a_16_n62# Gnd nfet w=8 l=2
++  ad=72 pd=34 as=120 ps=62
+M1258 carry_c1_70/n3_2_20/a_16_n62# phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1259 carry_c1_70/n3_2_20/a_16_n62# g0 c1bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1260 dff_46/a_16_0# A3 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1261 a3_dff dff_46/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=54 pd=30 as=0 ps=0
+M1262 dff_46/a_16_n67# phibar dff_46/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1263 gnd phibar dff_46/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1264 dff_46/a_66_0# phibar dff_46/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1265 a3_dff dff_46/a_66_0# vdd vdd pfet w=15 l=2
++  ad=140 pd=72 as=0 ps=0
+M1266 dff_46/a_45_n69# dff_46/a_16_n67# dff_46/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1267 dff_46/a_66_n69# dff_46/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1268 vdd phibar dff_46/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1269 dff_46/a_16_n67# A3 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1270 dff_46/a_66_0# dff_46/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1271 p0 xor_51/a_21_n18# b0_dff Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1272 p0 b0_dff a0_dff vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1273 xor_51/a_21_n18# a0_dff gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1274 b0_dff a0_dff p0 vdd pfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1275 xor_51/a_21_n18# a0_dff vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1276 p0 b0_dff xor_51/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1277 phi_3 phi_2 vdd vdd pfet w=21 l=2
++  ad=147 pd=56 as=0 ps=0
+M1278 phi_3 phi_2 gnd Gnd nfet w=9 l=2
++  ad=62 pd=32 as=0 ps=0
+M1279 vdd phi_2 phi_3 vdd pfet w=21 l=2
++  ad=0 pd=0 as=0 ps=0
+M1280 gnd phi_2 phi_3 Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1281 dff_47/a_16_0# B3 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1282 b3_dff dff_47/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=74 pd=48 as=0 ps=0
+M1283 dff_47/a_16_n67# phibar dff_47/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1284 gnd phibar dff_47/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1285 dff_47/a_66_0# phibar dff_47/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1286 b3_dff dff_47/a_66_0# vdd vdd pfet w=15 l=2
++  ad=145 pd=74 as=0 ps=0
+M1287 dff_47/a_45_n69# dff_47/a_16_n67# dff_47/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1288 dff_47/a_66_n69# dff_47/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1289 vdd phibar dff_47/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1290 dff_47/a_16_n67# B3 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1291 dff_47/a_66_0# dff_47/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1292 p1 xor_53/a_21_n18# b1_dff Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1293 p1 b1_dff a1_dff vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1294 xor_53/a_21_n18# a1_dff gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1295 b1_dff a1_dff p1 vdd pfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1296 xor_53/a_21_n18# a1_dff vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1297 p1 b1_dff xor_53/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1298 g3bar a3_dff vdd vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1299 vdd b3_dff g3bar vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1300 gnd b3_dff nand2_56/a_16_n44# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1301 nand2_56/a_16_n44# a3_dff g3bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=48 ps=28
+M1302 dff_48/a_16_0# C0 vdd vdd pfet w=10 l=2
++  ad=80 pd=36 as=0 ps=0
+M1303 c0_dff dff_48/a_66_0# gnd Gnd nfet w=9 l=2
++  ad=0 pd=0 as=0 ps=0
+M1304 dff_48/a_16_n67# phibar dff_48/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1305 gnd phibar dff_48/a_45_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=48 ps=28
+M1306 dff_48/a_66_0# phibar dff_48/a_66_n69# Gnd nfet w=6 l=2
++  ad=36 pd=24 as=48 ps=28
+M1307 c0_dff dff_48/a_66_0# vdd vdd pfet w=15 l=2
++  ad=0 pd=0 as=0 ps=0
+M1308 dff_48/a_45_n69# dff_48/a_16_n67# dff_48/a_37_n69# Gnd nfet w=6 l=2
++  ad=0 pd=0 as=36 ps=24
+M1309 dff_48/a_66_n69# dff_48/a_37_n69# gnd Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1310 vdd phibar dff_48/a_37_n69# vdd pfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1311 dff_48/a_16_n67# C0 gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1312 dff_48/a_66_0# dff_48/a_37_n69# vdd vdd pfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1313 p2 xor_55/a_21_n18# b2_dff Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1314 p2 b2_dff a2_dff vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1315 xor_55/a_21_n18# a2_dff gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1316 b2_dff a2_dff p2 vdd pfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1317 xor_55/a_21_n18# a2_dff vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1318 p2 b2_dff xor_55/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1319 carry_c4_73/n1_2_00/a_16_n42# phi gnd Gnd nfet w=6 l=2
++  ad=48 pd=28 as=0 ps=0
+M1320 carry_c4_73/n1_2_00/out phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1321 carry_c4_73/n1_2_00/out p3 carry_c4_73/n1_2_00/a_16_n42# Gnd nfet w=6 l=2
++  ad=42 pd=26 as=0 ps=0
+M1322 carry_c4_73/n1_3_02/out phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1323 carry_c4_73/n1_3_02/a_25_n53# p3 carry_c4_73/n1_3_02/a_16_n53# Gnd nfet w=8 l=2
++  ad=48 pd=28 as=56 ps=30
+M1324 carry_c4_73/n1_3_02/a_16_n53# phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1325 carry_c4_73/n1_3_02/out p2 carry_c4_73/n1_3_02/a_25_n53# Gnd nfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1326 carry_c4_73/n1_3_03/out phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1327 carry_c4_73/n1_3_03/a_25_n53# c0_dff carry_c4_73/n1_3_03/a_16_n53# Gnd nfet w=8 l=2
++  ad=48 pd=28 as=56 ps=30
+M1328 carry_c4_73/n1_3_03/a_16_n53# phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1329 carry_c4_73/n1_3_03/out p0 carry_c4_73/n1_3_03/a_25_n53# Gnd nfet w=8 l=2
++  ad=56 pd=30 as=0 ps=0
+M1330 c4bar phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1331 c4bar carry_c4_73/n3_3_20/in_1 carry_c4_73/n3_3_20/a_16_n71# Gnd nfet w=8 l=2
++  ad=128 pd=64 as=136 ps=66
+M1332 carry_c4_73/n3_3_20/a_16_n71# phi gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1333 carry_c4_73/n3_3_20/a_16_n71# carry_c4_73/n3_3_20/in_2 c4bar Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1334 c4bar g3 carry_c4_73/n3_3_20/a_16_n71# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1335 carry_c4_73/n1_4_01/out phi vdd vdd pfet w=10 l=2
++  ad=60 pd=32 as=0 ps=0
+M1336 carry_c4_73/n1_4_01/out p1 carry_c4_73/n1_4_01/a_32_n64# Gnd nfet w=10 l=2
++  ad=70 pd=34 as=60 ps=32
+M1337 carry_c4_73/n1_4_01/a_32_n64# p2 carry_c4_73/n1_4_01/a_25_n64# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=50 ps=30
+M1338 carry_c4_73/n1_4_01/a_25_n64# p3 carry_c4_73/n1_4_01/a_16_n64# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=70 ps=34
+M1339 carry_c4_73/n1_4_01/a_16_n64# phi gnd Gnd nfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1340 carry_c4_73/p2_2x2_10/a_16_0# phibar vdd vdd pfet w=10 l=2
++  ad=130 pd=66 as=0 ps=0
+M1341 carry_c4_73/p2_2x2_10/a_16_0# carry_c4_73/n1_2_00/out carry_c4_73/p2_2x2_10/a_34_0# vdd pfet w=10 l=2
++  ad=0 pd=0 as=50 ps=30
+M1342 carry_c4_73/p2_2x2_10/a_50_0# carry_c4_73/n1_4_01/out carry_c4_73/p2_2x2_10/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1343 carry_c4_73/p2_2x2_10/a_34_0# g2bar carry_c4_73/n3_3_20/in_1 vdd pfet w=10 l=2
++  ad=0 pd=0 as=120 ps=64
+M1344 carry_c4_73/n3_3_20/in_1 g0bar carry_c4_73/p2_2x2_10/a_50_0# vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1345 carry_c4_73/n3_3_20/in_1 phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1346 carry_c4_73/p2_2x2_11/a_16_0# phibar vdd vdd pfet w=10 l=2
++  ad=130 pd=66 as=0 ps=0
+M1347 carry_c4_73/p2_2x2_11/a_16_0# carry_c4_73/n1_3_02/out carry_c4_73/p2_2x2_11/a_34_0# vdd pfet w=10 l=2
++  ad=0 pd=0 as=50 ps=30
+M1348 carry_c4_73/p2_2x2_11/a_50_0# carry_c4_73/n1_4_01/out carry_c4_73/p2_2x2_11/a_16_0# vdd pfet w=10 l=2
++  ad=70 pd=34 as=0 ps=0
+M1349 carry_c4_73/p2_2x2_11/a_34_0# g1bar carry_c4_73/n3_3_20/in_2 vdd pfet w=10 l=2
++  ad=0 pd=0 as=120 ps=64
+M1350 carry_c4_73/n3_3_20/in_2 carry_c4_73/n1_3_03/out carry_c4_73/p2_2x2_11/a_50_0# vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1351 carry_c4_73/n3_3_20/in_2 phibar gnd Gnd nfet w=4 l=2
++  ad=29 pd=22 as=0 ps=0
+M1352 p3 xor_57/a_21_n18# b3_dff Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1353 p3 b3_dff a3_dff vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1354 xor_57/a_21_n18# a3_dff gnd Gnd nfet w=4 l=2
++  ad=40 pd=36 as=0 ps=0
+M1355 b3_dff a3_dff p3 vdd pfet w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1356 xor_57/a_21_n18# a3_dff vdd vdd pfet w=10 l=2
++  ad=50 pd=30 as=0 ps=0
+M1357 p3 b3_dff xor_57/a_21_n18# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 phibar g0 2.56fF
+C1 dff_103/a_66_0# vdd 0.19fF
+C2 p3 carry_c4_73/n1_3_02/out 0.12fF
+C3 g1bar a1_dff 0.15fF
+C4 g2 g0bar 2.76fF
+C5 g0bar g2bar 2.72fF
+C6 carry_c2_71/n1_2_00/out g0bar 0.56fF
+C7 carry_c3_72/n1_3_02/out carry_c3_72/n1_3_01/out 0.86fF
+C8 gnd dff_42/a_16_n67# 0.06fF
+C9 dff_101/a_37_n69# dff_101/a_16_n67# 0.15fF
+C10 carry_c2_71/p2_2_11/out carry_c2_71/n3_3_20/a_16_n71# 0.22fF
+C11 b2_dff g2bar 0.41fF
+C12 dff_102/a_37_n69# dff_102/a_16_n67# 0.15fF
+C13 g3 p3 0.32fF
+C14 A3 B2 3.00fF
+C15 dff_40/a_37_n69# vdd 0.19fF
+C16 carry_c4_73/n1_4_01/out g2bar 0.11fF
+C17 phibar g1 0.11fF
+C18 B2 vdd 0.65fF
+C19 vdd a3_dff 1.90fF
+C20 vdd b3_dff 1.58fF
+C21 c0_dff carry_c1_70/n1_3_00/out 0.12fF
+C22 g2 carry_c3_72/p2_2_11/out 0.09fF
+C23 carry_c4_73/p2_2x2_10/a_16_0# carry_c4_73/n3_3_20/in_1 0.48fF
+C24 vdd b1_dff 1.58fF
+C25 phi_3 phi 0.25fF
+C26 dff_45/a_16_n67# gnd 0.06fF
+C27 gnd dff_100/a_66_0# 0.01fF
+C28 phi_3 gnd 0.04fF
+C29 phibar dff_44/a_37_n69# 0.30fF
+C30 p0 c2 0.11fF
+C31 c0_dff p0 12.01fF
+C32 vdd carry_c4_73/n1_3_02/out 0.28fF
+C33 dff_100/a_16_n67# dff_100/a_37_n69# 0.15fF
+C34 p0 carry_c2_71/n1_3_01/out 0.12fF
+C35 gnd dff_40/a_66_0# 0.01fF
+C36 g0bar g0 0.07fF
+C37 phi p3 1.55fF
+C38 g0bar a0_dff 0.15fF
+C39 gnd p3 0.43fF
+C40 gnd s2_in 0.11fF
+C41 vdd g3 0.60fF
+C42 b0_dff g0bar 0.41fF
+C43 phibar dff_41/a_16_n67# 0.38fF
+C44 carry_c3_72/p2_2_12/out carry_c3_72/p2_2_11/out 1.23fF
+C45 carry_c2_71/p2_2_10/out phi 0.09fF
+C46 c1bar carry_c1_70/n3_2_20/a_16_n62# 0.60fF
+C47 carry_c1_70/p2_1_10/out phi 0.26fF
+C48 gnd dff_40/a_16_n67# 0.06fF
+C49 p2 c0_dff 0.32fF
+C50 gnd carry_c2_71/p2_2_10/out 0.12fF
+C51 p2 c2 1.47fF
+C52 carry_c1_70/p2_1_10/out gnd 0.09fF
+C53 A2 vdd 0.65fF
+C54 a2_dff vdd 1.90fF
+C55 gnd c1 0.16fF
+C56 carry_c4_73/n3_3_20/in_2 carry_c4_73/n1_3_02/out 0.09fF
+C57 vdd carry_c4_73/n1_3_03/out 0.28fF
+C58 phibar dff_48/a_37_n69# 0.30fF
+C59 gnd A1 0.11fF
+C60 phibar carry_c4_73/n1_2_00/out 0.20fF
+C61 g1 g0bar 0.22fF
+C62 c0_dff g1bar 2.06fF
+C63 g1 carry_c2_71/n3_3_20/a_16_n71# 0.21fF
+C64 phibar g0bar 5.92fF
+C65 dff_103/a_16_n67# dff_103/a_37_n69# 0.15fF
+C66 phi A0 0.07fF
+C67 g3 carry_c4_73/n3_3_20/in_2 0.99fF
+C68 carry_c4_73/n3_3_20/a_16_n71# c4bar 0.75fF
+C69 vdd phi_1 0.22fF
+C70 A3 gnd 0.11fF
+C71 gnd A0 8.12fF
+C72 c3bar vdd 0.32fF
+C73 phibar dff_47/a_16_n67# 0.38fF
+C74 dff_44/a_16_n67# vdd 0.10fF
+C75 phibar phibar_2 0.34fF
+C76 xor_91/a_21_n18# s1_in 0.48fF
+C77 vdd phi 5.14fF
+C78 gnd S0 0.01fF
+C79 gnd vdd 22.01fF
+C80 dff_104/a_66_0# vdd 0.19fF
+C81 carry_c4_73/n1_3_03/out carry_c4_73/n3_3_20/in_2 0.09fF
+C82 phibar carry_c4_73/n1_4_01/out 0.40fF
+C83 c0_dff p1 1.13fF
+C84 p1 c2 0.11fF
+C85 dff_43/a_16_n67# dff_43/a_37_n69# 0.15fF
+C86 vdd dff_42/a_16_n67# 0.10fF
+C87 gnd dff_48/a_16_n67# 0.06fF
+C88 c2 c2bar 0.07fF
+C89 phibar dff_43/a_66_0# 0.20fF
+C90 dff_47/a_37_n69# vdd 0.19fF
+C91 carry_c4_73/n3_3_20/in_1 g2bar 0.15fF
+C92 phi carry_c4_73/n3_3_20/in_2 0.31fF
+C93 dff_45/a_37_n69# dff_45/a_16_n67# 0.15fF
+C94 p2 carry_c3_72/n1_2_00/out 0.10fF
+C95 dff_42/a_66_0# gnd 0.01fF
+C96 gnd carry_c4_73/n3_3_20/in_2 0.12fF
+C97 g2 carry_c3_72/p2_2_10/out 0.66fF
+C98 xor_55/a_21_n18# b2_dff 0.01fF
+C99 carry_c4_73/n1_2_00/out g0bar 0.11fF
+C100 dff_46/a_16_n67# gnd 0.06fF
+C101 g2 c0_dff 0.22fF
+C102 c0_dff g2bar 0.11fF
+C103 phibar a1_dff 0.11fF
+C104 xor_51/a_21_n18# b0_dff 0.01fF
+C105 g1bar carry_c3_72/n1_2_00/out 0.65fF
+C106 dff_46/a_37_n69# vdd 0.19fF
+C107 dff_45/a_16_n67# vdd 0.10fF
+C108 vdd dff_100/a_66_0# 0.19fF
+C109 c2 c3 0.29fF
+C110 c0_dff c3 0.11fF
+C111 vdd dff_104/a_37_n69# 0.19fF
+C112 phi_3 vdd 0.42fF
+C113 gnd dff_100/a_16_n67# 0.06fF
+C114 vdd dff_40/a_66_0# 0.19fF
+C115 carry_c4_73/n1_2_00/out carry_c4_73/n1_4_01/out 1.42fF
+C116 phibar dff_44/a_66_0# 0.20fF
+C117 carry_c3_72/p2_2_12/out carry_c3_72/p2_2_10/out 0.20fF
+C118 B3 gnd 0.11fF
+C119 phi carry_c3_72/n1_3_01/out 0.11fF
+C120 vdd p3 3.55fF
+C121 s2_in vdd 0.26fF
+C122 carry_c4_73/n1_4_01/out g0bar 1.25fF
+C123 gnd carry_c3_72/n1_3_01/out 0.14fF
+C124 phibar s0_in 0.86fF
+C125 c3bar carry_c3_72/n3_4_20/a_16_n80# 1.26fF
+C126 dff_40/a_16_n67# vdd 0.10fF
+C127 carry_c2_71/p2_2_10/out vdd 0.10fF
+C128 carry_c1_70/p2_1_10/out vdd 0.10fF
+C129 vdd c1 1.41fF
+C130 carry_c2_71/n1_2_02/out g1 0.11fF
+C131 gnd carry_c3_72/n3_4_20/a_16_n80# 0.11fF
+C132 phibar carry_c2_71/n1_2_02/out 0.83fF
+C133 dff_46/a_37_n69# dff_46/a_16_n67# 0.15fF
+C134 c1bar g0 0.11fF
+C135 vdd A1 0.65fF
+C136 dff_45/a_37_n69# vdd 0.19fF
+C137 dff_42/a_16_n67# dff_42/a_37_n69# 0.15fF
+C138 p0 g3 0.11fF
+C139 A3 vdd 0.65fF
+C140 vdd A0 0.11fF
+C141 g3bar a3_dff 0.15fF
+C142 b3_dff g3bar 0.41fF
+C143 vdd S0 0.10fF
+C144 g3 c4bar 0.11fF
+C145 g1bar b1_dff 0.41fF
+C146 c0_dff g1 0.11fF
+C147 vdd dff_48/a_16_n67# 0.10fF
+C148 phibar c0_dff 9.05fF
+C149 g1bar carry_c4_73/n1_3_02/out 0.86fF
+C150 p2 g3 0.32fF
+C151 xor_90/a_21_n18# s0_in 0.48fF
+C152 carry_c1_70/n1_3_00/out gnd 0.03fF
+C153 phibar carry_c2_71/n1_3_01/out 0.13fF
+C154 phibar dff_101/a_16_n67# 0.38fF
+C155 xor_93/a_21_n18# s3_in 0.48fF
+C156 g3bar g3 0.07fF
+C157 c2 xor_92/a_21_n18# 0.01fF
+C158 phibar dff_103/a_37_n69# 0.30fF
+C159 p0 phi 3.04fF
+C160 dff_42/a_66_0# vdd 0.19fF
+C161 phibar dff_47/a_66_0# 0.20fF
+C162 vdd carry_c4_73/n3_3_20/in_2 0.17fF
+C163 g1bar g3 2.86fF
+C164 xor_93/a_21_n18# c3 0.01fF
+C165 phibar s1_in 0.86fF
+C166 p0 gnd 0.87fF
+C167 p1 b1_dff 0.35fF
+C168 dff_46/a_16_n67# vdd 0.10fF
+C169 gnd c4bar 0.06fF
+C170 gnd S3 0.01fF
+C171 g1bar carry_c4_73/n1_3_03/out 0.11fF
+C172 carry_c4_73/n1_2_00/out carry_c4_73/n3_3_20/in_1 0.09fF
+C173 phibar_1 clk 0.07fF
+C174 phibar dff_43/a_16_n67# 0.38fF
+C175 vdd dff_100/a_16_n67# 0.10fF
+C176 phibar carry_c3_72/n1_3_02/out 0.13fF
+C177 carry_c4_73/n3_3_20/in_1 g0bar 0.09fF
+C178 p2 phi 1.33fF
+C179 p2 gnd 0.76fF
+C180 dff_102/a_37_n69# vdd 0.19fF
+C181 B3 vdd 0.65fF
+C182 gnd dff_102/a_66_0# 0.01fF
+C183 vdd carry_c3_72/n1_3_01/out 0.50fF
+C184 gnd carry_c1_70/n3_2_20/a_16_n62# 0.08fF
+C185 gnd g3bar 0.03fF
+C186 gnd dff_103/a_16_n67# 0.06fF
+C187 phibar dff_102/a_16_n67# 0.38fF
+C188 c0_dff g0bar 0.43fF
+C189 g1bar phi 0.43fF
+C190 gnd xor_91/a_21_n18# 0.09fF
+C191 c0_dff xor_90/a_21_n18# 0.01fF
+C192 g1bar gnd 3.50fF
+C193 phibar carry_c3_72/n1_2_00/out 0.24fF
+C194 c0_dff b2_dff 0.22fF
+C195 carry_c4_73/n3_3_20/in_1 carry_c4_73/n1_4_01/out 0.09fF
+C196 vdd dff_42/a_37_n69# 0.19fF
+C197 carry_c4_73/p2_2x2_11/a_16_0# carry_c4_73/n1_3_02/out 0.09fF
+C198 phibar_2 phibar_1 0.16fF
+C199 g2 g3 0.47fF
+C200 phibar dff_41/a_37_n69# 0.30fF
+C201 g3 g2bar 0.22fF
+C202 A2 B1 2.86fF
+C203 gnd dff_48/a_66_0# 0.01fF
+C204 p0 p3 0.11fF
+C205 carry_c3_72/p2_2_11/out carry_c3_72/p2_2_10/out 1.20fF
+C206 p1 phi 1.24fF
+C207 vdd dff_101/a_37_n69# 0.19fF
+C208 a2_dff g2bar 0.15fF
+C209 p1 gnd 5.12fF
+C210 xor_53/a_21_n18# b1_dff 0.01fF
+C211 phibar dff_100/a_37_n69# 0.30fF
+C212 p0 c1 0.11fF
+C213 gnd c2bar 0.17fF
+C214 phibar dff_103/a_66_0# 0.20fF
+C215 gnd c4_in 0.06fF
+C216 vdd C0 0.78fF
+C217 dff_41/a_16_n67# dff_41/a_37_n69# 0.15fF
+C218 S2 gnd 0.01fF
+C219 gnd B1 0.11fF
+C220 p2 p3 3.20fF
+C221 B0 phi 0.35fF
+C222 s3_in gnd 0.11fF
+C223 carry_c1_70/n1_3_00/out vdd 0.23fF
+C224 g2 phi 0.52fF
+C225 c0_dff a1_dff 0.11fF
+C226 gnd B0 0.11fF
+C227 phi g2bar 0.22fF
+C228 c3bar c3 0.07fF
+C229 g3bar p3 0.13fF
+C230 g2 gnd 1.36fF
+C231 gnd g2bar 0.46fF
+C232 gnd carry_c2_71/n1_2_00/out 0.15fF
+C233 phibar dff_40/a_37_n69# 0.30fF
+C234 carry_c2_71/p2_2_11/out phi 0.09fF
+C235 g1bar p3 0.52fF
+C236 gnd c3 0.06fF
+C237 p0 vdd 2.48fF
+C238 gnd carry_c2_71/p2_2_11/out 0.12fF
+C239 phibar B2 1.11fF
+C240 dff_101/a_66_0# gnd 0.01fF
+C241 carry_c1_70/p2_1_10/out carry_c1_70/n3_2_20/a_16_n62# 0.21fF
+C242 vdd c4bar 0.52fF
+C243 carry_c4_73/p2_2x2_10/a_16_0# vdd 0.20fF
+C244 phibar b1_dff 0.11fF
+C245 c1 xor_91/a_21_n18# 0.01fF
+C246 gnd dff_41/a_66_0# 0.01fF
+C247 carry_c3_72/p2_2_12/out c3bar 0.22fF
+C248 vdd S3 0.10fF
+C249 c0_dff s0_in 0.35fF
+C250 carry_c3_72/p2_2_12/out phi 0.29fF
+C251 phibar carry_c4_73/n1_3_02/out 0.09fF
+C252 carry_c3_72/p2_2_12/out gnd 0.12fF
+C253 c0_dff carry_c2_71/n1_2_02/out 0.10fF
+C254 p1 p3 0.31fF
+C255 p2 vdd 2.48fF
+C256 vdd dff_102/a_66_0# 0.19fF
+C257 gnd xor_53/a_21_n18# 0.09fF
+C258 gnd dff_104/a_16_n67# 0.06fF
+C259 carry_c2_71/n1_2_02/out carry_c2_71/n1_3_01/out 0.87fF
+C260 phibar g3 0.11fF
+C261 gnd dff_46/a_66_0# 0.01fF
+C262 vdd dff_103/a_16_n67# 0.10fF
+C263 vdd g3bar 0.29fF
+C264 vdd dff_43/a_37_n69# 0.19fF
+C265 B3 C0 3.14fF
+C266 c4_in p3 0.11fF
+C267 c4bar carry_c4_73/n3_3_20/in_2 0.11fF
+C268 phi g0 0.53fF
+C269 vdd xor_91/a_21_n18# 0.02fF
+C270 p1 c1 1.64fF
+C271 g1bar vdd 1.18fF
+C272 dff_45/a_66_0# gnd 0.01fF
+C273 gnd g0 1.31fF
+C274 phibar A2 1.34fF
+C275 c2bar carry_c2_71/p2_2_10/out 0.11fF
+C276 gnd a0_dff 0.23fF
+C277 gnd C4 0.01fF
+C278 phibar carry_c4_73/n1_3_03/out 1.27fF
+C279 gnd b0_dff 0.23fF
+C280 g2bar p3 0.64fF
+C281 vdd dff_48/a_66_0# 0.19fF
+C282 c3 p3 1.31fF
+C283 phibar dff_44/a_16_n67# 0.38fF
+C284 g1 phi 4.72fF
+C285 c0_dff c2 0.11fF
+C286 B0 A1 2.72fF
+C287 p1 vdd 2.59fF
+C288 phibar phi 9.21fF
+C289 g1bar carry_c4_73/n3_3_20/in_2 0.15fF
+C290 gnd g1 0.74fF
+C291 phibar gnd 3.60fF
+C292 carry_c2_71/p2_2_10/out carry_c2_71/p2_2_11/out 1.12fF
+C293 dff_104/a_16_n67# dff_104/a_37_n69# 0.15fF
+C294 phibar dff_104/a_66_0# 0.20fF
+C295 c2bar vdd 0.32fF
+C296 dff_44/a_16_n67# dff_44/a_37_n69# 0.15fF
+C297 vdd c4_in 0.57fF
+C298 gnd xor_92/a_21_n18# 0.09fF
+C299 S2 vdd 0.10fF
+C300 vdd B1 0.65fF
+C301 phibar dff_42/a_16_n67# 0.38fF
+C302 p2 carry_c3_72/n1_3_01/out 0.12fF
+C303 s3_in vdd 0.26fF
+C304 B0 vdd 0.65fF
+C305 carry_c4_73/n3_3_20/in_1 carry_c4_73/n3_3_20/a_16_n71# 0.21fF
+C306 clk phi_1 0.07fF
+C307 carry_c4_73/n1_4_01/out carry_c4_73/n1_3_02/out 1.39fF
+C308 g2 vdd 0.54fF
+C309 vdd g2bar 1.10fF
+C310 phibar dff_47/a_37_n69# 0.30fF
+C311 vdd carry_c2_71/n1_2_00/out 0.22fF
+C312 vdd c3 1.41fF
+C313 dff_41/a_16_n67# gnd 0.06fF
+C314 gnd clk 0.11fF
+C315 vdd carry_c4_73/p2_2x2_11/a_16_0# 0.20fF
+C316 vdd carry_c2_71/p2_2_11/out 0.10fF
+C317 b2_dff a2_dff 2.51fF
+C318 dff_101/a_66_0# vdd 0.19fF
+C319 c0_dff carry_c3_72/n1_3_02/out 0.12fF
+C320 carry_c4_73/n1_4_01/out g3 0.11fF
+C321 xor_55/a_21_n18# gnd 0.09fF
+C322 dff_41/a_66_0# vdd 0.19fF
+C323 phibar dff_46/a_37_n69# 0.30fF
+C324 phibar dff_45/a_16_n67# 0.38fF
+C325 phibar dff_100/a_66_0# 0.20fF
+C326 carry_c1_70/p2_1_10/out g0 0.66fF
+C327 phibar dff_104/a_37_n69# 0.30fF
+C328 b1_dff a1_dff 3.25fF
+C329 carry_c4_73/n1_2_00/out gnd 0.15fF
+C330 carry_c3_72/p2_2_12/out vdd 0.10fF
+C331 phi g0bar 0.97fF
+C332 carry_c4_73/n1_4_01/out carry_c4_73/n1_3_03/out 1.42fF
+C333 phibar dff_40/a_66_0# 0.20fF
+C334 gnd g0bar 3.81fF
+C335 gnd carry_c2_71/n3_3_20/a_16_n71# 0.08fF
+C336 gnd xor_90/a_21_n18# 0.09fF
+C337 vdd xor_53/a_21_n18# 0.02fF
+C338 vdd dff_104/a_16_n67# 0.10fF
+C339 phibar p3 0.22fF
+C340 carry_c4_73/p2_2x2_11/a_16_0# carry_c4_73/n3_3_20/in_2 0.48fF
+C341 phibar s2_in 0.86fF
+C342 b2_dff gnd 0.23fF
+C343 phibar_2 gnd 0.12fF
+C344 dff_47/a_16_n67# gnd 0.06fF
+C345 vdd dff_46/a_66_0# 0.19fF
+C346 carry_c2_71/p2_2_10/out g1 0.66fF
+C347 dff_45/a_66_0# vdd 0.19fF
+C348 xor_92/a_21_n18# s2_in 0.48fF
+C349 phibar dff_40/a_16_n67# 0.38fF
+C350 vdd g0 0.11fF
+C351 phi carry_c4_73/n1_4_01/out 0.11fF
+C352 vdd a0_dff 1.79fF
+C353 vdd C4 0.10fF
+C354 c3bar carry_c3_72/p2_2_11/out 0.11fF
+C355 gnd carry_c4_73/n1_4_01/out 0.11fF
+C356 vdd b0_dff 1.47fF
+C357 phibar A1 1.70fF
+C358 phi carry_c3_72/p2_2_11/out 0.09fF
+C359 gnd carry_c3_72/p2_2_11/out 0.12fF
+C360 g2 carry_c3_72/n1_3_01/out 0.11fF
+C361 dff_47/a_16_n67# dff_47/a_37_n69# 0.15fF
+C362 p2 p0 0.22fF
+C363 phibar dff_45/a_37_n69# 0.30fF
+C364 gnd dff_43/a_66_0# 0.01fF
+C365 phibar A3 1.09fF
+C366 phibar A0 1.75fF
+C367 g2 carry_c3_72/n3_4_20/a_16_n80# 0.21fF
+C368 vdd g1 0.49fF
+C369 p0 g1bar 0.22fF
+C370 phibar vdd 12.49fF
+C371 carry_c4_73/n1_2_00/out p3 0.10fF
+C372 gnd a1_dff 0.23fF
+C373 dff_44/a_37_n69# vdd 0.19fF
+C374 xor_92/a_21_n18# vdd 0.02fF
+C375 g0bar p3 0.22fF
+C376 c0_dff a3_dff 0.22fF
+C377 c0_dff b3_dff 0.47fF
+C378 phibar dff_48/a_16_n67# 0.38fF
+C379 c0_dff b1_dff 0.11fF
+C380 dff_44/a_66_0# gnd 0.01fF
+C381 carry_c3_72/p2_2_12/out carry_c3_72/n3_4_20/a_16_n80# 0.22fF
+C382 carry_c2_71/p2_2_10/out carry_c2_71/n3_3_20/a_16_n71# 0.11fF
+C383 p2 g1bar 1.32fF
+C384 p0 p1 6.88fF
+C385 phibar dff_42/a_66_0# 0.20fF
+C386 carry_c4_73/n3_3_20/in_1 g3 0.20fF
+C387 dff_41/a_16_n67# vdd 0.10fF
+C388 vdd clk 0.53fF
+C389 xor_51/a_21_n18# gnd 0.09fF
+C390 gnd s0_in 0.11fF
+C391 carry_c4_73/n1_4_01/out p3 0.12fF
+C392 phibar dff_46/a_16_n67# 0.38fF
+C393 xor_55/a_21_n18# vdd 0.02fF
+C394 carry_c2_71/n1_2_02/out phi 0.11fF
+C395 gnd carry_c2_71/n1_2_02/out 0.04fF
+C396 c0_dff g3 0.11fF
+C397 c4_in c4bar 0.07fF
+C398 vdd dff_48/a_37_n69# 0.19fF
+C399 carry_c4_73/n1_2_00/out vdd 0.17fF
+C400 phibar dff_100/a_16_n67# 0.38fF
+C401 g2 p0 0.11fF
+C402 p2 p1 3.44fF
+C403 vdd g0bar 1.38fF
+C404 p0 g2bar 0.11fF
+C405 c0_dff a2_dff 0.22fF
+C406 vdd xor_90/a_21_n18# 0.02fF
+C407 phibar dff_102/a_37_n69# 0.30fF
+C408 c0_dff carry_c4_73/n1_3_03/out 0.12fF
+C409 dff_48/a_16_n67# dff_48/a_37_n69# 0.15fF
+C410 phibar B3 0.86fF
+C411 dff_47/a_16_n67# vdd 0.10fF
+C412 b2_dff vdd 1.58fF
+C413 phibar_2 vdd 0.63fF
+C414 p2 c4_in 0.42fF
+C415 carry_c4_73/p2_2x2_10/a_16_0# g2bar 0.09fF
+C416 phibar carry_c3_72/n1_3_01/out 1.65fF
+C417 carry_c4_73/n3_3_20/in_1 phi 0.10fF
+C418 g1bar p1 1.08fF
+C419 carry_c4_73/n3_3_20/in_1 gnd 0.12fF
+C420 c3bar carry_c3_72/p2_2_10/out 0.11fF
+C421 phi carry_c3_72/p2_2_10/out 0.09fF
+C422 c1bar gnd 0.14fF
+C423 vdd carry_c4_73/n1_4_01/out 0.34fF
+C424 gnd carry_c3_72/p2_2_10/out 0.12fF
+C425 phibar dff_42/a_37_n69# 0.30fF
+C426 g2 p2 0.22fF
+C427 c0_dff phi 1.49fF
+C428 p2 g2bar 1.98fF
+C429 vdd carry_c3_72/p2_2_11/out 0.10fF
+C430 g3 carry_c4_73/n3_3_20/a_16_n71# 0.22fF
+C431 c0_dff gnd 0.88fF
+C432 c2 gnd 0.16fF
+C433 p2 c3 0.11fF
+C434 phibar_1 gnd 0.12fF
+C435 dff_43/a_66_0# vdd 0.19fF
+C436 gnd carry_c2_71/n1_3_01/out 0.03fF
+C437 gnd dff_101/a_16_n67# 0.06fF
+C438 b3_dff xor_57/a_21_n18# 0.01fF
+C439 g2 g1bar 0.22fF
+C440 g1bar g2bar 0.11fF
+C441 phibar dff_101/a_37_n69# 0.30fF
+C442 dff_47/a_66_0# gnd 0.01fF
+C443 gnd s1_in 0.11fF
+C444 g1bar carry_c4_73/p2_2x2_11/a_16_0# 0.09fF
+C445 carry_c4_73/n1_4_01/out carry_c4_73/n3_3_20/in_2 0.09fF
+C446 vdd a1_dff 1.90fF
+C447 p0 b0_dff 0.35fF
+C448 phibar C0 0.85fF
+C449 g0bar carry_c3_72/n1_3_01/out 0.78fF
+C450 gnd dff_43/a_16_n67# 0.06fF
+C451 g2 p1 0.11fF
+C452 phibar carry_c1_70/n1_3_00/out 0.69fF
+C453 gnd carry_c3_72/n1_3_02/out 0.03fF
+C454 gnd carry_c4_73/n3_3_20/a_16_n71# 0.08fF
+C455 dff_44/a_66_0# vdd 0.19fF
+C456 p1 carry_c2_71/n1_2_00/out 0.10fF
+C457 phi_1 phi_2 0.07fF
+C458 p0 g1 0.22fF
+C459 phibar p0 0.54fF
+C460 xor_51/a_21_n18# vdd 0.02fF
+C461 gnd dff_102/a_16_n67# 0.06fF
+C462 vdd s0_in 0.15fF
+C463 g0 carry_c1_70/n3_2_20/a_16_n62# 0.11fF
+C464 gnd phi_2 0.16fF
+C465 b3_dff a3_dff 2.18fF
+C466 c4_in c3 0.29fF
+C467 c2bar carry_c2_71/p2_2_11/out 0.11fF
+C468 gnd carry_c3_72/n1_2_00/out 0.15fF
+C469 c0_dff p3 0.11fF
+C470 c2 s2_in 0.35fF
+C471 carry_c2_71/n1_2_02/out vdd 0.28fF
+C472 c1bar c1 0.07fF
+C473 g2 g2bar 0.18fF
+C474 s3_in c3 0.35fF
+C475 c2 c1 0.29fF
+C476 c0_dff c1 0.11fF
+C477 gnd xor_57/a_21_n18# 0.09fF
+C478 p1 xor_53/a_21_n18# 0.48fF
+C479 carry_c3_72/n3_4_20/a_16_n80# carry_c3_72/p2_2_11/out 0.22fF
+C480 phibar p2 0.54fF
+C481 phibar dff_102/a_66_0# 0.20fF
+C482 gnd S1 0.01fF
+C483 phibar dff_103/a_16_n67# 0.38fF
+C484 phibar dff_43/a_37_n69# 0.30fF
+C485 carry_c4_73/n3_3_20/in_1 vdd 0.17fF
+C486 g1bar g1 0.07fF
+C487 c1 s1_in 0.35fF
+C488 phibar g1bar 1.82fF
+C489 xor_93/a_21_n18# gnd 0.09fF
+C490 carry_c3_72/p2_2_12/out g2 0.20fF
+C491 c1bar vdd 0.21fF
+C492 gnd dff_103/a_66_0# 0.01fF
+C493 phi_3 phi_2 0.16fF
+C494 vdd carry_c3_72/p2_2_10/out 0.10fF
+C495 c2 vdd 1.41fF
+C496 c0_dff vdd 4.01fF
+C497 p0 g0bar 2.73fF
+C498 carry_c4_73/n1_2_00/out carry_c4_73/p2_2x2_10/a_16_0# 0.09fF
+C499 phibar_1 vdd 0.44fF
+C500 phibar dff_48/a_66_0# 0.20fF
+C501 vdd carry_c2_71/n1_3_01/out 0.33fF
+C502 vdd dff_101/a_16_n67# 0.10fF
+C503 carry_c4_73/n1_3_03/out carry_c4_73/n1_3_02/out 0.11fF
+C504 vdd dff_103/a_37_n69# 0.19fF
+C505 p2 xor_55/a_21_n18# 0.48fF
+C506 p1 g1 0.22fF
+C507 dff_47/a_66_0# vdd 0.19fF
+C508 carry_c4_73/n3_3_20/in_1 carry_c4_73/n3_3_20/in_2 1.03fF
+C509 vdd s1_in 0.26fF
+C510 phibar p1 1.95fF
+C511 B2 gnd 0.11fF
+C512 gnd a3_dff 0.10fF
+C513 gnd b3_dff 0.12fF
+C514 gnd b1_dff 0.21fF
+C515 phibar c4_in 0.96fF
+C516 p2 g0bar 1.20fF
+C517 xor_57/a_21_n18# p3 0.48fF
+C518 gnd carry_c4_73/n1_3_02/out 0.03fF
+C519 vdd dff_43/a_16_n67# 0.10fF
+C520 phibar B1 1.36fF
+C521 p2 b2_dff 0.35fF
+C522 carry_c3_72/n1_3_02/out vdd 0.32fF
+C523 phibar s3_in 0.96fF
+C524 phibar B0 2.11fF
+C525 g1bar g0bar 2.98fF
+C526 phibar g2 0.32fF
+C527 phibar g2bar 2.61fF
+C528 phi g3 0.42fF
+C529 phibar carry_c2_71/n1_2_00/out 0.24fF
+C530 phibar c3 0.11fF
+C531 gnd g3 1.46fF
+C532 carry_c2_71/p2_2_11/out g1 0.09fF
+C533 vdd dff_102/a_16_n67# 0.10fF
+C534 vdd phi_2 0.33fF
+C535 phibar dff_101/a_66_0# 0.20fF
+C536 vdd carry_c3_72/n1_2_00/out 0.22fF
+C537 A2 gnd 0.11fF
+C538 a2_dff gnd 0.23fF
+C539 phibar dff_41/a_66_0# 0.20fF
+C540 gnd carry_c4_73/n1_3_03/out 0.03fF
+C541 g1bar carry_c4_73/n1_4_01/out 0.22fF
+C542 p1 g0bar 1.85fF
+C543 b0_dff a0_dff 3.22fF
+C544 carry_c3_72/n3_4_20/a_16_n80# carry_c3_72/p2_2_10/out 0.11fF
+C545 carry_c4_73/n3_3_20/a_16_n71# carry_c4_73/n3_3_20/in_2 0.11fF
+C546 vdd dff_41/a_37_n69# 0.19fF
+C547 vdd xor_57/a_21_n18# 0.02fF
+C548 c2bar carry_c2_71/n3_3_20/a_16_n71# 0.75fF
+C549 b3_dff p3 0.35fF
+C550 gnd phi_1 0.22fF
+C551 c3bar gnd 0.15fF
+C552 phibar dff_104/a_16_n67# 0.38fF
+C553 vdd S1 0.10fF
+C554 p0 xor_51/a_21_n18# 0.48fF
+C555 dff_44/a_16_n67# gnd 0.06fF
+C556 phibar dff_46/a_66_0# 0.20fF
+C557 dff_40/a_37_n69# dff_40/a_16_n67# 0.15fF
+C558 gnd phi 5.09fF
+C559 vdd dff_100/a_37_n69# 0.19fF
+C560 gnd dff_104/a_66_0# 0.01fF
+C561 carry_c4_73/n1_2_00/out g2bar 0.94fF
+C562 phibar dff_45/a_66_0# 0.20fF
+C563 xor_93/a_21_n18# vdd 0.02fF
+C564 xor_57/a_21_n18# Gnd 0.74fF
+C565 carry_c4_73/p2_2x2_11/a_16_0# Gnd 0.12fF
+C566 carry_c4_73/n1_3_03/out Gnd 1.50fF
+C567 carry_c4_73/n3_3_20/in_1 Gnd 1.82fF
+C568 carry_c4_73/p2_2x2_10/a_16_0# Gnd 0.12fF
+C569 g2bar Gnd 1.62fF
+C570 carry_c4_73/n1_4_01/out Gnd 2.20fF
+C571 carry_c4_73/n3_3_20/a_16_n71# Gnd 0.83fF
+C572 g3 Gnd 1.43fF
+C573 c4bar Gnd 1.51fF
+C574 carry_c4_73/n1_3_02/out Gnd 0.90fF
+C575 p3 Gnd 2.29fF
+C576 carry_c4_73/n1_2_00/out Gnd 1.30fF
+C577 xor_55/a_21_n18# Gnd 0.74fF
+C578 dff_48/a_37_n69# Gnd 1.11fF
+C579 dff_48/a_16_n67# Gnd 1.07fF
+C580 C0 Gnd 0.41fF
+C581 dff_48/a_66_0# Gnd 1.11fF
+C582 g3bar Gnd 1.03fF
+C583 xor_53/a_21_n18# Gnd 0.74fF
+C584 dff_47/a_37_n69# Gnd 1.11fF
+C585 dff_47/a_16_n67# Gnd 1.07fF
+C586 B3 Gnd 2.96fF
+C587 dff_47/a_66_0# Gnd 1.11fF
+C588 phi_3 Gnd 0.70fF
+C589 xor_51/a_21_n18# Gnd 0.74fF
+C590 a3_dff Gnd 1.37fF
+C591 dff_46/a_37_n69# Gnd 1.11fF
+C592 dff_46/a_16_n67# Gnd 1.07fF
+C593 A3 Gnd 0.41fF
+C594 dff_46/a_66_0# Gnd 1.11fF
+C595 carry_c1_70/n3_2_20/a_16_n62# Gnd 0.77fF
+C596 g0 Gnd 1.12fF
+C597 c1bar Gnd 0.77fF
+C598 p0 Gnd 2.72fF
+C599 c0_dff Gnd 3.45fF
+C600 carry_c1_70/n1_3_00/out Gnd 0.81fF
+C601 carry_c1_70/p2_1_10/out Gnd 1.11fF
+C602 b2_dff Gnd 1.68fF
+C603 dff_45/a_37_n69# Gnd 1.11fF
+C604 dff_45/a_16_n67# Gnd 1.07fF
+C605 B2 Gnd 2.96fF
+C606 dff_45/a_66_0# Gnd 1.11fF
+C607 a2_dff Gnd 1.37fF
+C608 dff_44/a_37_n69# Gnd 1.11fF
+C609 dff_44/a_16_n67# Gnd 1.07fF
+C610 A2 Gnd 0.41fF
+C611 dff_44/a_66_0# Gnd 1.11fF
+C612 phibar_1 Gnd 0.44fF
+C613 s3_in Gnd 1.14fF
+C614 xor_93/a_21_n18# Gnd 0.74fF
+C615 dff_43/a_37_n69# Gnd 1.11fF
+C616 dff_43/a_16_n67# Gnd 1.07fF
+C617 B1 Gnd 7.07fF
+C618 dff_43/a_66_0# Gnd 1.11fF
+C619 gnd Gnd 173.03fF
+C620 phi_1 Gnd 0.60fF
+C621 clk Gnd 1.04fF
+C622 vdd Gnd 416.24fF
+C623 s2_in Gnd 1.09fF
+C624 xor_92/a_21_n18# Gnd 0.74fF
+C625 dff_42/a_37_n69# Gnd 1.11fF
+C626 dff_42/a_16_n67# Gnd 1.07fF
+C627 A1 Gnd 0.41fF
+C628 dff_42/a_66_0# Gnd 1.11fF
+C629 g0bar Gnd 3.01fF
+C630 s1_in Gnd 1.03fF
+C631 xor_91/a_21_n18# Gnd 0.74fF
+C632 dff_41/a_37_n69# Gnd 1.11fF
+C633 dff_41/a_16_n67# Gnd 1.07fF
+C634 B0 Gnd 5.47fF
+C635 dff_41/a_66_0# Gnd 1.11fF
+C636 s0_in Gnd 1.01fF
+C637 xor_90/a_21_n18# Gnd 0.74fF
+C638 a0_dff Gnd 1.55fF
+C639 dff_40/a_37_n69# Gnd 1.11fF
+C640 dff_40/a_16_n67# Gnd 1.07fF
+C641 A0 Gnd 0.75fF
+C642 dff_40/a_66_0# Gnd 1.11fF
+C643 carry_c3_72/p2_2_11/out Gnd 1.34fF
+C644 carry_c3_72/n1_3_01/out Gnd 2.14fF
+C645 carry_c3_72/p2_2_10/out Gnd 2.08fF
+C646 carry_c3_72/n1_2_00/out Gnd 1.13fF
+C647 carry_c3_72/n1_3_02/out Gnd 0.96fF
+C648 carry_c3_72/n3_4_20/a_16_n80# Gnd 1.57fF
+C649 carry_c3_72/p2_2_12/out Gnd 2.22fF
+C650 g2 Gnd 1.48fF
+C651 c3bar Gnd 1.96fF
+C652 p2 Gnd 3.59fF
+C653 c1 Gnd 1.30fF
+C654 S3 Gnd 0.77fF
+C655 dff_103/a_37_n69# Gnd 1.11fF
+C656 dff_103/a_16_n67# Gnd 1.07fF
+C657 dff_103/a_66_0# Gnd 1.11fF
+C658 C4 Gnd 0.78fF
+C659 dff_104/a_37_n69# Gnd 1.11fF
+C660 dff_104/a_16_n67# Gnd 1.07fF
+C661 dff_104/a_66_0# Gnd 1.11fF
+C662 phibar_2 Gnd 0.55fF
+C663 S2 Gnd 0.78fF
+C664 dff_102/a_37_n69# Gnd 1.11fF
+C665 dff_102/a_16_n67# Gnd 1.07fF
+C666 dff_102/a_66_0# Gnd 1.11fF
+C667 S1 Gnd 0.77fF
+C668 dff_101/a_37_n69# Gnd 1.11fF
+C669 dff_101/a_16_n67# Gnd 1.07fF
+C670 dff_101/a_66_0# Gnd 1.11fF
+C671 S0 Gnd 0.78fF
+C672 dff_100/a_37_n69# Gnd 1.11fF
+C673 dff_100/a_16_n67# Gnd 1.07fF
+C674 dff_100/a_66_0# Gnd 1.11fF
+C675 phi_2 Gnd 0.69fF
+C676 carry_c2_71/n3_3_20/a_16_n71# Gnd 0.83fF
+C677 carry_c2_71/p2_2_11/out Gnd 1.06fF
+C678 c2bar Gnd 1.51fF
+C679 carry_c2_71/n1_2_02/out Gnd 0.50fF
+C680 carry_c2_71/p2_2_10/out Gnd 2.01fF
+C681 carry_c2_71/n1_3_01/out Gnd 0.95fF
+C682 p1 Gnd 3.33fF
+C683 carry_c2_71/n1_2_00/out Gnd 0.98fF
